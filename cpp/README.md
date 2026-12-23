@@ -1,0 +1,142 @@
+# C++ 版：按知识点重新整理
+
+这个文件夹把 [`src`](../src) 里的 Java 代码改写成了**算法竞赛风格的 C++**，并把相邻的、讲同一件事的 class 合并成一个知识点。每个知识点一个文件夹，里面有：
+
+- 若干个 `.cpp`：注释重点解释**为什么这么写**
+- 一个 `README.md`：这个知识点的详细讲解，尽量说人话，配有手算例子、易错点和自测题
+
+**目前完成了前 20 个知识点，对应 `class001` ~ `class033`。**
+
+## 目录
+
+| # | 知识点 | 对应原库 | 重要程度 |
+|---|---|---|---|
+| 01 | [热身：Java 到 C++，用代码做实验](01_warmup/README.md) | class001、002 | ★ |
+| 02 | [二进制和位运算](02_binary/README.md) | class003 | ★★★ |
+| 03 | [简单排序和对数器](03_simple_sort/README.md) | class004、005 | ★★★ 对数器必会 |
+| 04 | [二分搜索](04_binary_search/README.md) | class006 | ★★★ |
+| 05 | [时间复杂度和空间复杂度](05_complexity/README.md) | class007（008 只有讲义） | ★★★ |
+| 06 | [链表入门](06_linked_list/README.md) | class009 ~ 012 | ★★ |
+| 07 | [队列、栈、双端队列](07_queue_stack_deque/README.md) | class013 ~ 016 | ★★★ |
+| 08 | [二叉树的遍历](08_binary_tree_traversal/README.md) | class017、018 | ★★★ |
+| 09 | [输入和输出](09_input_output/README.md) | class019 | ★★ |
+| 10 | [递归和 master 公式](10_recursion_master/README.md) | class020 | ★★★ |
+| 11 | [归并排序和归并分治](11_merge_sort/README.md) | class021、022 | ★★★ |
+| 12 | [随机快排和随机选择](12_quick_sort/README.md) | class023、024 | ★★★ |
+| 13 | [堆结构和堆排序](13_heap/README.md) | class025 | ★★★ |
+| 14 | [哈希表、有序表、比较器](14_hash_ordered_comparator/README.md) | class026 | ★★★ |
+| 15 | [堆的常见题](15_heap_problems/README.md) | class027 | ★★★ |
+| 16 | [基数排序和排序总结](16_radix_sort/README.md) | class028（029 只有讲义） | ★★ |
+| 17 | [异或运算的妙用](17_xor/README.md) | class030 | ★★★ |
+| 18 | [位运算的技巧](18_bit_tricks/README.md) | class031 | ★★ |
+| 19 | [位图](19_bitset/README.md) | class032 | ★★ |
+| 20 | [用位运算实现加减乘除](20_bit_arithmetic/README.md) | class033 | ★★ |
+
+## 怎么学
+
+1. 先看文件夹里的 `README.md`，弄懂思路，跟着例子手算一遍。
+2. 再看 `.cpp`，重点看注释里的"为什么"。
+3. **关掉代码，自己从零写一遍**，用样例或对数器验证（第 03 章）。看懂和会写是两回事。
+4. 到文件开头给的链接去提交。
+
+## 怎么运行
+
+每个 `.cpp` 都是独立的完整程序，不依赖其他文件，需要支持 C++17 的 GCC：
+
+```bash
+g++ -std=c++17 -O2 -o a 04_binary_search/04_find_peak_element.cpp
+```
+
+```bash
+./a
+```
+
+- 需要输入的程序，文件开头写了输入格式和样例，复制进去就行。
+- 写着"输入：无"的，直接运行，会打印演示结果，或者用对数器自己检查自己。
+
+自己写代码调试时，建议加上下面的参数，数组越界、整数溢出会直接报出是哪一行：
+
+```bash
+g++ -std=c++17 -g -fsanitize=address,undefined -o a 你的文件.cpp
+```
+
+## 怎么提交
+
+| 题目来源 | 怎么提交 |
+|---|---|
+| 洛谷、牛客的 ACM 模式 | 整个文件直接提交 |
+| 力扣、牛客的核心代码模式（普通题） | 复制 `提交区开始` 和 `提交区结束` 之间的函数，粘贴到 `class Solution { public:` 里面 |
+| 力扣的设计题（如循环队列） | 复制提交区里的整个 `struct`，直接替换掉平台给的 `class` |
+
+提交区注释里写了"改名"的，记得把函数名或类名改成平台要求的。
+
+## 为什么用英文命名
+
+Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常出错，所以文件夹和文件名都用英文，中文名见上面的目录。
+
+## 和原库的对应关系
+
+原库有些题写了两份几乎相同的代码（ACM 风格一份、填函数风格一份，或者 Java 一份、C++ 一份），这里合并成一份，算法没有减少。
+
+<details>
+<summary>点开查看每个 Java 文件对应哪个 C++ 文件</summary>
+
+| 原库 | C++ |
+|---|---|
+| class001/LanguageConversion | 01_warmup/01_language_conversion.cpp |
+| class002/Experiment | 01_warmup/02_experiment.cpp |
+| class003/BinarySystem | 02_binary/01_binary_system.cpp |
+| class004/SelectBubbleInsert | 03_simple_sort/01_select_bubble_insert.cpp |
+| class005/Validator | 03_simple_sort/02_validator.cpp |
+| class006/Code01_FindNumber | 04_binary_search/01_find_number.cpp |
+| class006/Code02_FindLeft | 04_binary_search/02_find_left.cpp |
+| class006/Code03_FindRight | 04_binary_search/03_find_right.cpp |
+| class006/Code04_FindPeakElement | 04_binary_search/04_find_peak_element.cpp |
+| class007/Complexity | 05_complexity/01_complexity.cpp |
+| class009/ListReverse | 06_linked_list/01_pass_by_value.cpp、02_list_reverse.cpp |
+| class010/MergeTwoLists | 06_linked_list/03_merge_two_lists.cpp |
+| class011/AddTwoNumbers | 06_linked_list/04_add_two_numbers.cpp |
+| class012/PartitionList | 06_linked_list/05_partition_list.cpp |
+| class013/QueueStackAndCircularQueue | 07_queue_stack_deque/01_queue_stack.cpp、02_circular_queue.cpp |
+| class014/ConvertQueueAndStack | 07_queue_stack_deque/03_queue_by_stacks.cpp、04_stack_by_queue.cpp |
+| class015/GetMinStack | 07_queue_stack_deque/05_min_stack.cpp |
+| class016/CircularDeque | 07_queue_stack_deque/06_circular_deque.cpp |
+| class017/BinaryTreeTraversalRecursion | 08_binary_tree_traversal/01_traversal_recursion.cpp |
+| class018/BinaryTreeTraversalIteration | 08_binary_tree_traversal/02_traversal_iteration.cpp |
+| class019/Code01_FillFunction | 09_input_output/01_fill_function.cpp |
+| class019/Code02_SpecifyAmount | 09_input_output/02_specify_amount.cpp |
+| class019/Code03_StaticSpace | 09_input_output/03_static_space.cpp |
+| class019/Code04_ReadByLine | 09_input_output/04_read_by_line.cpp |
+| class019/Code05_Kattio | 09_input_output/05_special_input.cpp |
+| class019/Code06_FastReaderWriter | 09_input_output/06_fast_reader_writer.cpp |
+| class020/GetMaxValue | 10_recursion_master/01_get_max_value.cpp |
+| class021/Code01_MergeSort、Code02_MergeSort | 11_merge_sort/01_merge_sort.cpp |
+| class022/Code01_SmallSum1、Code01_SmallSum2 | 11_merge_sort/02_small_sum.cpp |
+| class022/Code02_ReversePairs | 11_merge_sort/03_reverse_pairs.cpp |
+| class023/Code01_QuickSort、Code02_QuickSort | 12_quick_sort/01_quick_sort.cpp |
+| class024/RandomizedSelect | 12_quick_sort/02_randomized_select.cpp |
+| class025/Code01_HeapSort、Code02_HeapSort | 13_heap/01_heap_sort.cpp |
+| class026/Code01_HashSetAndHashMap | 14_hash_ordered_comparator/01_hash_set_and_map.cpp |
+| class026/Code02_TreeSetAndTreeMap | 14_hash_ordered_comparator/02_tree_set_and_map.cpp |
+| class026/Code03_Comparator | 14_hash_ordered_comparator/03_comparator.cpp |
+| class027/Code01_MergeKSortedLists | 15_heap_problems/01_merge_k_sorted_lists.cpp |
+| class027/Code02_MaxCover | 15_heap_problems/02_max_cover.cpp、03_meeting_rooms.cpp |
+| class027/Code03_MinimumOperationsToHalveArraySum | 15_heap_problems/04_halve_array_sum.cpp |
+| class028/Code01_RadixSort、Code02_RadixSort | 16_radix_sort/01_radix_sort.cpp |
+| class030/Code01_SwapExclusiveOr | 17_xor/01_swap.cpp |
+| class030/Code02_GetMaxWithoutJudge | 17_xor/02_get_max_without_judge.cpp |
+| class030/Code03_MissingNumber | 17_xor/03_missing_number.cpp |
+| class030/Code04_SingleNumber | 17_xor/04_single_number.cpp |
+| class030/Code05_DoubleNumber1、Code05_DoubleNumber2 | 17_xor/05_double_number.cpp |
+| class030/Code06_OneKindNumberLessMtimes | 17_xor/06_one_kind_less_m_times.cpp |
+| class031/Code01_PowerOfTwo | 18_bit_tricks/01_power_of_two.cpp |
+| class031/Code02_PowerOfThree | 18_bit_tricks/02_power_of_three.cpp |
+| class031/Code03_Near2power | 18_bit_tricks/03_near_2_power.cpp |
+| class031/Code04_LeftToRightAnd | 18_bit_tricks/04_range_bitwise_and.cpp |
+| class031/Code05_ReverseBits | 18_bit_tricks/05_reverse_bits.cpp |
+| class031/Code06_CountOnesBinarySystem | 18_bit_tricks/06_count_ones.cpp |
+| class032/Code01_Bitset | 19_bitset/01_bitset.cpp |
+| class032/Code02_DesignBitsetTest | 19_bitset/02_design_bitset.cpp |
+| class033/BitOperationAddMinusMultiplyDivide | 20_bit_arithmetic/01_add_minus_multiply_divide.cpp、02_slow_multiply_mod.cpp |
+
+</details>
