@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 25 个知识点，对应 `class001` ~ `class039`。**
+**目前完成了前 30 个知识点，对应 `class001` ~ `class045`。**
 
 ## 目录
 
@@ -36,6 +36,11 @@
 | 23 | [二叉树高频题](23_binary_tree_problems/README.md) | class036、037 | ★★★ |
 | 24 | [经典递归过程](24_classic_recursion/README.md) | class038 | ★★★ |
 | 25 | [嵌套类问题的递归套路](25_nested_recursion/README.md) | class039 | ★★ |
+| 26 | [N 皇后](26_n_queens/README.md) | class040 | ★★ |
+| 27 | [最大公约数和同余](27_gcd_and_mod/README.md) | class041 | ★★★ |
+| 28 | [打表找规律](28_find_pattern/README.md) | class042 | ★★ |
+| 29 | [根据数据量猜解法](29_guess_by_data_size/README.md) | class043 | ★★★ 每道题都用得上 |
+| 30 | [前缀树](30_trie/README.md) | class044、045 | ★★★ |
 
 ## 怎么学
 
@@ -49,7 +54,7 @@
 6. **做练习**：每章最后的"练习路线"，先做"必做"，有余力再做"巩固"和"挑战"。提示是折叠的，想过之后再点开。
 7. **隔几天再写一次**：不看任何资料，能写出来才是真的会了。
 
-一章不用一天学完。第 04、11、12、13、23、24 章比较重要，值得多花时间。第 23 章有 16 道题，开头写了怎么分成四次学。
+一章不用一天学完。第 04、11、12、13、23、24、30 章比较重要，值得多花时间。第 23 章有 16 道题，开头写了怎么分成四次学。
 
 ## 怎么运行
 
@@ -78,9 +83,14 @@ g++ -std=c++17 -g -fsanitize=address,undefined -o a 你的文件.cpp
 |---|---|
 | 洛谷、牛客的 ACM 模式 | 整个文件直接提交 |
 | 力扣、牛客的核心代码模式（普通题） | 复制 `提交区开始` 和 `提交区结束` 之间的函数，粘贴到 `class Solution { public:` 里面 |
-| 力扣的设计题（如循环队列、LRU 缓存） | 复制提交区里的整个 `struct`，直接替换掉平台给的 `class` |
+| 力扣的设计题（如循环队列、LRU 缓存、前缀树） | 复制提交区里的整个 `struct`，直接替换掉平台给的 `class` |
 
 提交区注释里写了"改名"的，记得把函数名或类名改成平台要求的。
+
+自己写的代码，把全局变量搬进 `class Solution` 时，要注意两件事：
+
+- **全局数组自动是 0，类里面的数组不是**，要写成 `bool used[20] = {};`
+- **几百万个元素的大数组**，写成 `static inline int tr[N][26];`，前面的长度写成 `static const int N`，否则编译不过，或者爆栈
 
 ## 讲解的标准
 
@@ -193,5 +203,21 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class039/Code01_BasicCalculatorIII | 25_nested_recursion/01_basic_calculator.cpp |
 | class039/Code02_DecodeString | 25_nested_recursion/02_decode_string.cpp |
 | class039/Code03_NumberOfAtoms | 25_nested_recursion/03_number_of_atoms.cpp |
+| class040/NQueens | 26_n_queens/01_n_queens.cpp |
+| class041/Code01_GcdAndLcm | 27_gcd_and_mod/01_gcd_and_lcm.cpp |
+| class041/Code02_NthMagicalNumber | 27_gcd_and_mod/02_nth_magical_number.cpp |
+| class041/Code03_SameMod | 27_gcd_and_mod/03_same_mod.cpp |
+| class042/Code01_AppleMinBags1、Code01_AppleMinBags2 | 28_find_pattern/01_apple_min_bags.cpp |
+| class042/Code02_EatGrass | 28_find_pattern/02_eat_grass.cpp |
+| class042/Code03_IsSumOfConsecutiveNumbers | 28_find_pattern/03_sum_of_consecutive.cpp |
+| class042/Code04_RedPalindromeGoodStrings | 28_find_pattern/04_red_good_strings.cpp |
+| class043/Code01_KillMonsterEverySkillUseOnce | 29_guess_by_data_size/01_kill_monster.cpp |
+| class043/Code02_SuperPalindromes、Code02_SuperPalindromesCPP1、Code02_SuperPalindromesCPP2 | 29_guess_by_data_size/02_super_palindromes.cpp |
+| class043/Code03_IsPalindrome | 29_guess_by_data_size/03_is_palindrome.cpp |
+| class044/Code01_TrieTree | 30_trie/01_trie_class.cpp |
+| class044/Code02_TrieTree | 30_trie/02_trie_array.cpp |
+| class045/Code01_CountConsistentKeys | 30_trie/03_consistent_keys.cpp |
+| class045/Code02_TwoNumbersMaximumXor | 30_trie/04_max_xor.cpp |
+| class045/Code03_WordSearchII | 30_trie/05_word_search_ii.cpp |
 
 </details>
