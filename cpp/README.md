@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 30 个知识点，对应 `class001` ~ `class045`。**
+**目前完成了前 35 个知识点，对应 `class001` ~ `class050`。**
 
 ## 目录
 
@@ -41,6 +41,11 @@
 | 28 | [打表找规律](28_find_pattern/README.md) | class042 | ★★ |
 | 29 | [根据数据量猜解法](29_guess_by_data_size/README.md) | class043 | ★★★ 每道题都用得上 |
 | 30 | [前缀树](30_trie/README.md) | class044、045 | ★★★ |
+| 31 | [前缀和与子数组](31_prefix_sum/README.md) | class046 | ★★★ |
+| 32 | [差分](32_difference_array/README.md) | class047 | ★★ 等差数列差分主要用于竞赛 |
+| 33 | [二维前缀和、二维差分、离散化](33_2d_prefix_and_diff/README.md) | class048 | ★★ |
+| 34 | [滑动窗口](34_sliding_window/README.md) | class049 | ★★★ |
+| 35 | [双指针](35_two_pointers/README.md) | class050 | ★★★ |
 
 ## 怎么学
 
@@ -54,7 +59,7 @@
 6. **做练习**：每章最后的"练习路线"，先做"必做"，有余力再做"巩固"和"挑战"。提示是折叠的，想过之后再点开。
 7. **隔几天再写一次**：不看任何资料，能写出来才是真的会了。
 
-一章不用一天学完。第 04、11、12、13、23、24、30 章比较重要，值得多花时间。第 23 章有 16 道题，开头写了怎么分成四次学。
+一章不用一天学完。第 04、11、12、13、23、24、30、31、34、35 章比较重要，值得多花时间。第 23 章有 16 道题，开头写了怎么分成四次学。
 
 ## 怎么运行
 
@@ -219,5 +224,35 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class045/Code01_CountConsistentKeys | 30_trie/03_consistent_keys.cpp |
 | class045/Code02_TwoNumbersMaximumXor | 30_trie/04_max_xor.cpp |
 | class045/Code03_WordSearchII | 30_trie/05_word_search_ii.cpp |
+| class046/Code01_PrefixSumArray | 31_prefix_sum/01_range_sum.cpp |
+| class046/Code02_LongestSubarraySumEqualsAim | 31_prefix_sum/02_longest_sum_k.cpp |
+| class046/Code03_NumberOfSubarraySumEqualsAim | 31_prefix_sum/03_count_sum_k.cpp |
+| class046/Code04_PositivesEqualsNegtivesLongestSubarray | 31_prefix_sum/04_equal_pos_neg.cpp |
+| class046/Code05_LongestWellPerformingInterval | 31_prefix_sum/05_longest_wpi.cpp |
+| class046/Code06_MakeSumDivisibleByP | 31_prefix_sum/06_make_sum_divisible.cpp |
+| class046/Code07_EvenCountsLongestSubarray | 31_prefix_sum/07_even_vowels.cpp |
+| class047/Code01_CorporateFlightBookings | 32_difference_array/01_flight_bookings.cpp |
+| class047/Code02_ArithmeticSequenceDifference | 32_difference_array/02_arithmetic_diff.cpp |
+| class047/Code03_WaterHeight | 32_difference_array/03_water_height.cpp |
+| class048/Code01_PrefixSumMatrix | 33_2d_prefix_and_diff/01_region_sum.cpp |
+| class048/Code02_LargestOneBorderedSquare | 33_2d_prefix_and_diff/02_bordered_square.cpp |
+| class048/Code03_DiffMatrixLuogu | 33_2d_prefix_and_diff/03_carpet.cpp |
+| class048/Code03_DiffMatrixNowcoder | 33_2d_prefix_and_diff/04_add_submatrix.cpp |
+| class048/Code04_StampingTheGrid | 33_2d_prefix_and_diff/05_stamping.cpp |
+| class048/Code05_StrongestForceField | 33_2d_prefix_and_diff/06_force_field.cpp |
+| class049/Code01_MinimumSizeSubarraySum | 34_sliding_window/01_min_length_sum.cpp |
+| class049/Code02_LongestSubstringWithoutRepeatingCharacters | 34_sliding_window/02_longest_unique.cpp |
+| class049/Code03_MinimumWindowSubstring | 34_sliding_window/03_min_window.cpp |
+| class049/Code04_GasStation | 34_sliding_window/07_gas_station.cpp |
+| class049/Code05_ReplaceTheSubstringForBalancedString | 34_sliding_window/04_balanced_string.cpp |
+| class049/Code06_SubarraysWithKDifferentIntegers | 34_sliding_window/05_k_distinct.cpp |
+| class049/Code07_LongestSubstringWithAtLeastKRepeating | 34_sliding_window/06_at_least_k_repeating.cpp |
+| class050/Code01_SortArrayByParityII | 35_two_pointers/01_parity_sort.cpp |
+| class050/Code02_FindTheDuplicateNumber | 35_two_pointers/02_find_duplicate.cpp |
+| class050/Code03_TrappingRainWater | 35_two_pointers/05_trap_rain.cpp |
+| class050/Code04_BoatsToSavePeople | 35_two_pointers/03_boats.cpp |
+| class050/Code05_ContainerWithMostWater | 35_two_pointers/04_max_container.cpp |
+| class050/Code06_Heaters | 35_two_pointers/06_heaters.cpp |
+| class050/Code07_FirstMissingPositive | 35_two_pointers/07_first_missing_positive.cpp |
 
 </details>
