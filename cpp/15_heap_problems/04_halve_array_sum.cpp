@@ -37,7 +37,7 @@ int halveArray1(vector<int>& nums) {
     return ans;
 }
 
-// 版本 2：把小数变成整数，再加上手写堆，常数更小
+// 版本 2：把小数变成整数，再加上手写堆。实测和版本 1 差不多快，这里主要是学两个技巧
 long long heap[100005];
 int sz;
 
@@ -65,7 +65,7 @@ int halveArray2(vector<int>& nums) {
     long long target = sum / 2, minus = 0;
     int ans = 0;
     while (minus < target) {
-        // 只改堆顶，不用先弹出再加入：堆顶变小了，向下调整一次就好，比 pop + push 快
+        // 只改堆顶，不用先弹出再加入：堆顶变小了，向下调整一次就好，省掉一次 pop + push
         heap[0] /= 2;
         minus += heap[0];
         heapify(0);
