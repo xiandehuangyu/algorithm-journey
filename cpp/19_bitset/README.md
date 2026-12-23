@@ -223,7 +223,7 @@ for (int w : weights) can |= can << w;
 <details>
 <summary>P2347 的提示</summary>
 
-每个砝码都执行一次 `can |= can << 重量`。最后答案是 `can.count() - 1`，减去重量 0。
+输入的 6 个数，是 1、2、3、5、10、20 克的砝码**各有几个**。有几个砝码，就执行几次 `can |= can << 重量`。最后答案是 `can.count() - 1`，减去重量 0。注意输出格式是 `Total=答案`。
 
 </details>
 
