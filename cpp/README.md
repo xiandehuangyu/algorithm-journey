@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 20 个知识点，对应 `class001` ~ `class033`。**
+**目前完成了前 25 个知识点，对应 `class001` ~ `class039`。**
 
 ## 目录
 
@@ -31,6 +31,11 @@
 | 18 | [位运算的技巧](18_bit_tricks/README.md) | class031 | ★★ |
 | 19 | [位图](19_bitset/README.md) | class032 | ★★ |
 | 20 | [用位运算实现加减乘除](20_bit_arithmetic/README.md) | class033 | ★★ |
+| 21 | [链表高频题](21_linked_list_problems/README.md) | class034 | ★★★ |
+| 22 | [数据结构设计高频题](22_data_structure_design/README.md) | class035 | ★★★ |
+| 23 | [二叉树高频题](23_binary_tree_problems/README.md) | class036、037 | ★★★ |
+| 24 | [经典递归过程](24_classic_recursion/README.md) | class038 | ★★★ |
+| 25 | [嵌套类问题的递归套路](25_nested_recursion/README.md) | class039 | ★★ |
 
 ## 怎么学
 
@@ -44,7 +49,7 @@
 6. **做练习**：每章最后的"练习路线"，先做"必做"，有余力再做"巩固"和"挑战"。提示是折叠的，想过之后再点开。
 7. **隔几天再写一次**：不看任何资料，能写出来才是真的会了。
 
-一章不用一天学完。第 04、11、12、13 章比较重要，值得多花时间。
+一章不用一天学完。第 04、11、12、13、23、24 章比较重要，值得多花时间。第 23 章有 16 道题，开头写了怎么分成四次学。
 
 ## 怎么运行
 
@@ -73,7 +78,7 @@ g++ -std=c++17 -g -fsanitize=address,undefined -o a 你的文件.cpp
 |---|---|
 | 洛谷、牛客的 ACM 模式 | 整个文件直接提交 |
 | 力扣、牛客的核心代码模式（普通题） | 复制 `提交区开始` 和 `提交区结束` 之间的函数，粘贴到 `class Solution { public:` 里面 |
-| 力扣的设计题（如循环队列） | 复制提交区里的整个 `struct`，直接替换掉平台给的 `class` |
+| 力扣的设计题（如循环队列、LRU 缓存） | 复制提交区里的整个 `struct`，直接替换掉平台给的 `class` |
 
 提交区注释里写了"改名"的，记得把函数名或类名改成平台要求的。
 
@@ -149,5 +154,44 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class032/Code01_Bitset | 19_bitset/01_bitset.cpp |
 | class032/Code02_DesignBitsetTest | 19_bitset/02_design_bitset.cpp |
 | class033/BitOperationAddMinusMultiplyDivide | 20_bit_arithmetic/01_add_minus_multiply_divide.cpp、02_slow_multiply_mod.cpp |
+| class034/Code01_IntersectionOfTwoLinkedLists | 21_linked_list_problems/01_intersection.cpp |
+| class034/Code02_ReverseNodesInkGroup | 21_linked_list_problems/02_reverse_k_group.cpp |
+| class034/Code03_CopyListWithRandomPointer | 21_linked_list_problems/03_copy_random_list.cpp |
+| class034/Code04_PalindromeLinkedList | 21_linked_list_problems/04_palindrome_list.cpp |
+| class034/Code05_LinkedListCycleII | 21_linked_list_problems/05_linked_list_cycle.cpp |
+| class034/Code06_SortList | 21_linked_list_problems/06_sort_list.cpp |
+| class035/Code01_SetAllHashMap | 22_data_structure_design/01_set_all_hash_map.cpp |
+| class035/Code02_LRU | 22_data_structure_design/02_lru_cache.cpp |
+| class035/Code03_InsertDeleteRandom | 22_data_structure_design/03_randomized_set.cpp |
+| class035/Code04_InsertDeleteRandomDuplicatesAllowed | 22_data_structure_design/04_randomized_collection.cpp |
+| class035/Code05_MedianFinder | 22_data_structure_design/05_median_finder.cpp |
+| class035/Code06_MaximumFrequencyStack | 22_data_structure_design/06_freq_stack.cpp |
+| class035/Code07_AllO1 | 22_data_structure_design/07_all_one.cpp |
+| class036/Code01_LevelOrderTraversal | 23_binary_tree_problems/01_level_order.cpp |
+| class036/Code02_ZigzagLevelOrderTraversal | 23_binary_tree_problems/02_zigzag_level_order.cpp |
+| class036/Code03_WidthOfBinaryTree1、Code03_WidthOfBinaryTree2 | 23_binary_tree_problems/03_max_width.cpp |
+| class036/Code04_DepthOfBinaryTree | 23_binary_tree_problems/04_depth.cpp |
+| class036/Code05_PreorderSerializeAndDeserialize | 23_binary_tree_problems/05_preorder_serialize.cpp |
+| class036/Code06_LevelorderSerializeAndDeserialize | 23_binary_tree_problems/06_level_serialize.cpp |
+| class036/Code07_PreorderInorderBuildBinaryTree | 23_binary_tree_problems/07_build_tree.cpp |
+| class036/Code08_CompletenessOfBinaryTree | 23_binary_tree_problems/08_check_complete.cpp |
+| class036/Code09_CountCompleteTreeNodes | 23_binary_tree_problems/09_count_complete_nodes.cpp |
+| class037/Code01_LowestCommonAncestor | 23_binary_tree_problems/10_lowest_common_ancestor.cpp |
+| class037/Code02_LowestCommonAncestorBinarySearch | 23_binary_tree_problems/11_lca_of_bst.cpp |
+| class037/Code03_PathSumII | 23_binary_tree_problems/12_path_sum.cpp |
+| class037/Code04_BalancedBinaryTree | 23_binary_tree_problems/13_balanced_tree.cpp |
+| class037/Code05_ValidateBinarySearchTree | 23_binary_tree_problems/14_validate_bst.cpp |
+| class037/Code06_TrimBinarySearchTree | 23_binary_tree_problems/15_trim_bst.cpp |
+| class037/Code07_HouseRobberIII | 23_binary_tree_problems/16_house_robber.cpp |
+| class038/Code01_Subsequences | 24_classic_recursion/01_subsequences.cpp |
+| class038/Code02_Combinations | 24_classic_recursion/02_subsets_with_dup.cpp |
+| class038/Code03_Permutations | 24_classic_recursion/03_permutations.cpp |
+| class038/Code04_PermutationWithoutRepetition | 24_classic_recursion/04_permutations_unique.cpp |
+| class038/Code05_ReverseStackWithRecursive | 24_classic_recursion/05_reverse_stack.cpp |
+| class038/Code06_SortStackWithRecursive | 24_classic_recursion/06_sort_stack.cpp |
+| class038/Code07_TowerOfHanoi | 24_classic_recursion/07_hanoi.cpp |
+| class039/Code01_BasicCalculatorIII | 25_nested_recursion/01_basic_calculator.cpp |
+| class039/Code02_DecodeString | 25_nested_recursion/02_decode_string.cpp |
+| class039/Code03_NumberOfAtoms | 25_nested_recursion/03_number_of_atoms.cpp |
 
 </details>
