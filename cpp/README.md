@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 67 个知识点，对应 `class001` ~ `class106`。**
+**目前完成了前 68 个知识点，对应 `class001` ~ `class107`。**
 
 ## 目录
 
@@ -78,6 +78,7 @@
 | 65 | [AC 自动机](65_ac_automaton/README.md) | class102 | ★★ 一次找很多个单词：前缀树加 KMP |
 | 66 | [回文（Manacher）和 Z 函数](66_manacher_and_z/README.md) | class103 ~ 104 | ★★ 走一遍，求出所有的回文；从每个位置开始，和开头有几个一样 |
 | 67 | [哈希](67_hash/README.md) | class105 ~ 106 | ★★★ 把一段字符变成一个数，马上看出两段一不一样；哈希表、布隆过滤器、一致性哈希 |
+| 68 | [面试里常聊的题](68_interview_puzzles/README.md) | class107 | ★ 等概率地选；内存放不下怎么办；囚徒问题 |
 
 ## 怎么学
 
@@ -592,5 +593,13 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class106 的讲义 | 67_hash/09_hash_map.cpp |
 | class106 的讲义 | 67_hash/10_bloom_filter.cpp |
 | class106 的讲义 | 67_hash/11_consistent_hash.cpp |
+| class107/Code01_ReservoirSampling | 68_interview_puzzles/01_reservoir.cpp |
+| class107/Code07_PrisonersEscapeGame | 68_interview_puzzles/08_prisoners.cpp |
+| class107 的讲义 | 68_interview_puzzles/02_bitmap.cpp |
+| class107 的讲义 | 68_interview_puzzles/03_small_memory.cpp |
+| class107 的讲义 | 68_interview_puzzles/04_external_sort.cpp |
+| class107 的讲义 | 68_interview_puzzles/05_hot_words.cpp |
+| class107 的讲义 | 68_interview_puzzles/06_multi_thread.cpp |
+| class107 的讲义 | 68_interview_puzzles/07_uuid.cpp |
 
 </details>
