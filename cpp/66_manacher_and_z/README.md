@@ -9,7 +9,13 @@
 - 用同一个数组，回答很多问题：最长的在哪里、一共有几个、某一段是不是回文、在某个位置结束的最长有多长
 - 用同样的想法算出 Z 函数：从每个位置开始往后看，和整个字符串的开头有多少个一样
 
-前 6 道题是回文，后 2 道是 Z 函数，可以分两次学。
+这一章有 8 道题，分三次学。前 6 道是回文，后 2 道是 Z 函数。每学完一次，就去[练习路线](#十四练习路线)里，把写着这一次的题做了，再学下一次。
+
+| 第几次 | 题目 | 学什么 |
+|---|---|---|
+| 1 | [回文，从中间往两边看](#一回文从中间往两边看)、[右边的答案，从左边抄](#二右边的答案从左边抄)、[1. 最长的回文有多长](#三题目-1最长的回文有多长)、[2. 最长的回文是哪一段](#四题目-2最长的回文是哪一段)、[3. 一共有几个回文](#五题目-3一共有几个回文) | 走一遍，算出每个位置的回文有多长 |
+| 2 | [4. 最多选几个不重叠的回文](#六题目-4最多选几个不重叠的回文)、[5. 前 k 长的，长度乘起来](#七题目-5前-k-长的长度乘起来)、[6. 两个回文接在一起](#八题目-6两个回文接在一起) | 用算好的数组，做更难的题 |
+| 3 | [Z 函数：从这里开始，和开头有几个一样](#九z-函数从这里开始和开头有几个一样)、[7. 两个字符串，每个位置都要问](#十题目-7两个字符串每个位置都要问)、[8. 最快多久变回来](#十一题目-8最快多久变回来) | Z 函数，想法和回文一样 |
 
 ---
 
@@ -742,42 +748,46 @@ return (n + k - 1) / k;
 
 ## 十四、练习路线
 
+第一列是**学完第几次以后做**。
+
 **必做**
 
-| 题目 | 练什么 |
-|---|---|
-| [洛谷 P3805 【模板】Manacher](https://www.luogu.com.cn/problem/P3805) | 模板 |
-| [力扣 5 最长回文子串](https://leetcode.cn/problems/longest-palindromic-substring/) | 找回原来的位置 |
-| [力扣 647 回文子串](https://leetcode.cn/problems/palindromic-substrings/) | 数个数 |
-| [力扣 2472 不重叠回文子字符串的最大数目](https://leetcode.cn/problems/maximum-number-of-non-overlapping-palindrome-substrings/) | 马上看出是不是回文，加贪心 |
-| [洛谷 P1659 [国家集训队] 拉拉队排练](https://www.luogu.com.cn/problem/P1659) | 每种长度有几个 |
-| [洛谷 P4555 [国家集训队] 最长双回文串](https://www.luogu.com.cn/problem/P4555) | 在每个位置结束的最长回文 |
-| [洛谷 P5410 【模板】扩展 KMP / exKMP（Z 函数）](https://www.luogu.com.cn/problem/P5410) | Z 函数的模板 |
-| [力扣 3031 将单词恢复初始状态所需的最短时间 II](https://leetcode.cn/problems/minimum-time-to-revert-word-to-initial-state-ii/) | Z 函数，一直对到头 |
+| 第几次 | 题目 | 练什么 |
+|---|---|---|
+| 1 | [洛谷 P3805 【模板】Manacher](https://www.luogu.com.cn/problem/P3805) | 模板 |
+| 1 | [力扣 5 最长回文子串](https://leetcode.cn/problems/longest-palindromic-substring/) | 找回原来的位置 |
+| 1 | [力扣 647 回文子串](https://leetcode.cn/problems/palindromic-substrings/) | 数个数 |
+| 2 | [力扣 2472 不重叠回文子字符串的最大数目](https://leetcode.cn/problems/maximum-number-of-non-overlapping-palindrome-substrings/) | 马上看出是不是回文，加贪心 |
+| 2 | [洛谷 P1659 [国家集训队] 拉拉队排练](https://www.luogu.com.cn/problem/P1659) | 每种长度有几个 |
+| 2 | [洛谷 P4555 [国家集训队] 最长双回文串](https://www.luogu.com.cn/problem/P4555) | 在每个位置结束的最长回文 |
+| 3 | [洛谷 P5410 【模板】扩展 KMP / exKMP（Z 函数）](https://www.luogu.com.cn/problem/P5410) | Z 函数的模板 |
+| 3 | [力扣 3031 将单词恢复初始状态所需的最短时间 II](https://leetcode.cn/problems/minimum-time-to-revert-word-to-initial-state-ii/) | Z 函数，一直对到头 |
 
 **巩固**
 
-| 题目 | 练什么 |
-|---|---|
-| [洛谷 P9606 [CERC2019] ABB](https://www.luogu.com.cn/problem/P9606) | 正好到最后的回文 |
-| [力扣 132 分割回文串 II](https://leetcode.cn/problems/palindrome-partitioning-ii/) | 动态规划，马上看出是不是回文 |
-| [力扣 1960 两个回文子字符串长度的最大乘积](https://leetcode.cn/problems/maximum-product-of-the-length-of-two-palindromic-substrings/) | 题目 6，只要奇数长度 |
-| [力扣 3327 判断 DFS 字符串是否是回文串](https://leetcode.cn/problems/check-if-dfs-strings-are-palindromes/) | 一棵子树是连着的一段 |
-| [洛谷 CF1326D2 Prefix-Suffix Palindrome (Hard version)](https://www.luogu.com.cn/problem/CF1326D2) | 先去掉两头，再找回文 |
-| [力扣 2223 构造字符串的总得分和](https://leetcode.cn/problems/sum-of-scores-of-built-strings/) | Z 函数的定义 |
-| [力扣 3303 第一个几乎相等子字符串的下标](https://leetcode.cn/problems/find-the-occurrence-of-first-almost-equal-substring/) | 从前面、从后面各对一次 |
-| [洛谷 P8112 [Cnoi2021] 符文破译](https://www.luogu.com.cn/problem/P8112) | Z 函数，加跳跃游戏 |
+| 第几次 | 题目 | 练什么 |
+|---|---|---|
+| 1 | [洛谷 P9606 [CERC2019] ABB](https://www.luogu.com.cn/problem/P9606) | 正好到最后的回文 |
+| 1 | [洛谷 CF1326D2 Prefix-Suffix Palindrome (Hard version)](https://www.luogu.com.cn/problem/CF1326D2) | 先去掉两头，再找回文 |
+| 2 | [力扣 132 分割回文串 II](https://leetcode.cn/problems/palindrome-partitioning-ii/) | 动态规划，马上看出是不是回文 |
+| 2 | [力扣 1960 两个回文子字符串长度的最大乘积](https://leetcode.cn/problems/maximum-product-of-the-length-of-two-palindromic-substrings/) | 题目 6，只要奇数长度 |
+| 2 | [力扣 3327 判断 DFS 字符串是否是回文串](https://leetcode.cn/problems/check-if-dfs-strings-are-palindromes/) | 一棵子树是连着的一段 |
+| 3 | [力扣 2223 构造字符串的总得分和](https://leetcode.cn/problems/sum-of-scores-of-built-strings/) | Z 函数的定义 |
+| 3 | [力扣 3303 第一个几乎相等子字符串的下标](https://leetcode.cn/problems/find-the-occurrence-of-first-almost-equal-substring/) | 从前面、从后面各对一次 |
+| 3 | [洛谷 P8112 [Cnoi2021] 符文破译](https://www.luogu.com.cn/problem/P8112) | Z 函数，加跳跃游戏 |
 
 **挑战**
 
-| 题目 | 练什么 |
-|---|---|
-| [洛谷 P5446 [THUPC 2018] 绿绿和串串](https://www.luogu.com.cn/problem/P5446) | 从后往前推 |
-| [洛谷 P3501 [POI 2010] ANT-Antisymmetry](https://www.luogu.com.cn/problem/P3501) | 不是"一样"，是"相反" |
-| [洛谷 P4287 [SHOI2011] 双倍回文](https://www.luogu.com.cn/problem/P4287) | 回文里面还有回文 |
-| [洛谷 CF17E Palisection](https://www.luogu.com.cn/problem/CF17E) | 总数减去不相交的，用差分 |
-| [洛谷 P6216 回文匹配](https://www.luogu.com.cn/problem/P6216) | KMP 加 Manacher，两次前缀和 |
-| [洛谷 P7114 [NOIP2020] 字符串匹配](https://www.luogu.com.cn/problem/P7114) | Z 函数看能重复几次 |
+| 第几次 | 题目 | 练什么 |
+|---|---|---|
+| 2 | [洛谷 P5446 [THUPC 2018] 绿绿和串串](https://www.luogu.com.cn/problem/P5446) | 从后往前推 |
+| 2 | [洛谷 P3501 [POI 2010] ANT-Antisymmetry](https://www.luogu.com.cn/problem/P3501) | 不是"一样"，是"相反" |
+| 2 | [洛谷 P4287 [SHOI2011] 双倍回文](https://www.luogu.com.cn/problem/P4287) | 回文里面还有回文 |
+| 2 | [洛谷 CF17E Palisection](https://www.luogu.com.cn/problem/CF17E) | 总数减去不相交的，用差分 |
+| 2 | [洛谷 P6216 回文匹配](https://www.luogu.com.cn/problem/P6216) | KMP 加 Manacher，两次前缀和 |
+| 3 | [洛谷 P7114 [NOIP2020] 字符串匹配](https://www.luogu.com.cn/problem/P7114) | Z 函数看能重复几次 |
+
+提示和上面的顺序一样，想过之后再点开：
 
 <details>
 <summary>P9606 的提示</summary>
@@ -785,6 +795,15 @@ return (n + k - 1) / k;
 只能加在后面。先找一段回文，它正好到字符串的最后，而且最长。它前面还有几个字符，就要在后面加几个。
 
 怎么找？从左往右，第一个满足 i + p[i] = n 的中心（n 是塞了 # 以后的长度）。它最靠左，所以最长。
+
+</details>
+
+<details>
+<summary>CF1326D2 的提示</summary>
+
+先从两头往中间走，左右一样的，都要。走到不一样的地方停下来。
+
+中间剩下的，只能要它开头的一段回文，或者结尾的一段回文，两个里面选长的。开头的最长回文，就是最大的、满足 i - p[i] + 1 = 0 的中心。
 
 </details>
 
@@ -810,15 +829,6 @@ f[j] 是前 j 个字符，最少分成几段，f[0] = 0。试最后一段从哪�
 <summary>3327 的提示</summary>
 
 不用每个点都走一遍。只对根走一遍，得到一个长度是 n 的字符串，每个点的结果，都是它里面<b>连着的一段</b>。走的时候记下每个点从哪里开始、到哪里结束，再用题目 4 的办法看是不是回文。
-
-</details>
-
-<details>
-<summary>CF1326D2 的提示</summary>
-
-先从两头往中间走，左右一样的，都要。走到不一样的地方停下来。
-
-中间剩下的，只能要它开头的一段回文，或者结尾的一段回文，两个里面选长的。开头的最长回文，就是最大的、满足 i - p[i] + 1 = 0 的中心。
 
 </details>
 

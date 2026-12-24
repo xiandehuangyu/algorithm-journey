@@ -9,7 +9,13 @@
 - 知道它什么时候会出错，怎么写才几乎不会出错
 - 说清楚哈希表、布隆过滤器、一致性哈希是怎么回事，为什么它们这么快、这么省内存
 
-前 6 道题是做题用的，叫**字符串哈希**。后 4 道是讲原理的，工作和面试里常用。可以分两次学。
+这一章有 10 道题，分三次学。前 6 道是做题用的，叫**字符串哈希**。后 4 道是讲原理的，工作和面试里常用。每学完一次，就去[练习路线](#十七练习路线)里，把写着这一次的题做了，再学下一次。
+
+| 第几次 | 题目 | 学什么 |
+|---|---|---|
+| 1 | [把字符串变成一个数](#一把字符串变成一个数)、[1. 有几个不同的字符串](#二题目-1有几个不同的字符串)、[会不会出错](#三会不会出错)、[2. 每种数字都一样多](#四题目-2每种数字都一样多)、[3. 一段子串的哈希值](#五题目-3一段子串的哈希值) | 把一段字符变成一个数，怎么写才不会出错 |
+| 2 | [4. 接几次才能找到](#六题目-4接几次才能找到)、[5. 所有单词连在一起](#七题目-5所有单词连在一起)、[6. 最多改 3 个字符](#八题目-6最多改-3-个字符)、[哈希能代替前面学过的算法吗](#九哈希能代替前面学过的算法吗) | 用它来做题 |
+| 3 | [哈希函数有什么特点](#十哈希函数有什么特点)、[7. 100 亿个字符串，哪个最多](#十一题目-7100-亿个字符串哪个最多)、[8. 自己写一个哈希表](#十二题目-8自己写一个哈希表)、[9. 100 亿个网址的黑名单](#十三题目-9100-亿个网址的黑名单)、[10. 加一台机器，少搬一点](#十四题目-10加一台机器少搬一点) | 哈希函数、哈希表、布隆过滤器、一致性哈希 |
 
 ---
 
@@ -1043,43 +1049,47 @@ int find(const string& key) {
 
 ## 十七、练习路线
 
+第一列是**学完第几次以后做**。
+
 **必做**
 
-| 题目 | 练什么 |
-|---|---|
-| [洛谷 P3370 【模板】字符串哈希](https://www.luogu.com.cn/problem/P3370) | 整个字符串的哈希值 |
-| [力扣 2168 每个数字的频率都相同的不同子字符串的数量](https://leetcode.cn/problems/unique-substrings-with-equal-digit-frequency/)（会员题） | 用哈希值去重 |
-| [力扣 28 找出字符串中第一个匹配项的下标](https://leetcode.cn/problems/find-the-index-of-the-first-occurrence-in-a-string/) | 一段子串的哈希值 |
-| [力扣 686 重复叠加字符串匹配](https://leetcode.cn/problems/repeated-string-match/) | 想清楚要接多长 |
-| [力扣 30 串联所有单词的子串](https://leetcode.cn/problems/substring-with-concatenation-of-all-words/) | 哈希加滑动窗口 |
-| [洛谷 P3763 [TJOI2017] DNA](https://www.luogu.com.cn/problem/P3763) | 二分加哈希，往前跳 |
-| [力扣 706 设计哈希映射](https://leetcode.cn/problems/design-hashmap/) | 哈希表的原理 |
+| 第几次 | 题目 | 练什么 |
+|---|---|---|
+| 1 | [洛谷 P3370 【模板】字符串哈希](https://www.luogu.com.cn/problem/P3370) | 整个字符串的哈希值 |
+| 1 | [力扣 2168 每个数字的频率都相同的不同子字符串的数量](https://leetcode.cn/problems/unique-substrings-with-equal-digit-frequency/)（会员题） | 用哈希值去重 |
+| 1 | [力扣 28 找出字符串中第一个匹配项的下标](https://leetcode.cn/problems/find-the-index-of-the-first-occurrence-in-a-string/) | 一段子串的哈希值 |
+| 2 | [力扣 686 重复叠加字符串匹配](https://leetcode.cn/problems/repeated-string-match/) | 想清楚要接多长 |
+| 2 | [力扣 30 串联所有单词的子串](https://leetcode.cn/problems/substring-with-concatenation-of-all-words/) | 哈希加滑动窗口 |
+| 2 | [洛谷 P3763 [TJOI2017] DNA](https://www.luogu.com.cn/problem/P3763) | 二分加哈希，往前跳 |
+| 3 | [力扣 706 设计哈希映射](https://leetcode.cn/problems/design-hashmap/) | 哈希表的原理 |
 
 **巩固**
 
-| 题目 | 练什么 |
-|---|---|
-| [洛谷 P10468 兔子与兔子](https://www.luogu.com.cn/problem/P10468) | 任意两段是不是一样 |
-| [力扣 187 重复的DNA序列](https://leetcode.cn/problems/repeated-dna-sequences/) | 不会碰撞的写法 |
-| [力扣 2261 含最多 K 个可整除元素的子数组](https://leetcode.cn/problems/k-divisible-elements-subarrays/) | 数组也能算哈希值 |
-| [力扣 1316 不同的循环子字符串](https://leetcode.cn/problems/distinct-echo-substrings/) | 比较前后两半 |
-| [力扣 1147 段式回文](https://leetcode.cn/problems/longest-chunked-palindrome-decomposition/) | 从两头往中间 |
-| [力扣 2156 查找给定哈希值的子串](https://leetcode.cn/problems/find-substring-with-given-hash-value/) | 自己推怎么移动一格 |
-| [力扣 1044 最长重复子串](https://leetcode.cn/problems/longest-duplicate-substring/) | 二分长度 |
-| [洛谷 P2852 [USACO06DEC] Milk Patterns G](https://www.luogu.com.cn/problem/P2852) | 出现 K 次 |
-| [洛谷 P11615 【模板】哈希表](https://www.luogu.com.cn/problem/P11615) | 500 万个数，自己写哈希表 |
+| 第几次 | 题目 | 练什么 |
+|---|---|---|
+| 1 | [洛谷 P10468 兔子与兔子](https://www.luogu.com.cn/problem/P10468) | 任意两段是不是一样 |
+| 1 | [力扣 187 重复的DNA序列](https://leetcode.cn/problems/repeated-dna-sequences/) | 不会碰撞的写法 |
+| 1 | [力扣 2261 含最多 K 个可整除元素的子数组](https://leetcode.cn/problems/k-divisible-elements-subarrays/) | 数组也能算哈希值 |
+| 1 | [力扣 1316 不同的循环子字符串](https://leetcode.cn/problems/distinct-echo-substrings/) | 比较前后两半 |
+| 1 | [力扣 1147 段式回文](https://leetcode.cn/problems/longest-chunked-palindrome-decomposition/) | 从两头往中间 |
+| 1 | [力扣 2156 查找给定哈希值的子串](https://leetcode.cn/problems/find-substring-with-given-hash-value/) | 自己推怎么移动一格 |
+| 2 | [力扣 1044 最长重复子串](https://leetcode.cn/problems/longest-duplicate-substring/) | 二分长度 |
+| 2 | [洛谷 P2852 [USACO06DEC] Milk Patterns G](https://www.luogu.com.cn/problem/P2852) | 出现 K 次 |
+| 3 | [洛谷 P11615 【模板】哈希表](https://www.luogu.com.cn/problem/P11615) | 500 万个数，自己写哈希表 |
 
 **挑战**
 
-| 题目 | 练什么 |
-|---|---|
-| [力扣 1923 最长公共子路径](https://leetcode.cn/problems/longest-common-subpath/) | 很多个数组的公共部分 |
-| [洛谷 P4503 [CTSC2014] 企鹅 QQ](https://www.luogu.com.cn/problem/P4503) | 去掉一个字符以后的哈希值 |
-| [洛谷 P6739 [BalticOI 2014] Three Friends (Day1)](https://www.luogu.com.cn/problem/P6739) | 把两段拼起来 |
-| [洛谷 P3538 [POI 2012] OKR-A Horrible Poem](https://www.luogu.com.cn/problem/P3538) | 用哈希看循环节 |
-| [洛谷 P3498 [POI 2010] KOR-Beads](https://www.luogu.com.cn/problem/P3498) | 正着反着算一样 |
-| [洛谷 P4398 [JSOI2008] Blue Mary的战役地图](https://www.luogu.com.cn/problem/P4398) | 一个方块的哈希值 |
-| [洛谷 P12197 Hash Killer I](https://www.luogu.com.cn/problem/P12197) | 自己造数据，卡自然溢出 |
+| 第几次 | 题目 | 练什么 |
+|---|---|---|
+| 1 | [洛谷 P12197 Hash Killer I](https://www.luogu.com.cn/problem/P12197) | 自己造数据，卡自然溢出 |
+| 2 | [力扣 1923 最长公共子路径](https://leetcode.cn/problems/longest-common-subpath/) | 很多个数组的公共部分 |
+| 2 | [洛谷 P4503 [CTSC2014] 企鹅 QQ](https://www.luogu.com.cn/problem/P4503) | 去掉一个字符以后的哈希值 |
+| 2 | [洛谷 P6739 [BalticOI 2014] Three Friends (Day1)](https://www.luogu.com.cn/problem/P6739) | 把两段拼起来 |
+| 2 | [洛谷 P3538 [POI 2012] OKR-A Horrible Poem](https://www.luogu.com.cn/problem/P3538) | 用哈希看循环节 |
+| 2 | [洛谷 P3498 [POI 2010] KOR-Beads](https://www.luogu.com.cn/problem/P3498) | 正着反着算一样 |
+| 2 | [洛谷 P4398 [JSOI2008] Blue Mary的战役地图](https://www.luogu.com.cn/problem/P4398) | 一个方块的哈希值 |
+
+提示和上面的顺序一样，想过之后再点开：
 
 <details>
 <summary>P10468 的提示</summary>
@@ -1153,6 +1163,15 @@ int find(const string& key) {
 </details>
 
 <details>
+<summary>P12197 的提示</summary>
+
+第三节的 S 和 T，长度都是 1024，不管 B 是哪个奇数都会碰撞。把 T 接在 S 后面，正好就是再接一次的那个字符串，l 就选 1024。
+
+B 是偶数的时候，只有最后 64 个字符有用。这个字符串里，也有很多段，最后 64 个一样，前面不一样，所以也会碰撞。
+
+</details>
+
+<details>
 <summary>1923 的提示</summary>
 
 二分长度。每个人的路，把所有这么长的一段的哈希值<b>先去重</b>，再每种值加 1。有一种值加到了 m，就是所有人都走过。
@@ -1207,15 +1226,6 @@ d 一定能整除总长度。从总长度开始，它的每个质因子都试着
 第二次要<b>换一个 B</b>。如果两次用同一个，第 1 行第 2 个，和第 2 行第 1 个，乘的次方是一样的，它们换一下位置就分不出来了。
 
 枚举 k，把第一张图所有的方块放进 <code>unordered_set</code>，再看第二张图的方块在不在里面。
-
-</details>
-
-<details>
-<summary>P12197 的提示</summary>
-
-第三节的 S 和 T，长度都是 1024，不管 B 是哪个奇数都会碰撞。把 T 接在 S 后面，正好就是再接一次的那个字符串，l 就选 1024。
-
-B 是偶数的时候，只有最后 64 个字符有用。这个字符串里，也有很多段，最后 64 个一样，前面不一样，所以也会碰撞。
 
 </details>
 

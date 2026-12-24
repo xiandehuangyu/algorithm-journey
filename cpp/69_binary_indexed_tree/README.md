@@ -10,11 +10,13 @@
 - 看到"前面有几个比它小的"，马上想到把数值当下标
 - 询问不好回答的时候，先全部读进来，换一个顺序再回答
 
-内容比较多，可以分三次学：
+这一章有 10 道题，分三次学。每学完一次，就去[练习路线](#十四练习路线)里，把写着这一次的题做了，再学下一次。
 
-- **第一次**：第一到四节。树状数组是什么，一维的三种用法
-- **第二次**：第七到十一节。用它来做题，这一部分考得最多
-- **第三次**：第五、六节。二维的，用得最少，放在最后看也没有关系
+| 第几次 | 题目 | 学什么 |
+|---|---|---|
+| 1 | [树状数组：一格管一段](#一树状数组一格管一段)、[1. 改一个数，问一段的和](#二题目-1改一个数问一段的和)、[2. 一段都加上，问一个数](#三题目-2一段都加上问一个数)、[3. 一段都加上，问一段的和](#四题目-3一段都加上问一段的和) | 每一格管哪一段；一维的三种用法 |
+| 2 | [6. 逆序对](#七题目-6逆序对)、[7. 三个递增的数](#八题目-7三个递增的数)、[8. 最长的递增子序列有几个](#九题目-8最长的递增子序列有几个)、[9. 一段里有几种颜色](#十题目-9一段里有几种颜色)、[10. 变成回文，最少交换几次](#十一题目-10变成回文最少交换几次) | 把数值当下标；换一个顺序回答。这一部分考得最多 |
+| 3 | [4. 二维的，改一个格子，问一个矩形](#五题目-4二维的改一个格子问一个矩形)、[5. 二维的，矩形都加上，问一个矩形](#六题目-5二维的矩形都加上问一个矩形) | 二维的，用得最少，所以放在最后学 |
 
 ---
 
@@ -48,9 +50,15 @@
 
 ### 每一格管哪一段
 
-8、12、13 的二进制是 `1000`、`1100`、`1101`。最右边的 1 代表几，就记几天的。第 17 章学过，**最右边的 1，就是 `i & -i`**。
+再看一遍怎么拆，每次都从最后一段拆起：
 
-> **`t[i]` 管着从 i 往左数 `i & -i` 个数，存它们的和。**
+- 13 是 `1101`，最右边的 1 代表 1，最后一段就是 1 天。去掉它，剩下 12
+- 12 是 `1100`，最右边的 1 代表 4，最后一段就是 4 天。去掉它，剩下 8
+- 8 是 `1000`，最右边的 1 代表 8，最后一段就是 8 天。去掉它，剩下 0
+
+所以每一格只管自己的最后一段，**最右边的 1 代表几，就管几个**。第 17 章学过，最右边的 1 就是 `i & -i`。
+
+> **`t[i]` 管着从 i 开始往左数，一共 `i & -i` 个数（包括第 i 个），存它们的和。**
 
 | i | 二进制 | `i & -i` | 管哪几个数 |
 |---|---|---|---|
@@ -480,6 +488,12 @@ void update(int x, int y, int v) {
 
 加起来是 24。直接加，检查一下：5 + 5 + 0 + 5 + 6 + 1 + 0 + 1 + 1 = 24。
 
+程序里不会一个一个乘，用的是四个和：
+
+| d 的和 | i × d 的和 | j × d 的和 | i × j × d 的和 | 套公式，x 和 y 都是 3 |
+|---|---|---|---|---|
+| 1 | 2 | 2 | 24 | 4 × 4 × 1 - 4 × 2 - 4 × 2 + 24 = 24 |
+
 ### 核心代码
 
 ```cpp
@@ -715,6 +729,8 @@ for (int i = x; i <= m; i += i & -i) merge(t[i], s);
 
 以 v 结尾的最长的一个，去掉 v，剩下的一定是以更小的数结尾的，而且是最长的。反过来，每一个那样的，接上 v 就是一个。所以个数一样多。
 
+问的时候，拆成的几段没有重叠，所以同一个也不会被加两次。
+
 **第一节说最大值减不回去，不能放进树状数组，为什么这里可以？** 因为有两个条件正好满足：
 
 - 只问"前 x - 1 个"，不用减
@@ -853,7 +869,7 @@ for (int i = 0; i < n; i++) {
 | ABAB | 1 次 | 1 次 |
 | AABB | 2 次 | 2 次 |
 
-先出现的放在外面，从来不会更差。任何两对都是这样，所以全部按先后排，加起来就最少。
+总的次数，就是每两对之间的次数，全部加起来。先出现的放在外面，每两对之间都不会更差，所以全部按先后排，加起来就最少。
 
 单独在中间的那一个，不影响这个选择：一对字母如果都在它的同一边，就一定要有一个跨过去，在两边就不用。怎么排都一样。
 
@@ -911,47 +927,51 @@ for (int i = 0; i < n; i++) {
 
 ## 十四、练习路线
 
+第一列是**学完第几次以后做**。
+
 **必做**
 
-| 题目 | 练什么 |
-|---|---|
-| [洛谷 P3374 【模板】树状数组 1](https://www.luogu.com.cn/problem/P3374) | 默写 `add` 和 `sum` |
-| [洛谷 P3368 【模板】树状数组 2](https://www.luogu.com.cn/problem/P3368) | 里面放差分 |
-| [洛谷 P3372 【模板】线段树 1](https://www.luogu.com.cn/problem/P3372) | 两个一起用 |
-| [洛谷 P1908 逆序对](https://www.luogu.com.cn/problem/P1908) | 数值当下标，离散化 |
-| [洛谷 P1637 三元上升子序列](https://www.luogu.com.cn/problem/P1637) | 一个一个接上去 |
-| [洛谷 P1972 [SDOI2009] HH 的项链](https://www.luogu.com.cn/problem/P1972) | 离线 |
-| [力扣 2193 得到回文串的最少操作次数](https://leetcode.cn/problems/minimum-number-of-moves-to-make-palindrome/) | 交换挨着的，就是逆序对 |
+| 第几次 | 题目 | 练什么 |
+|---|---|---|
+| 1 | [洛谷 P3374 【模板】树状数组 1](https://www.luogu.com.cn/problem/P3374) | 默写 `add` 和 `sum` |
+| 1 | [洛谷 P3368 【模板】树状数组 2](https://www.luogu.com.cn/problem/P3368) | 里面放差分 |
+| 1 | [洛谷 P3372 【模板】线段树 1](https://www.luogu.com.cn/problem/P3372) | 两个一起用 |
+| 2 | [洛谷 P1908 逆序对](https://www.luogu.com.cn/problem/P1908) | 数值当下标，离散化 |
+| 2 | [洛谷 P1637 三元上升子序列](https://www.luogu.com.cn/problem/P1637) | 一个一个接上去 |
+| 2 | [洛谷 P1972 [SDOI2009] HH 的项链](https://www.luogu.com.cn/problem/P1972) | 离线 |
+| 2 | [力扣 2193 得到回文串的最少操作次数](https://leetcode.cn/problems/minimum-number-of-moves-to-make-palindrome/) | 交换挨着的，就是逆序对 |
 
 **巩固**
 
-| 题目 | 练什么 |
-|---|---|
-| [力扣 673 最长递增子序列的个数](https://leetcode.cn/problems/number-of-longest-increasing-subsequence/) | 放最大值，还有个数 |
-| [力扣 308 二维区域和检索 - 矩阵可修改](https://leetcode.cn/problems/range-sum-query-2d-mutable/)（会员题） | 二维 |
-| [洛谷 P4514 上帝造题的七分钟](https://www.luogu.com.cn/problem/P4514) | 二维，四个一起用 |
-| [力扣 307 区域和检索 - 数组可修改](https://leetcode.cn/problems/range-sum-query-mutable/) | "改成"和"加上" |
-| [力扣 1409 查询带键的排列](https://leetcode.cn/problems/queries-on-a-permutation-with-key/) | 前面留空位 |
-| [力扣 1395 统计作战单位数](https://leetcode.cn/problems/count-number-of-teams/) | 递增和递减 |
-| [洛谷 P1774 最接近神的人](https://www.luogu.com.cn/problem/P1774) | 逆序对 |
-| [洛谷 P5149 会议座位](https://www.luogu.com.cn/problem/P5149) | 名字换成编号 |
-| [洛谷 P5057 [CQOI2006] 简单题](https://www.luogu.com.cn/problem/P5057) | 反转一段 |
-| [力扣 1649 通过指令创建有序数组](https://leetcode.cn/problems/create-sorted-array-through-instructions/) | 一边放一边问 |
-| [洛谷 P4054 [JSOI2009] 计数问题](https://www.luogu.com.cn/problem/P4054) | 二维，每种颜色一个 |
+| 第几次 | 题目 | 练什么 |
+|---|---|---|
+| 1 | [力扣 307 区域和检索 - 数组可修改](https://leetcode.cn/problems/range-sum-query-mutable/) | "改成"和"加上" |
+| 1 | [力扣 1409 查询带键的排列](https://leetcode.cn/problems/queries-on-a-permutation-with-key/) | 前面留空位 |
+| 1 | [洛谷 P5057 [CQOI2006] 简单题](https://www.luogu.com.cn/problem/P5057) | 反转一段 |
+| 2 | [力扣 673 最长递增子序列的个数](https://leetcode.cn/problems/number-of-longest-increasing-subsequence/) | 放最大值，还有个数 |
+| 2 | [力扣 1395 统计作战单位数](https://leetcode.cn/problems/count-number-of-teams/) | 递增和递减 |
+| 2 | [洛谷 P1774 最接近神的人](https://www.luogu.com.cn/problem/P1774) | 逆序对 |
+| 2 | [洛谷 P5149 会议座位](https://www.luogu.com.cn/problem/P5149) | 名字换成编号 |
+| 2 | [力扣 1649 通过指令创建有序数组](https://leetcode.cn/problems/create-sorted-array-through-instructions/) | 一边放一边问 |
+| 3 | [力扣 308 二维区域和检索 - 矩阵可修改](https://leetcode.cn/problems/range-sum-query-2d-mutable/)（会员题） | 二维 |
+| 3 | [洛谷 P4514 上帝造题的七分钟](https://www.luogu.com.cn/problem/P4514) | 二维，四个一起用 |
+| 3 | [洛谷 P4054 [JSOI2009] 计数问题](https://www.luogu.com.cn/problem/P4054) | 二维，每种颜色一个 |
 
 **挑战**
 
-| 题目 | 练什么 |
-|---|---|
-| [力扣 2179 统计数组中好三元组数目](https://leetcode.cn/problems/count-good-triplets-in-an-array/) | 换编号，变成题目 7 |
-| [力扣 2426 满足不等式的数对数目](https://leetcode.cn/problems/number-of-pairs-satisfying-inequality/) | 移项 |
-| [洛谷 P1966 [NOIP 2013 提高组] 火柴排队](https://www.luogu.com.cn/problem/P1966) | 换编号，变成逆序对 |
-| [力扣 3187 数组中的峰值](https://leetcode.cn/problems/peaks-in-array/) | 改一个，影响三个 |
-| [洛谷 P4113 [HEOI2012] 采花](https://www.luogu.com.cn/problem/P4113) | 题目 9 的变化 |
-| [洛谷 P2345 [USACO04OPEN] MooFest G](https://www.luogu.com.cn/problem/P2345) | 个数和总和一起用 |
-| [洛谷 P6278 [USACO20OPEN] Haircut G](https://www.luogu.com.cn/problem/P6278) | 每个逆序对从什么时候开始算 |
-| [力扣 1505 最多 K 次交换相邻数位后得到的最小整数](https://leetcode.cn/problems/minimum-possible-integer-after-at-most-k-adjacent-swaps-on-digits/) | 贪心，数还剩几个 |
-| [洛谷 P3431 [POI 2005] AUT-The Bus](https://www.luogu.com.cn/problem/P3431) | 前几个里的最大值 |
+| 第几次 | 题目 | 练什么 |
+|---|---|---|
+| 1 | [力扣 3187 数组中的峰值](https://leetcode.cn/problems/peaks-in-array/) | 改一个，影响三个 |
+| 2 | [力扣 2179 统计数组中好三元组数目](https://leetcode.cn/problems/count-good-triplets-in-an-array/) | 换编号，变成题目 7 |
+| 2 | [力扣 2426 满足不等式的数对数目](https://leetcode.cn/problems/number-of-pairs-satisfying-inequality/) | 移项 |
+| 2 | [洛谷 P1966 [NOIP 2013 提高组] 火柴排队](https://www.luogu.com.cn/problem/P1966) | 换编号，变成逆序对 |
+| 2 | [洛谷 P4113 [HEOI2012] 采花](https://www.luogu.com.cn/problem/P4113) | 题目 9 的变化 |
+| 2 | [洛谷 P2345 [USACO04OPEN] MooFest G](https://www.luogu.com.cn/problem/P2345) | 个数和总和一起用 |
+| 2 | [洛谷 P6278 [USACO20OPEN] Haircut G](https://www.luogu.com.cn/problem/P6278) | 每个逆序对从什么时候开始算 |
+| 2 | [力扣 1505 最多 K 次交换相邻数位后得到的最小整数](https://leetcode.cn/problems/minimum-possible-integer-after-at-most-k-adjacent-swaps-on-digits/) | 贪心，数还剩几个 |
+| 2 | [洛谷 P3431 [POI 2005] AUT-The Bus](https://www.luogu.com.cn/problem/P3431) | 前几个里的最大值 |
+
+提示和上面的顺序一样，想过之后再点开：
 
 <details>
 <summary>307 的提示</summary>
@@ -968,6 +988,13 @@ for (int i = 0; i < n; i++) {
 每次都要放到最前面，那就在前面留好空位。一共 q 次询问，就留 q 个空位，数字 v 一开始放在第 q + v 个位置。每次移动，放到最靠右的一个空位里。
 
 有数的位置放 1，空的放 0。一个数现在排第几，就是它前面有几个 1。
+
+</details>
+
+<details>
+<summary>P5057 的提示</summary>
+
+只关心一个数被反转了奇数次，还是偶数次。反转一段，就是这一段都加 1，和题目 2 一样。问的时候，<code>sum(x)</code> 是奇数就输出 1，是偶数就输出 0。
 
 </details>
 
@@ -997,13 +1024,6 @@ for (int i = 0; i < n; i++) {
 </details>
 
 <details>
-<summary>P5057 的提示</summary>
-
-只关心一个数被反转了奇数次，还是偶数次。反转一段，就是这一段都加 1，和题目 2 一样。问的时候，<code>sum(x)</code> 是奇数就输出 1，是偶数就输出 0。
-
-</details>
-
-<details>
 <summary>1649 的提示</summary>
 
 放进去之前先问：比 x 小的有 <code>sum(x - 1)</code> 个，比 x 大的有"已经放进去的个数 - <code>sum(x)</code>"个。取小的那个，加到答案里。
@@ -1018,6 +1038,17 @@ for (int i = 0; i < n; i++) {
 权值只有 100 种，每一种开一个二维的树状数组，就是题目 4。格子的权值是 c，就在第 c 个里面放 1。
 
 把一个格子从 c 改成 d：第 c 个减 1，第 d 个加 1。300 × 300 × 100 个 <code>int</code>，约 36M。
+
+</details>
+
+<details>
+<summary>3187 的提示</summary>
+
+树状数组里放 0 和 1：这个位置是峰值，放 1。
+
+改一个数，只会影响它自己和左右两个。这三个位置，先把旧的减掉，改完再重新看一遍，加上新的。
+
+问 l 到 r，两头的不算，所以是 l + 1 到 r - 1 的和。如果不到 3 个数，答案是 0。
 
 </details>
 
@@ -1049,17 +1080,6 @@ c 最小是 -20000，加上 diff 最小是 -30000，所以下标都加上 30001�
 要让距离最小，第一盒里第 k 小的，应该对着第二盒里第 k 小的。
 
 所以第一盒的第 i 根，看看它是第几小，再看第二盒里同样第几小的在哪个位置，记作 <code>to[i]</code>。这一排数要变成 1 2 3 …，每次交换挨着的两个，就是逆序对。两盒都可以动，但是动哪一盒，次数都一样。
-
-</details>
-
-<details>
-<summary>3187 的提示</summary>
-
-树状数组里放 0 和 1：这个位置是峰值，放 1。
-
-改一个数，只会影响它自己和左右两个。这三个位置，先把旧的减掉，改完再重新看一遍，加上新的。
-
-问 l 到 r，两头的不算，所以是 l + 1 到 r - 1 的和。如果不到 3 个数，答案是 0。
 
 </details>
 
