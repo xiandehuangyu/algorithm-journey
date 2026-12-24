@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 61 个知识点，对应 `class001` ~ `class086`。**
+**目前完成了前 62 个知识点，对应 `class001` ~ `class087`。**
 
 ## 目录
 
@@ -72,6 +72,7 @@
 | 59 | [动态规划：少试一些](59_dp_optimize_enumeration/README.md) | class082 ~ 083 | ★★★ 买卖股票六道题；把"每格要试很多种"变快 |
 | 60 | [数位动态规划](60_digit_dp/README.md) | class084 ~ 085 | ★★★ 一到 n 里有几个数满足条件；一份模板，换"要记住什么" |
 | 61 | [动态规划：写出具体的方案](61_restore_choice/README.md) | class086 | ★★ 不只算最多是多少，还要写出选了哪些 |
+| 62 | [动态规划：看数据量选写法](62_dp_by_data_size/README.md) | class087（088 只有讲义） | ★★ 数太大不能当下标怎么办；最后有整个动态规划的总结 |
 
 ## 怎么学
 
@@ -479,5 +480,9 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class086/Code03_LIS | 61_restore_choice/03_lis_smallest.cpp |
 | class086/Code04_Diving1 | 61_restore_choice/04_diving.cpp |
 | class086/Code04_Diving2 | 61_restore_choice/04_diving.cpp |
+| class087/Code01_BuyMonster | 62_dp_by_data_size/01_buy_monster.cpp |
+| class087/Code02_PickNumbersClosedSum | 62_dp_by_data_size/02_pick_numbers.cpp |
+| class087/Code03_PermutationLCS | 62_dp_by_data_size/03_permutation_lcs.cpp |
+| class087/Code04_MakeArrayStrictlyIncreasing | 62_dp_by_data_size/04_make_increasing.cpp |
 
 </details>
