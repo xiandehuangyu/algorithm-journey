@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 66 个知识点，对应 `class001` ~ `class096`。**
+**目前完成了前 64 个知识点，对应 `class001` ~ `class096`。**
 
 ## 目录
 
@@ -73,9 +73,7 @@
 | 60 | [数位动态规划](60_digit_dp/README.md) | class084 ~ 085 | ★★★ 一到 n 里有几个数满足条件；一份模板，换"要记住什么" |
 | 61 | [动态规划：写出具体的方案](61_restore_choice/README.md) | class086 | ★★ 不只算最多是多少，还要写出选了哪些 |
 | 62 | [动态规划：看数据量选写法](62_dp_by_data_size/README.md) | class087（088 只有讲义） | ★★ 数太大不能当下标怎么办；最后有整个动态规划的总结 |
-| 63 | [贪心（一）：排序、会议、堆、数学](63_greedy_1/README.md) | class089 ~ 090 | ★★★ 怎么确认贪心是对的；三种会议题；先选上再反悔 |
-| 64 | [贪心（二）：扫一遍、配对、反悔、最窄的区间](64_greedy_2/README.md) | class091 ~ 092 | ★★★ 自己推出按什么排序；不够了再反悔；每次只动最小的 |
-| 65 | [贪心（三）：最远能到哪、过河、先排序再选](65_greedy_3/README.md) | class093 ~ 094 | ★★ 几步以内最远能到哪；找最堵的地方；先推出顺序再背包 |
+| 63 | [贪心](63_greedy/README.md) | class089 ~ 094 | ★★★ 有 35 道题，分十二次学。怎么确认贪心是对的；按什么排序；先选上再反悔；最远能到哪 |
 | 66 | [博弈：必胜必败、Nim、SG 值](66_game_theory/README.md) | class095 ~ 096 | ★★ 两个人轮流玩，谁会赢；先打表找规律；把大游戏拆成小游戏 |
 
 ## 怎么学
@@ -90,7 +88,7 @@
 6. **做练习**：每章最后的"练习路线"，先做"必做"，有余力再做"巩固"和"挑战"。提示是折叠的，想过之后再点开。
 7. **隔几天再写一次**：不看任何资料，能写出来才是真的会了。
 
-一章不用一天学完。第 04、11、12、13、23、24、30、31、34、35、36、37、39、41、43、45、47、48、51、52、53、54、55、56、57、58、59、60、63、64 章比较重要，值得多花时间。第 23 章有 16 道题，开头写了怎么分成四次学。
+一章不用一天学完。第 04、11、12、13、23、24、30、31、34、35、36、37、39、41、43、45、47、48、51、52、53、54、55、56、57、58、59、60、63 章比较重要，值得多花时间。第 23 章有 16 道题，开头写了怎么分成四次学。
 
 ## 怎么运行
 
@@ -488,44 +486,44 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class087/Code02_PickNumbersClosedSum | 62_dp_by_data_size/02_pick_numbers.cpp |
 | class087/Code03_PermutationLCS | 62_dp_by_data_size/03_permutation_lcs.cpp |
 | class087/Code04_MakeArrayStrictlyIncreasing | 62_dp_by_data_size/04_make_increasing.cpp |
-| class089/Code01_LargestNumber | 63_greedy_1/01_largest_number.cpp |
-| class089/Code02_TwoCityScheduling | 63_greedy_1/02_two_city.cpp |
-| class089/Code03_MinimumNumberEatOranges | 63_greedy_1/10_eat_oranges.cpp |
-| class089/Code04_MeetingRoomsII | 63_greedy_1/03_meeting_rooms.cpp |
-| class089/Code05_CourseScheduleIII | 63_greedy_1/07_course_schedule.cpp |
-| class089/Code06_MinimumCostToConnectSticks1 | 63_greedy_1/09_merge_sticks.cpp |
-| class089/Code06_MinimumCostToConnectSticks2 | 63_greedy_1/09_merge_sticks.cpp |
-| class090/Code01_CuttingBamboo | 63_greedy_1/11_cut_bamboo.cpp |
-| class090/Code02_MaximumProduct | 63_greedy_1/12_split_k.cpp |
-| class090/Code03_MeetingMonopoly1 | 63_greedy_1/04_no_overlap.cpp |
-| class090/Code03_MeetingMonopoly2 | 63_greedy_1/05_contests.cpp |
-| class090/Code04_MeetingOneDay | 63_greedy_1/06_one_day_events.cpp |
-| class090/Code05_IPO | 63_greedy_1/08_ipo.cpp |
-| class090/Code06_AbsoluteValueAddToArray | 63_greedy_1/13_add_differences.cpp |
-| class091/Code01_ShortestUnsortedContinuousSubarray | 64_greedy_2/01_shortest_unsorted.cpp |
-| class091/Code02_SmallestRange | 64_greedy_2/11_smallest_range.cpp |
-| class091/Code03_GroupBuyTickets1 | 64_greedy_2/10_group_tickets.cpp |
-| class091/Code03_GroupBuyTickets2 | 64_greedy_2/10_group_tickets.cpp |
-| class091/Code04_SplitMinimumAverageSum | 64_greedy_2/05_min_average_sum.cpp |
-| class091/Code05_MinimalBatteryPower | 64_greedy_2/07_initial_energy.cpp |
-| class091/Code06_LongestSameZerosOnes | 64_greedy_2/04_same_zeros_ones.cpp |
-| class092/Code01_MinimizeDeviation | 64_greedy_2/12_min_deviation.cpp |
-| class092/Code02_RabbitsInForest | 64_greedy_2/02_rabbits.cpp |
-| class092/Code03_MinimumOperationsMakeSimilar | 64_greedy_2/06_make_similar.cpp |
-| class092/Code04_Quiz | 64_greedy_2/08_quiz.cpp |
-| class092/Code05_DivideArrayIncreasingSequences | 64_greedy_2/03_increasing_sequences.cpp |
-| class092/Code06_MinimumNumberRefuelingStops | 64_greedy_2/09_refueling.cpp |
-| class093/Code01_JumpGameII | 65_greedy_3/04_jump_game.cpp |
-| class093/Code02_MinimumTaps | 65_greedy_3/05_water_garden.cpp |
-| class093/Code03_StringTransforms | 65_greedy_3/08_string_transform.cpp |
-| class093/Code04_CrossRiver | 65_greedy_3/06_cross_river.cpp |
-| class093/Code05_SuperWashingMachines | 65_greedy_3/07_washing_machines.cpp |
-| class094/Code01_EliminateMaximumMonsters | 65_greedy_3/01_monsters.cpp |
-| class094/Code02_LargestPalindromicNumber | 65_greedy_3/02_largest_palindrome.cpp |
-| class094/Code03_MaximumAveragePassRatio | 65_greedy_3/03_pass_ratio.cpp |
-| class094/Code04_MinimumCostToHireWorkers | 65_greedy_3/09_hire_workers.cpp |
-| class094/Code05_CuttingTree | 65_greedy_3/10_cutting_trees.cpp |
-| class094/Code06_CookingPlan | 65_greedy_3/11_cooking_plan.cpp |
+| class089/Code01_LargestNumber | 63_greedy/01_largest_number.cpp |
+| class089/Code02_TwoCityScheduling | 63_greedy/02_two_city.cpp |
+| class089/Code03_MinimumNumberEatOranges | 63_greedy/10_eat_oranges.cpp |
+| class089/Code04_MeetingRoomsII | 63_greedy/03_meeting_rooms.cpp |
+| class089/Code05_CourseScheduleIII | 63_greedy/07_course_schedule.cpp |
+| class089/Code06_MinimumCostToConnectSticks1 | 63_greedy/09_merge_sticks.cpp |
+| class089/Code06_MinimumCostToConnectSticks2 | 63_greedy/09_merge_sticks.cpp |
+| class090/Code01_CuttingBamboo | 63_greedy/11_cut_bamboo.cpp |
+| class090/Code02_MaximumProduct | 63_greedy/12_split_k.cpp |
+| class090/Code03_MeetingMonopoly1 | 63_greedy/04_no_overlap.cpp |
+| class090/Code03_MeetingMonopoly2 | 63_greedy/05_contests.cpp |
+| class090/Code04_MeetingOneDay | 63_greedy/06_one_day_events.cpp |
+| class090/Code05_IPO | 63_greedy/08_ipo.cpp |
+| class090/Code06_AbsoluteValueAddToArray | 63_greedy/13_add_differences.cpp |
+| class091/Code01_ShortestUnsortedContinuousSubarray | 63_greedy/14_shortest_unsorted.cpp |
+| class091/Code02_SmallestRange | 63_greedy/24_smallest_range.cpp |
+| class091/Code03_GroupBuyTickets1 | 63_greedy/23_group_tickets.cpp |
+| class091/Code03_GroupBuyTickets2 | 63_greedy/23_group_tickets.cpp |
+| class091/Code04_SplitMinimumAverageSum | 63_greedy/18_min_average_sum.cpp |
+| class091/Code05_MinimalBatteryPower | 63_greedy/20_initial_energy.cpp |
+| class091/Code06_LongestSameZerosOnes | 63_greedy/17_same_zeros_ones.cpp |
+| class092/Code01_MinimizeDeviation | 63_greedy/25_min_deviation.cpp |
+| class092/Code02_RabbitsInForest | 63_greedy/15_rabbits.cpp |
+| class092/Code03_MinimumOperationsMakeSimilar | 63_greedy/19_make_similar.cpp |
+| class092/Code04_Quiz | 63_greedy/21_quiz.cpp |
+| class092/Code05_DivideArrayIncreasingSequences | 63_greedy/16_increasing_sequences.cpp |
+| class092/Code06_MinimumNumberRefuelingStops | 63_greedy/22_refueling.cpp |
+| class093/Code01_JumpGameII | 63_greedy/29_jump_game.cpp |
+| class093/Code02_MinimumTaps | 63_greedy/30_water_garden.cpp |
+| class093/Code03_StringTransforms | 63_greedy/33_string_transform.cpp |
+| class093/Code04_CrossRiver | 63_greedy/31_cross_river.cpp |
+| class093/Code05_SuperWashingMachines | 63_greedy/32_washing_machines.cpp |
+| class094/Code01_EliminateMaximumMonsters | 63_greedy/26_monsters.cpp |
+| class094/Code02_LargestPalindromicNumber | 63_greedy/27_largest_palindrome.cpp |
+| class094/Code03_MaximumAveragePassRatio | 63_greedy/28_pass_ratio.cpp |
+| class094/Code04_MinimumCostToHireWorkers | 63_greedy/34_hire_workers.cpp |
+| class094/Code05_CuttingTree | 63_greedy/35_cutting_trees.cpp |
+| class094/Code06_CookingPlan | 63_greedy/36_cooking_plan.cpp |
 | class095/Code01_BashGame | 66_game_theory/01_bash_game.cpp |
 | class095/Code02_PrimePowerStones | 66_game_theory/02_prime_power_stones.cpp |
 | class095/Code03_NimGame | 66_game_theory/03_nim.cpp |
