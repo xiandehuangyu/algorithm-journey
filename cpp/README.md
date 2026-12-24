@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 46 个知识点，对应 `class001` ~ `class065`。**
+**目前完成了前 49 个知识点，对应 `class001` ~ `class068`。**
 
 ## 目录
 
@@ -57,6 +57,9 @@
 | 44 | [双向广搜和折半搜索](44_meet_in_the_middle/README.md) | class063 | ★★★ |
 | 45 | [Dijkstra 和分层图](45_dijkstra/README.md) | class064 | ★★★ |
 | 46 | [Floyd、Bellman-Ford、SPFA 和 A\*](46_other_shortest_paths/README.md) | class065 | ★★★ |
+| 47 | [从递归到动态规划](47_dp_1d/README.md) | class066 | ★★★ 动态规划从这里开始 |
+| 48 | [二维动态规划](48_dp_2d/README.md) | class067 | ★★★ |
+| 49 | [更多二维动态规划题](49_dp_2d_more/README.md) | class068 | ★★★ |
 
 ## 怎么学
 
@@ -70,7 +73,7 @@
 6. **做练习**：每章最后的"练习路线"，先做"必做"，有余力再做"巩固"和"挑战"。提示是折叠的，想过之后再点开。
 7. **隔几天再写一次**：不看任何资料，能写出来才是真的会了。
 
-一章不用一天学完。第 04、11、12、13、23、24、30、31、34、35、36、37、39、41、43、45 章比较重要，值得多花时间。第 23 章有 16 道题，开头写了怎么分成四次学。
+一章不用一天学完。第 04、11、12、13、23、24、30、31、34、35、36、37、39、41、43、45、47、48 章比较重要，值得多花时间。第 23 章有 16 道题，开头写了怎么分成四次学。
 
 ## 怎么运行
 
@@ -340,5 +343,25 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class065/Code02_Floyd | 46_other_shortest_paths/01_floyd.cpp |
 | class065/Code03_BellmanFord | 46_other_shortest_paths/02_cheapest_flights.cpp |
 | class065/Code04_SPFA | 46_other_shortest_paths/03_negative_cycle.cpp |
+| class066/Code01_FibonacciNumber | 47_dp_1d/01_fibonacci.cpp |
+| class066/Code02_MinimumCostForTickets | 47_dp_1d/02_ticket_cost.cpp |
+| class066/Code03_DecodeWays | 47_dp_1d/03_decode_ways.cpp |
+| class066/Code04_DecodeWaysII | 47_dp_1d/04_decode_ways_2.cpp |
+| class066/Code05_UglyNumberII | 47_dp_1d/05_ugly_number.cpp |
+| class066/Code06_LongestValidParentheses | 47_dp_1d/06_longest_parentheses.cpp |
+| class066/Code07_UniqueSubstringsWraparoundString | 47_dp_1d/07_wraparound_substrings.cpp |
+| class066/Code08_DistinctSubsequencesII | 47_dp_1d/08_distinct_subsequences_2.cpp |
+| class067/Code01_MinimumPathSum | 48_dp_2d/01_min_path_sum.cpp |
+| class067/Code02_WordSearch | 48_dp_2d/02_word_search.cpp |
+| class067/Code03_LongestCommonSubsequence | 48_dp_2d/03_lcs.cpp |
+| class067/Code04_LongestPalindromicSubsequence | 48_dp_2d/04_longest_palindrome_subsequence.cpp |
+| class067/Code05_NodenHeightNotLargerThanm | 48_dp_2d/05_count_trees.cpp |
+| class067/Code06_LongestIncreasingPath | 48_dp_2d/06_longest_increasing_path.cpp |
+| class068/Code01_DistinctSubsequences | 49_dp_2d_more/01_distinct_subsequences.cpp |
+| class068/Code02_EditDistance | 49_dp_2d_more/02_edit_distance.cpp |
+| class068/Code03_InterleavingString | 49_dp_2d_more/03_interleaving_string.cpp |
+| class068/Code04_FillCellsUseAllColorsWays | 49_dp_2d_more/04_use_all_colors.cpp |
+| class068/Code04_OnlineJudge | 49_dp_2d_more/04_use_all_colors.cpp |
+| class068/Code05_MinimumDeleteBecomeSubstring | 49_dp_2d_more/05_delete_to_substring.cpp |
 
 </details>
