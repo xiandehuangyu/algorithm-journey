@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 65 个知识点，对应 `class001` ~ `class102`。**
+**目前完成了前 66 个知识点，对应 `class001` ~ `class104`。**
 
 ## 目录
 
@@ -76,6 +76,7 @@
 | 63 | [逆元、组合数、容斥](63_inverse_and_inclusion_exclusion/README.md) | class099 | ★★★ 要取余的时候怎么做除法；直接数很难，就用总数减 |
 | 64 | [KMP：字符串匹配](64_kmp/README.md) | class100 ~ 101 | ★★★ 不匹配的时候，不用从头再来；用 next 数组找循环节 |
 | 65 | [AC 自动机](65_ac_automaton/README.md) | class102 | ★★ 一次找很多个单词：前缀树加 KMP |
+| 66 | [回文（Manacher）和 Z 函数](66_manacher_and_z/README.md) | class103 ~ 104 | ★★ 走一遍，求出所有的回文；从每个位置开始，和开头有几个一样 |
 
 ## 怎么学
 
@@ -571,5 +572,13 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class101/Code04_FindAllGoodStrings | 64_kmp/06_good_strings.cpp |
 | class102/Code01_ACAM | 65_ac_automaton/01_ac_automaton.cpp |
 | class102/Code02_Counting | 65_ac_automaton/02_lucky_numbers.cpp |
+| class103/Code01_Manacher | 66_manacher_and_z/01_manacher.cpp |
+| class103/Code02_ExpandKMP | 66_manacher_and_z/07_z_function.cpp |
+| class103/Code03_MinimumTimeToInitialStateII | 66_manacher_and_z/08_revert_word.cpp |
+| class104/Code01_LongestPalindromeSubstring | 66_manacher_and_z/02_longest_palindrome.cpp |
+| class104/Code02_NumberOfPalindromeSubstrings | 66_manacher_and_z/03_count_palindromes.cpp |
+| class104/Code03_SplitMaximumPalindromes | 66_manacher_and_z/04_split_palindromes.cpp |
+| class104/Code04_TopKOddLengthProduct | 66_manacher_and_z/05_top_k_odd.cpp |
+| class104/Code05_LongestDoublePalindrome | 66_manacher_and_z/06_double_palindrome.cpp |
 
 </details>
