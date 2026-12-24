@@ -35,9 +35,17 @@ uint32_t reverseBits(uint32_t n) {
 }
 // ===== 提交区结束 =====
 
+// 笨办法：一位一位地取出来，放到对面。用来核对上面的写法
+uint32_t slow(uint32_t n) {
+    uint32_t ans = 0;
+    for (int i = 0; i < 32; i++) ans |= ((n >> i) & 1) << (31 - i);
+    return ans;
+}
+
 int main() {
     uint32_t n;
     cin >> n;
+    assert(reverseBits(n) == slow(n));
     cout << reverseBits(n) << "\n";
     return 0;
 }

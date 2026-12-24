@@ -93,6 +93,10 @@ C++17 里有 `gcd(a, b)`，更老的编译器可以用 `__gcd(a, b)`。比赛时
 
 **题目**：能同时被 a 和 b 整除的最小的正整数（英文缩写 lcm）。48 和 18 的最小公倍数是 144。
 
+### 笨办法
+
+a、2a、3a……一个一个试，看哪个能被 b 整除。最多要试 b 次，b 是 10 亿就太慢了。
+
 ### 关键想法：公共的部分只留一份
 
 48 = **6** × 8，18 = **6** × 3。6 是最大公约数，把它拿出来之后，8 和 3 已经没有公共的部分了。
@@ -112,6 +116,8 @@ ll lcm_(ll a, ll b) { return a / gcd_(a, b) * b; }     // 先除，后乘
 `a * b / gcd` 数学上一样，但是 `a * b` 可能先溢出了。a 一定能被 gcd 整除，所以**先除后乘**，中间的数不会超过最后的答案。
 
 **三个数怎么办？** 两个两个来：`gcd(gcd(a, b), c)`，`lcm(lcm(a, b), c)`。
+
+**复杂度**：只要算一次最大公约数，O(log a)。
 
 **现在去写**：[力扣 1979](https://leetcode.cn/problems/find-greatest-common-divisor-of-array/)、[洛谷 P4057](https://www.luogu.com.cn/problem/P4057)，对照 [01_gcd_and_lcm.cpp](01_gcd_and_lcm.cpp)。
 

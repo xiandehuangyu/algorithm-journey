@@ -125,7 +125,7 @@ while (rounds--) {
 
 **还能更快吗？** 不一定要用十进制。用 65536 进制，32 位的整数，2 轮就排完了。把 `BASE` 改成 65536 试试。
 
-**现在去写**：[洛谷 P1177](https://www.luogu.com.cn/problem/P1177)，对照 [01_radix_sort.cpp](01_radix_sort.cpp)。
+**现在去写**：[洛谷 P1177](https://www.luogu.com.cn/problem/P1177)，给 n 个数，从小到大排好，n 最大 10 万。对照 [01_radix_sort.cpp](01_radix_sort.cpp)。
 
 ---
 

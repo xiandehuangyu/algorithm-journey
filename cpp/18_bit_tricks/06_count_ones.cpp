@@ -14,7 +14,23 @@ using namespace std;
 
 // ===== 提交区开始 =====
 int cntOnes(unsigned n) {
-    // 还是分治：把 32 位看成 32 个小格子，每个格子里的数就是"这一格有几个 1"（0 或 1）。
+    int cnt = 0;
+    while (n) {
+        n -= n & -n;  // 去掉最右边的 1。有几个 1，就循环几次
+        cnt++;
+    }
+    return cnt;
+}
+
+int hammingDistance(int x, int y) {
+    // 异或：不同为 1。所以有几位不同，就是 x ^ y 里有几个 1
+    return cntOnes(x ^ y);
+}
+// ===== 提交区结束 =====
+
+// 选学：分治。不管有几个 1，都是固定 5 步
+int cntOnes2(unsigned n) {
+    // 把 32 位看成 32 个小格子，每个格子里的数就是"这一格有几个 1"（0 或 1）。
     // 然后相邻两格相加，合并成更大的格子：
     //   2 位一格，存的是这 2 位里有几个 1
     //   4 位一格，存的是这 4 位里有几个 1 …… 最后 32 位一格，就是总数
@@ -28,16 +44,11 @@ int cntOnes(unsigned n) {
     return n;
 }
 
-int hammingDistance(int x, int y) {
-    // 异或：不同为 1。所以有几位不同，就是 x ^ y 里有几个 1
-    return cntOnes(x ^ y);
-}
-// ===== 提交区结束 =====
-
 int main() {
     int x, y;
     cin >> x >> y;
     int ans = hammingDistance(x, y);
+    assert(ans == cntOnes2(x ^ y));
     // 竞赛里直接用编译器自带的函数，又短又快。long long 要用 __builtin_popcountll
     assert(ans == __builtin_popcount(x ^ y));
     cout << ans << "\n";
