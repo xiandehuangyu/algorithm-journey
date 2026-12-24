@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 60 个知识点，对应 `class001` ~ `class085`。**
+**目前完成了前 61 个知识点，对应 `class001` ~ `class086`。**
 
 ## 目录
 
@@ -71,6 +71,7 @@
 | 58 | [状态压缩动态规划](58_bitmask_dp/README.md) | class080 ~ 081 | ★★★ 用一个整数表示哪些用过了；n 不超过 20 就想到它 |
 | 59 | [动态规划：少试一些](59_dp_optimize_enumeration/README.md) | class082 ~ 083 | ★★★ 买卖股票六道题；把"每格要试很多种"变快 |
 | 60 | [数位动态规划](60_digit_dp/README.md) | class084 ~ 085 | ★★★ 一到 n 里有几个数满足条件；一份模板，换"要记住什么" |
+| 61 | [动态规划：写出具体的方案](61_restore_choice/README.md) | class086 | ★★ 不只算最多是多少，还要写出选了哪些 |
 
 ## 怎么学
 
@@ -473,5 +474,10 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class085/Code04_DigitCount2 | 60_digit_dp/09_digit_count.cpp |
 | class085/Code04_DigitCount3 | 60_digit_dp/10_digit_one.cpp |
 | class085/FollowUpWindy | 60_digit_dp/06_windy.cpp |
+| class086/Code01_LCS | 61_restore_choice/01_lcs.cpp |
+| class086/Code02_SmallestSufficientTeam | 61_restore_choice/02_sufficient_team.cpp |
+| class086/Code03_LIS | 61_restore_choice/03_lis_smallest.cpp |
+| class086/Code04_Diving1 | 61_restore_choice/04_diving.cpp |
+| class086/Code04_Diving2 | 61_restore_choice/04_diving.cpp |
 
 </details>
