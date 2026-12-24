@@ -1,7 +1,7 @@
 # 57 树形动态规划
 
 > **对应原库**：`class078`、`class079`
-> **需要先会**：[23 二叉树常见题](../23_binary_tree_problems/README.md)、[41 建图和拓扑排序](../41_topological_sort/README.md)里的建图、[54 分组背包](../54_knapsack_group_unbounded/README.md)（最后一题要用）
+> **需要先会**：[23 二叉树常见题](../23_binary_tree_problems/README.md)、[41 建图和拓扑排序](../41_topological_sort/README.md)里的建图、[53 背包](../53_knapsack/README.md)里的分组背包（最后一题要用）
 
 **学完这一章，你应该能：**
 
@@ -718,7 +718,7 @@ if (b < a + sz[a]) {
 
 `dp[u][j]`：在 u 的子树里选 j 门，**u 一定要选**，最多几个学分。
 
-开始只有 u 自己：`dp[u][1]` 是它的学分。然后来一个孩子 v，可以给 v 那边 1 门、2 门、3 门……**只能选一种**，这就是[分组背包](../54_knapsack_group_unbounded/README.md)：
+开始只有 u 自己：`dp[u][1]` 是它的学分。然后来一个孩子 v，可以给 v 那边 1 门、2 门、3 门……**只能选一种**，这就是[分组背包](../53_knapsack/README.md#八题目-8分组背包模板)：
 
 > dp[u][j] = max(dp[u][j]，dp[u][j - k] + dp[v][k])
 

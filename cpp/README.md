@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 64 个知识点，对应 `class001` ~ `class096`。**
+**目前完成了前 62 个知识点，对应 `class001` ~ `class096`。**
 
 ## 目录
 
@@ -63,9 +63,7 @@
 | 50 | [三维动态规划](50_dp_3d/README.md) | class069 | ★★★ |
 | 51 | [子数组最大累加和](51_max_subarray/README.md) | class070 ~ 071 | ★★★ 有 12 道题，分四次学 |
 | 52 | [最长递增子序列](52_lis/README.md) | class072 | ★★ |
-| 53 | [01 背包、有依赖的背包](53_knapsack_01/README.md) | class073 | ★★★ 有 7 道题，分三次学 |
-| 54 | [分组背包、完全背包](54_knapsack_group_unbounded/README.md) | class074 | ★★★ |
-| 55 | [多重背包、混合背包](55_knapsack_bounded/README.md) | class075 | ★★★ |
+| 53 | [背包](53_knapsack/README.md) | class073 ~ 075 | ★★★ 有 16 道题，分八次学。01 背包、分组背包、完全背包、多重背包，一次讲完 |
 | 56 | [区间动态规划](56_interval_dp/README.md) | class076 ~ 077 | ★★★ 有 12 道题，分四次学 |
 | 57 | [树形动态规划](57_tree_dp/README.md) | class078 ~ 079 | ★★★ 站在一个节点上，向子树要信息；dfn 序；树上的背包 |
 | 58 | [状态压缩动态规划](58_bitmask_dp/README.md) | class080 ~ 081 | ★★★ 用一个整数表示哪些用过了；n 不超过 20 就想到它 |
@@ -88,7 +86,7 @@
 6. **做练习**：每章最后的"练习路线"，先做"必做"，有余力再做"巩固"和"挑战"。提示是折叠的，想过之后再点开。
 7. **隔几天再写一次**：不看任何资料，能写出来才是真的会了。
 
-一章不用一天学完。第 04、11、12、13、23、24、30、31、34、35、36、37、39、41、43、45、47、48、51、52、53、54、55、56、57、58、59、60、63 章比较重要，值得多花时间。第 23 章有 16 道题，开头写了怎么分成四次学。
+一章不用一天学完。第 04、11、12、13、23、24、30、31、34、35、36、37、39、41、43、45、47、48、51、52、53、56、57、58、59、60、63 章比较重要，值得多花时间。第 23 章有 16 道题，开头写了怎么分成四次学。
 
 ## 怎么运行
 
@@ -400,24 +398,24 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class072/Code03_MinimumOperationsToMakeArraykIncreasing | 52_lis/03_k_increasing.cpp |
 | class072/Code04_MaximumLengthOfPairChain | 52_lis/04_pair_chain.cpp |
 | class072/Code05_LongestNoDecreaseModifyKSubarray | 52_lis/05_modify_k.cpp |
-| class073/Code01_01Knapsack | 53_knapsack_01/01_knapsack.cpp |
-| class073/Code02_BuyGoodsHaveDiscount | 53_knapsack_01/02_discount_games.cpp |
-| class073/Code03_TargetSum | 53_knapsack_01/03_target_sum.cpp |
-| class073/Code04_LastStoneWeightII | 53_knapsack_01/04_last_stone.cpp |
-| class073/Code05_DependentKnapsack | 53_knapsack_01/05_dependent_knapsack.cpp |
-| class073/Code06_TopKMinimumSubsequenceSum | 53_knapsack_01/06_smallest_k_sums.cpp |
-| class073/Code07_FindKthSum | 53_knapsack_01/07_kth_largest_sum.cpp |
-| class074/Code01_PartitionedKnapsack | 54_knapsack_group_unbounded/01_group_knapsack.cpp |
-| class074/Code02_MaximumValueOfKcoinsFromPiles | 54_knapsack_group_unbounded/02_coins_from_piles.cpp |
-| class074/Code03_UnboundedKnapsack | 54_knapsack_group_unbounded/03_unbounded_knapsack.cpp |
-| class074/Code04_RegularExpressionMatching | 54_knapsack_group_unbounded/04_regex_match.cpp |
-| class074/Code05_WildcardMatching | 54_knapsack_group_unbounded/05_wildcard_match.cpp |
-| class074/Code06_BuyingHayMinimumCost | 54_knapsack_group_unbounded/06_buy_hay.cpp |
-| class075/Code01_BoundedKnapsack | 55_knapsack_bounded/01_brute.cpp |
-| class075/Code02_BoundedKnapsackWithBinarySplitting | 55_knapsack_bounded/02_binary_split.cpp |
-| class075/Code03_CherryBlossomViewing | 55_knapsack_bounded/03_cherry_blossom.cpp |
-| class075/Code04_BoundedKnapsackWithMonotonicQueue | 55_knapsack_bounded/04_monotonic_queue.cpp |
-| class075/Code05_MixedKnapsack | 55_knapsack_bounded/05_coins.cpp |
+| class073/Code01_01Knapsack | 53_knapsack/01_knapsack.cpp |
+| class073/Code02_BuyGoodsHaveDiscount | 53_knapsack/02_discount_games.cpp |
+| class073/Code03_TargetSum | 53_knapsack/03_target_sum.cpp |
+| class073/Code04_LastStoneWeightII | 53_knapsack/04_last_stone.cpp |
+| class073/Code05_DependentKnapsack | 53_knapsack/05_dependent_knapsack.cpp |
+| class073/Code06_TopKMinimumSubsequenceSum | 53_knapsack/06_smallest_k_sums.cpp |
+| class073/Code07_FindKthSum | 53_knapsack/07_kth_largest_sum.cpp |
+| class074/Code01_PartitionedKnapsack | 53_knapsack/08_group_knapsack.cpp |
+| class074/Code02_MaximumValueOfKcoinsFromPiles | 53_knapsack/09_coins_from_piles.cpp |
+| class074/Code03_UnboundedKnapsack | 53_knapsack/10_unbounded_knapsack.cpp |
+| class074/Code04_RegularExpressionMatching | 53_knapsack/11_regex_match.cpp |
+| class074/Code05_WildcardMatching | 53_knapsack/12_wildcard_match.cpp |
+| class074/Code06_BuyingHayMinimumCost | 53_knapsack/13_buy_hay.cpp |
+| class075/Code01_BoundedKnapsack | 53_knapsack/14_bounded_brute.cpp |
+| class075/Code02_BoundedKnapsackWithBinarySplitting | 53_knapsack/15_binary_split.cpp |
+| class075/Code03_CherryBlossomViewing | 53_knapsack/16_cherry_blossom.cpp |
+| class075/Code04_BoundedKnapsackWithMonotonicQueue | 53_knapsack/17_monotonic_queue.cpp |
+| class075/Code05_MixedKnapsack | 53_knapsack/18_coins.cpp |
 | class076/Code01_MinimumInsertionToPalindrome | 56_interval_dp/01_palindrome_insert.cpp |
 | class076/Code02_PredictTheWinner | 56_interval_dp/02_predict_winner.cpp |
 | class076/Code03_MinimumScoreTriangulationOfPolygon | 56_interval_dp/04_triangulation.cpp |
