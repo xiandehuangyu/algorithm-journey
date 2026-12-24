@@ -10,6 +10,14 @@
 - 用拓扑排序判断有没有环
 - 按拓扑排序的顺序往后传消息，解决"有几条路""最早什么时候能完成"这类问题
 
+这一章有 9 道题，分三次学。每学完一次，就去[练习路线](#十四练习路线)里，把写着这一次的题做了，再学下一次。
+
+| 第几次 | 题目 | 学什么 |
+|---|---|---|
+| 1 | [什么是图](#一什么是图)、[1. 三种建图的办法](#二题目-1三种建图的办法)、[2. 课程表 II（拓扑排序）](#三题目-2课程表-ii拓扑排序)、[3. 字典序最小的拓扑排序](#四题目-3字典序最小的拓扑排序) | 把图存下来，排出一个顺序 |
+| 2 | [4. 火星词典](#五题目-4火星词典)、[5. 戳印序列](#六题目-5戳印序列) | 题目没有直接说谁先谁后，要自己找出来 |
+| 3 | [按拓扑排序的顺序传消息](#七按拓扑排序的顺序传消息)、[6. 最大食物链计数](#八题目-6最大食物链计数)、[7. 喧闹和富有](#九题目-7喧闹和富有)、[8. 并行课程 III](#十题目-8并行课程-iii)、[9. 参加会议的最多员工数](#十一题目-9参加会议的最多员工数) | 按这个顺序传消息：有几条路、最晚什么时候 |
+
 ---
 
 ## 一、什么是图
@@ -795,50 +803,47 @@ return max(big, pairs);
 
 ## 十四、练习路线
 
+第一列是**学完第几次以后做**。
+
 **必做**
 
-| 题目 | 练什么 |
-|---|---|
-| [力扣 207 课程表](https://leetcode.cn/problems/course-schedule/) | 只判断有没有环 |
-| [力扣 210 课程表 II](https://leetcode.cn/problems/course-schedule-ii/) | 模板 |
-| [洛谷 B3644 家谱树](https://www.luogu.com.cn/problem/B3644) | 模板 |
-| [洛谷 U107394 拓扑排序模板](https://www.luogu.com.cn/problem/U107394) | 小根堆 |
-| [洛谷 P4017 最大食物链计数](https://www.luogu.com.cn/problem/P4017) | 传条数 |
-| [力扣 851 喧闹和富有](https://leetcode.cn/problems/loud-and-rich/) | 传最好的一个 |
-| [力扣 2050 并行课程 III](https://leetcode.cn/problems/parallel-courses-iii/) | 传时间 |
+| 第几次 | 题目 | 练什么 |
+|---|---|---|
+| 1 | [力扣 207 课程表](https://leetcode.cn/problems/course-schedule/) | 只判断有没有环 |
+| 1 | [力扣 210 课程表 II](https://leetcode.cn/problems/course-schedule-ii/) | 模板 |
+| 1 | [洛谷 B3644 家谱树](https://www.luogu.com.cn/problem/B3644) | 模板 |
+| 1 | [洛谷 U107394 拓扑排序模板](https://www.luogu.com.cn/problem/U107394) | 小根堆 |
+| 2 | [力扣 LCR 114 火星词典](https://leetcode.cn/problems/Jf1JuT/) | 自己找出边 |
+| 3 | [洛谷 P4017 最大食物链计数](https://www.luogu.com.cn/problem/P4017) | 传条数 |
+| 3 | [力扣 851 喧闹和富有](https://leetcode.cn/problems/loud-and-rich/) | 传最好的一个 |
+| 3 | [力扣 2050 并行课程 III](https://leetcode.cn/problems/parallel-courses-iii/) | 传时间 |
 
 **巩固**
 
-| 题目 | 练什么 |
-|---|---|
-| [洛谷 P1113 杂务](https://www.luogu.com.cn/problem/P1113) | 和 2050 一样 |
-| [洛谷 P1137 旅行计划](https://www.luogu.com.cn/problem/P1137) | 传最长的长度 |
-| [力扣 2115 从给定原材料中找到所有可以做出的菜](https://leetcode.cn/problems/find-all-possible-recipes-from-given-supplies/) | 点是字符串 |
-| [力扣 802 找到最终的安全状态](https://leetcode.cn/problems/find-eventual-safe-states/) | 箭头反过来 |
-| [力扣 2192 有向无环图中一个节点的所有祖先](https://leetcode.cn/problems/all-ancestors-of-a-node-in-a-directed-acyclic-graph/) | 传一个集合 |
-| [力扣 1462 课程表 IV](https://leetcode.cn/problems/course-schedule-iv/) | 传一个集合 |
-| [力扣 LCR 114 火星词典](https://leetcode.cn/problems/Jf1JuT/) | 自己找出边 |
-| [洛谷 P1807 最长路](https://www.luogu.com.cn/problem/P1807) | 只算从 1 出发能走到的 |
+| 第几次 | 题目 | 练什么 |
+|---|---|---|
+| 1 | [力扣 2115 从给定原材料中找到所有可以做出的菜](https://leetcode.cn/problems/find-all-possible-recipes-from-given-supplies/) | 点是字符串 |
+| 2 | [力扣 802 找到最终的安全状态](https://leetcode.cn/problems/find-eventual-safe-states/) | 箭头反过来 |
+| 3 | [洛谷 P1113 杂务](https://www.luogu.com.cn/problem/P1113) | 和 2050 一样 |
+| 3 | [洛谷 P1137 旅行计划](https://www.luogu.com.cn/problem/P1137) | 传最长的长度 |
+| 3 | [力扣 2192 有向无环图中一个节点的所有祖先](https://leetcode.cn/problems/all-ancestors-of-a-node-in-a-directed-acyclic-graph/) | 传一个集合 |
+| 3 | [力扣 1462 课程表 IV](https://leetcode.cn/problems/course-schedule-iv/) | 传一个集合 |
+| 3 | [洛谷 P1807 最长路](https://www.luogu.com.cn/problem/P1807) | 只算从 1 出发能走到的 |
 
 **挑战**
 
-| 题目 | 练什么 |
-|---|---|
-| [力扣 936 戳印序列](https://leetcode.cn/problems/stamping-the-sequence/) | 倒着想 |
-| [力扣 2127 参加会议的最多员工数](https://leetcode.cn/problems/maximum-employees-to-be-invited-to-a-meeting/) | 环 + 链 |
-| [力扣 2360 图中的最长环](https://leetcode.cn/problems/longest-cycle-in-a-graph/) | 环 + 链 |
-| [力扣 1857 有向图中最大颜色值](https://leetcode.cn/problems/largest-color-value-in-a-directed-graph/) | 传 26 个数 |
-| [力扣 310 最小高度树](https://leetcode.cn/problems/minimum-height-trees/) | 无向图，从外往里剥 |
-| [洛谷 P1983 车站分级](https://www.luogu.com.cn/problem/P1983) | 自己找出边 |
-| [洛谷 P3243 菜肴制作](https://www.luogu.com.cn/problem/P3243) | 看起来像字典序最小，其实不是 |
-| [力扣 1203 项目管理](https://leetcode.cn/problems/sort-items-by-groups-respecting-dependencies/) | 组和组排，组里面再排 |
+| 第几次 | 题目 | 练什么 |
+|---|---|---|
+| 1 | [洛谷 P3243 菜肴制作](https://www.luogu.com.cn/problem/P3243) | 看起来像字典序最小，其实不是 |
+| 2 | [力扣 936 戳印序列](https://leetcode.cn/problems/stamping-the-sequence/) | 倒着想 |
+| 2 | [力扣 310 最小高度树](https://leetcode.cn/problems/minimum-height-trees/) | 无向图，从外往里剥 |
+| 2 | [力扣 1203 项目管理](https://leetcode.cn/problems/sort-items-by-groups-respecting-dependencies/) | 组和组排，组里面再排 |
+| 3 | [力扣 2127 参加会议的最多员工数](https://leetcode.cn/problems/maximum-employees-to-be-invited-to-a-meeting/) | 环 + 链 |
+| 3 | [力扣 2360 图中的最长环](https://leetcode.cn/problems/longest-cycle-in-a-graph/) | 环 + 链 |
+| 3 | [力扣 1857 有向图中最大颜色值](https://leetcode.cn/problems/largest-color-value-in-a-directed-graph/) | 传 26 个数 |
+| 3 | [洛谷 P1983 车站分级](https://www.luogu.com.cn/problem/P1983) | 自己找出边 |
 
-<details>
-<summary>P1137 的提示</summary>
-
-`best[x]` 是以 x 为终点，最多能游览几个城市，一开始是 1。往后传 `best[x] + 1`，取最大值。
-
-</details>
+提示和上面的顺序一样，想过之后再点开：
 
 <details>
 <summary>2115 的提示</summary>
@@ -851,6 +856,13 @@ return max(big, pairs);
 <summary>802 的提示</summary>
 
 没有出边的点是安全的。一个点指向的全是安全的点，它也是安全的。所以把所有箭头**反过来**，从没有出边的点开始做拓扑排序，能进队的都是安全的。
+
+</details>
+
+<details>
+<summary>P1137 的提示</summary>
+
+`best[x]` 是以 x 为终点，最多能游览几个城市，一开始是 1。往后传 `best[x] + 1`，取最大值。
 
 </details>
 
@@ -869,6 +881,29 @@ return max(big, pairs);
 </details>
 
 <details>
+<summary>P3243 的提示</summary>
+
+题目要的是 1 号尽量靠前，然后 2 号尽量靠前……这**不是**字典序最小。比如 3 要在 1 前面，2 没有限制：字典序最小的是 2、3、1，但是题目要的是 3、1、2。
+
+倒过来想：最后一个位置，应该给能放在最后的菜里，编号**最大**的。所以把箭头全部反过来，用大根堆，得到的顺序再反过来。
+
+</details>
+
+<details>
+<summary>310 的提示</summary>
+
+答案一定在树的正中间。每一轮，把最外面的（只有一条边的）点全部删掉，它们的邻居少一条边，可能又变成最外面的。一层一层往里剥，剩下 1 个或者 2 个点时停下来，就是答案。
+
+</details>
+
+<details>
+<summary>1203 的提示</summary>
+
+做两次拓扑排序：一次把所有的组排好；一次把所有的项目排好，不管是哪个组。然后按组的顺序，依次输出每个组里的项目，组里面的先后，就用第二次排好的顺序。没有组的项目，给它单独新开一个组。
+
+</details>
+
+<details>
 <summary>2360 的提示</summary>
 
 每个点最多一条出边。先用拓扑排序把不在环上的点都删掉，剩下的每个环走一圈，数有几个点。注意有的点没有出边。
@@ -883,32 +918,9 @@ return max(big, pairs);
 </details>
 
 <details>
-<summary>310 的提示</summary>
-
-答案一定在树的正中间。每一轮，把最外面的（只有一条边的）点全部删掉，它们的邻居少一条边，可能又变成最外面的。一层一层往里剥，剩下 1 个或者 2 个点时停下来，就是答案。
-
-</details>
-
-<details>
 <summary>P1983 的提示</summary>
 
 一趟车，从起点站到终点站之间，**没有停的站，级别一定比停了的站都低**。所以从没有停的站，向每个停了的站连一条边（用矩阵去掉重复的边），求最长的路上有几个点。
-
-</details>
-
-<details>
-<summary>P3243 的提示</summary>
-
-题目要的是 1 号尽量靠前，然后 2 号尽量靠前……这**不是**字典序最小。比如 3 要在 1 前面，2 没有限制：字典序最小的是 2、3、1，但是题目要的是 3、1、2。
-
-倒过来想：最后一个位置，应该给能放在最后的菜里，编号**最大**的。所以把箭头全部反过来，用大根堆，得到的顺序再反过来。
-
-</details>
-
-<details>
-<summary>1203 的提示</summary>
-
-做两次拓扑排序：一次把所有的组排好；一次把所有的项目排好，不管是哪个组。然后按组的顺序，依次输出每个组里的项目，组里面的先后，就用第二次排好的顺序。没有组的项目，给它单独新开一个组。
 
 </details>
 

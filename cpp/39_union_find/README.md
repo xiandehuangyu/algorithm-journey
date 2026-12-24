@@ -10,6 +10,14 @@
 - 给集合加标签：大小、最大值、有没有某种性质
 - 想清楚按什么顺序合并，有时候顺序就是答案
 
+这一章有 9 道题，分三次学。每学完一次，就去[练习路线](#十三练习路线)里，把写着这一次的题做了，再学下一次。
+
+| 第几次 | 题目 | 学什么 |
+|---|---|---|
+| 1 | [1. 并查集的实现](#一题目-1并查集的实现)、[2. 更短的写法](#二题目-2更短的写法) | 并查集怎么写 |
+| 2 | [3. 情侣牵手](#三题目-3情侣牵手)、[4. 相似字符串组](#四题目-4相似字符串组)、[5. 岛屿数量](#五题目-5岛屿数量)、[6. 移除最多的石头](#六题目-6移除最多的石头) | 先编号，再合并，数一数有几组 |
+| 3 | [给集合加标签](#七给集合加标签)、[7. 找出知晓秘密的所有专家](#八题目-7找出知晓秘密的所有专家)、[8. 好路径的数目](#九题目-8好路径的数目)、[9. 尽量减少恶意软件的传播 II](#十题目-9尽量减少恶意软件的传播-ii) | 给集合加标签；按什么顺序合并 |
+
 ---
 
 ## 一、题目 1：并查集的实现
@@ -713,42 +721,47 @@ for (int i = 0; i < n; i++)
 
 ## 十三、练习路线
 
+第一列是**学完第几次以后做**。
+
 **必做**
 
-| 题目 | 练什么 |
-|---|---|
-| [洛谷 P3367 并查集](https://www.luogu.com.cn/problem/P3367) | 模板 |
-| [洛谷 P1551 亲戚](https://www.luogu.com.cn/problem/P1551) | 模板 |
-| [力扣 547 省份数量](https://leetcode.cn/problems/number-of-provinces/) | 几个集合 |
-| [力扣 200 岛屿数量](https://leetcode.cn/problems/number-of-islands/) | 二维变编号 |
-| [力扣 684 冗余连接](https://leetcode.cn/problems/redundant-connection/) | 什么时候会出现环 |
-| [力扣 765 情侣牵手](https://leetcode.cn/problems/couples-holding-hands/) | n - 集合的个数 |
+| 第几次 | 题目 | 练什么 |
+|---|---|---|
+| 1 | [洛谷 P3367 并查集](https://www.luogu.com.cn/problem/P3367) | 模板 |
+| 1 | [洛谷 P1551 亲戚](https://www.luogu.com.cn/problem/P1551) | 模板 |
+| 1 | [力扣 684 冗余连接](https://leetcode.cn/problems/redundant-connection/) | 什么时候会出现环 |
+| 2 | [力扣 547 省份数量](https://leetcode.cn/problems/number-of-provinces/) | 几个集合 |
+| 2 | [力扣 200 岛屿数量](https://leetcode.cn/problems/number-of-islands/) | 二维变编号 |
+| 2 | [力扣 765 情侣牵手](https://leetcode.cn/problems/couples-holding-hands/) | n - 集合的个数 |
+| 3 | [力扣 2092 找出知晓秘密的所有专家](https://leetcode.cn/problems/find-all-people-with-secret/) | 标签：知不知道 |
 
 **巩固**
 
-| 题目 | 练什么 |
-|---|---|
-| [洛谷 P1536 村村通](https://www.luogu.com.cn/problem/P1536) | 还要几条路 |
-| [力扣 1319 连通网络的操作次数](https://leetcode.cn/problems/number-of-operations-to-make-network-connected/) | 还要几条路 |
-| [力扣 990 等式方程的可满足性](https://leetcode.cn/problems/satisfiability-of-equality-equations/) | 先合并，再检查 |
-| [力扣 721 账户合并](https://leetcode.cn/problems/accounts-merge/) | 字符串变编号 |
-| [力扣 947 移除最多的同行或同列石头](https://leetcode.cn/problems/most-stones-removed-with-same-row-or-column/) | 和第一个合并 |
-| [洛谷 P3958 奶酪](https://www.luogu.com.cn/problem/P3958) | 加两个特殊的点 |
-| [力扣 1202 交换字符串中的元素](https://leetcode.cn/problems/smallest-string-with-swaps/) | 每个集合分别排序 |
-| [洛谷 P1111 修复公路](https://www.luogu.com.cn/problem/P1111) | 按时间加 |
+| 第几次 | 题目 | 练什么 |
+|---|---|---|
+| 1 | [力扣 990 等式方程的可满足性](https://leetcode.cn/problems/satisfiability-of-equality-equations/) | 先合并，再检查 |
+| 2 | [洛谷 P1536 村村通](https://www.luogu.com.cn/problem/P1536) | 还要几条路 |
+| 2 | [力扣 1319 连通网络的操作次数](https://leetcode.cn/problems/number-of-operations-to-make-network-connected/) | 还要几条路 |
+| 2 | [力扣 721 账户合并](https://leetcode.cn/problems/accounts-merge/) | 字符串变编号 |
+| 2 | [力扣 947 移除最多的同行或同列石头](https://leetcode.cn/problems/most-stones-removed-with-same-row-or-column/) | 和第一个合并 |
+| 2 | [洛谷 P3958 奶酪](https://www.luogu.com.cn/problem/P3958) | 加两个特殊的点 |
+| 2 | [力扣 1202 交换字符串中的元素](https://leetcode.cn/problems/smallest-string-with-swaps/) | 每个集合分别排序 |
+| 3 | [洛谷 P1111 修复公路](https://www.luogu.com.cn/problem/P1111) | 按时间加 |
 
 **挑战**
 
-| 题目 | 练什么 |
-|---|---|
-| [洛谷 P1197 星球大战](https://www.luogu.com.cn/problem/P1197) | 倒过来加 |
-| [力扣 1697 检查边长度限制的路径是否存在](https://leetcode.cn/problems/checking-existence-of-edge-length-limited-paths/) | 边和询问都排序 |
-| [力扣 778 水位上升的泳池中游泳](https://leetcode.cn/problems/swim-in-rising-water/) | 从小到大加 |
-| [洛谷 P1892 团伙](https://www.luogu.com.cn/problem/P1892) | 敌人的敌人是朋友 |
-| [洛谷 P2024 食物链](https://www.luogu.com.cn/problem/P2024) | 每个元素变成 3 个 |
-| [力扣 2421 好路径的数目](https://leetcode.cn/problems/number-of-good-paths/) | 题目 8 |
-| [力扣 928 尽量减少恶意软件的传播 II](https://leetcode.cn/problems/minimize-malware-spread-ii/) | 题目 9 |
-| [力扣 803 打砖块](https://leetcode.cn/problems/bricks-falling-when-hit/) | 倒过来加 + 集合大小 |
+| 第几次 | 题目 | 练什么 |
+|---|---|---|
+| 2 | [洛谷 P1892 团伙](https://www.luogu.com.cn/problem/P1892) | 敌人的敌人是朋友 |
+| 2 | [洛谷 P2024 食物链](https://www.luogu.com.cn/problem/P2024) | 每个元素变成 3 个 |
+| 3 | [洛谷 P1197 星球大战](https://www.luogu.com.cn/problem/P1197) | 倒过来加 |
+| 3 | [力扣 1697 检查边长度限制的路径是否存在](https://leetcode.cn/problems/checking-existence-of-edge-length-limited-paths/) | 边和询问都排序 |
+| 3 | [力扣 778 水位上升的泳池中游泳](https://leetcode.cn/problems/swim-in-rising-water/) | 从小到大加 |
+| 3 | [力扣 2421 好路径的数目](https://leetcode.cn/problems/number-of-good-paths/) | 题目 8 |
+| 3 | [力扣 928 尽量减少恶意软件的传播 II](https://leetcode.cn/problems/minimize-malware-spread-ii/) | 题目 9 |
+| 3 | [力扣 803 打砖块](https://leetcode.cn/problems/bricks-falling-when-hit/) | 倒过来加 + 集合大小 |
+
+提示和上面的顺序一样，想过之后再点开：
 
 <details>
 <summary>684 的提示</summary>
@@ -758,16 +771,16 @@ for (int i = 0; i < n; i++)
 </details>
 
 <details>
-<summary>P1536 和 1319 的提示</summary>
+<summary>990 的提示</summary>
 
-有 c 个集合，至少还要 c - 1 条路才能全部连起来。1319 不能新增网线，只能把多余的拿来用，所以先看网线总数够不够 n - 1 条，不够就是 -1；够的话，多余的一定够用。
+分两遍：先处理所有的 `==`，把两个字母合并；再检查所有的 `!=`，如果两个字母在一个集合里，就矛盾了。不能一边合并一边检查，后面的等式可能会影响前面的结论。
 
 </details>
 
 <details>
-<summary>990 的提示</summary>
+<summary>P1536 和 1319 的提示</summary>
 
-分两遍：先处理所有的 `==`，把两个字母合并；再检查所有的 `!=`，如果两个字母在一个集合里，就矛盾了。不能一边合并一边检查，后面的等式可能会影响前面的结论。
+有 c 个集合，至少还要 c - 1 条路才能全部连起来。1319 不能新增网线，只能把多余的拿来用，所以先看网线总数够不够 n - 1 条，不够就是 -1；够的话，多余的一定够用。
 
 </details>
 
@@ -802,6 +815,30 @@ for (int i = 0; i < n; i++)
 </details>
 
 <details>
+<summary>P1892 的提示</summary>
+
+每个人 x，再造一个"x 的敌人"，编号是 x + n。
+
+- x 和 y 是朋友：合并 x 和 y
+- x 和 y 是敌人：合并 x 和 y + n（x 是 y 的敌人），合并 y 和 x + n
+
+这样 x 的两个敌人，都和 x + n 在一起，他们自然就是朋友了。最后数一数，前 n 个人一共有几个不同的代表。注意不能用 `sets`，因为造出来的那些人也占集合。
+
+</details>
+
+<details>
+<summary>P2024 的提示</summary>
+
+每只动物 x 变成 3 个：x（自己这一类）、x + n（x 吃的）、x + 2n（吃 x 的）。
+
+- x 和 y 是同类：3 个分别合并
+- x 吃 y：`x + n` 和 y 合并，x 和 `y + 2n` 合并，`x + 2n` 和 `y + n` 合并（吃 x 的，就是 y 吃的，因为是一个环）
+
+编号超过 n，或者说自己吃自己，直接就是假话。合并之前先检查有没有矛盾：说是同类，但是已经有 x 吃 y 或者 y 吃 x；说 x 吃 y，但是已经是同类，或者 y 吃 x。
+
+</details>
+
+<details>
 <summary>P1197 的提示</summary>
 
 星球一个一个被摧毁，连接越来越少，并查集不会拆。**倒过来看**：从最后的样子开始，星球一个一个修好，连接越来越多。
@@ -823,30 +860,6 @@ for (int i = 0; i < n; i++)
 每个格子的高度都不同，是 0 到 n² - 1。时刻 t，高度是 t 的格子可以走了，把它和旁边高度比它小的格子合并。左上角和右下角第一次连上的时刻，就是答案。
 
 也可以用第 36 章的二分答案。
-
-</details>
-
-<details>
-<summary>P1892 的提示</summary>
-
-每个人 x，再造一个"x 的敌人"，编号是 x + n。
-
-- x 和 y 是朋友：合并 x 和 y
-- x 和 y 是敌人：合并 x 和 y + n（x 是 y 的敌人），合并 y 和 x + n
-
-这样 x 的两个敌人，都和 x + n 在一起，他们自然就是朋友了。最后数一数，前 n 个人一共有几个不同的代表。注意不能用 `sets`，因为造出来的那些人也占集合。
-
-</details>
-
-<details>
-<summary>P2024 的提示</summary>
-
-每只动物 x 变成 3 个：x（自己这一类）、x + n（x 吃的）、x + 2n（吃 x 的）。
-
-- x 和 y 是同类：3 个分别合并
-- x 吃 y：`x + n` 和 y 合并，x 和 `y + 2n` 合并，`x + 2n` 和 `y + n` 合并（吃 x 的，就是 y 吃的，因为是一个环）
-
-编号超过 n，或者说自己吃自己，直接就是假话。合并之前先检查有没有矛盾：说是同类，但是已经有 x 吃 y 或者 y 吃 x；说 x 吃 y，但是已经是同类，或者 y 吃 x。
 
 </details>
 

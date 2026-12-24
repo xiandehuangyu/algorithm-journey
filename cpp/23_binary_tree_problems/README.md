@@ -9,15 +9,15 @@
 - 写二叉树递归时，先说清楚"这个函数返回什么"，再动手写
 - 独立做出力扣上大部分简单和中等的二叉树题
 
-这一章有 16 道题，**不要一天做完**。建议分成五次：
+这一章有 16 道题，分五次学。**不要连着做完**：每学完一次，就去[练习路线](#二十练习路线)里，把写着这一次的题做了，再学下一次。
 
-| 第几次 | 内容 | 题目 |
+| 第几次 | 题目 | 学什么 |
 |---|---|---|
-| 1 | 一层一层地走 | 1 ~ 3、8 |
-| 2 | 树和字符串、数组互相转换 | 5 ~ 7 |
-| 3 | 递归：往下走一边，或者两边都问 | 4、9 ~ 11 |
-| 4 | 递归：向左右子树要信息 | 13、14、16 |
-| 5 | 递归：带着东西走，或者修改树 | 12、15 |
+| 1 | [两种走法](#一两种走法)、[1. 层序遍历](#二题目-1层序遍历)、[2. 锯齿形层序遍历](#三题目-2锯齿形层序遍历)、[3. 最大宽度](#四题目-3最大宽度)、[8. 判断完全二叉树](#九题目-8判断完全二叉树) | 一层一层地走 |
+| 2 | [5. 先序序列化和反序列化](#六题目-5先序序列化和反序列化)、[6. 按层序列化和反序列化](#七题目-6按层序列化和反序列化)、[7. 用先序和中序还原二叉树](#八题目-7用先序和中序还原二叉树) | 树和字符串、数组互相转换 |
+| 3 | [4. 最大深度和最小深度](#五题目-4最大深度和最小深度)、[9. 完全二叉树的节点个数](#十题目-9完全二叉树的节点个数)、[10. 最近公共祖先（LCA）](#十一题目-10最近公共祖先lca)、[11. 搜索二叉树的最近公共祖先](#十二题目-11搜索二叉树的最近公共祖先) | 递归：往下走一边，或者两边都问 |
+| 4 | [13. 判断平衡二叉树](#十四题目-13判断平衡二叉树)、[14. 验证搜索二叉树](#十五题目-14验证搜索二叉树)、[16. 二叉树上的打家劫舍](#十七题目-16二叉树上的打家劫舍) | 递归：向左右子树要信息 |
+| 5 | [12. 收集所有和为 target 的路径](#十三题目-12收集所有和为-target-的路径)、[15. 修剪搜索二叉树](#十六题目-15修剪搜索二叉树) | 递归：带着东西走，或者修改树 |
 
 ---
 
@@ -1223,38 +1223,58 @@ pair<int, int> f(TreeNode* u) {
 
 ## 二十、练习路线
 
-**必做**（按上面的分组，一天做一次的量）
+第一列是**学完第几次以后做**。
 
-| 第几次 | 题目 |
-|---|---|
-| 1 | [力扣 102](https://leetcode.cn/problems/binary-tree-level-order-traversal/)、[103](https://leetcode.cn/problems/binary-tree-zigzag-level-order-traversal/)、[662](https://leetcode.cn/problems/maximum-width-of-binary-tree/)、[958](https://leetcode.cn/problems/check-completeness-of-a-binary-tree/) |
-| 2 | [力扣 297](https://leetcode.cn/problems/serialize-and-deserialize-binary-tree/)、[105](https://leetcode.cn/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) |
-| 3 | [力扣 104](https://leetcode.cn/problems/maximum-depth-of-binary-tree/)、[111](https://leetcode.cn/problems/minimum-depth-of-binary-tree/)、[236](https://leetcode.cn/problems/lowest-common-ancestor-of-a-binary-tree/) |
-| 4 | [力扣 110](https://leetcode.cn/problems/balanced-binary-tree/)、[98](https://leetcode.cn/problems/validate-binary-search-tree/)、[337](https://leetcode.cn/problems/house-robber-iii/) |
-| 5 | [力扣 113](https://leetcode.cn/problems/path-sum-ii/)、[669](https://leetcode.cn/problems/trim-a-binary-search-tree/) |
+**必做**
+
+| 第几次 | 题目 | 练什么 |
+|---|---|---|
+| 1 | [力扣 102 二叉树的层序遍历](https://leetcode.cn/problems/binary-tree-level-order-traversal/) | 每次处理完整的一层 |
+| 1 | [力扣 103 二叉树的锯齿形层序遍历](https://leetcode.cn/problems/binary-tree-zigzag-level-order-traversal/) | 走的顺序不变，只改写的位置 |
+| 1 | [力扣 662 二叉树最大宽度](https://leetcode.cn/problems/maximum-width-of-binary-tree/) | 给位置编号 |
+| 1 | [力扣 958 二叉树的完全性检验](https://leetcode.cn/problems/check-completeness-of-a-binary-tree/) | 空了以后，不能再有 |
+| 2 | [力扣 297 二叉树的序列化与反序列化](https://leetcode.cn/problems/serialize-and-deserialize-binary-tree/) | 先序、按层，两种都写一遍 |
+| 2 | [力扣 105 从前序与中序遍历序列构造二叉树](https://leetcode.cn/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) | 先找到头，再切开 |
+| 3 | [力扣 104 二叉树的最大深度](https://leetcode.cn/problems/maximum-depth-of-binary-tree/) | 最简单的递归 |
+| 3 | [力扣 111 二叉树的最小深度](https://leetcode.cn/problems/minimum-depth-of-binary-tree/) | 空的那边，不能比 |
+| 3 | [力扣 236 二叉树的最近公共祖先](https://leetcode.cn/problems/lowest-common-ancestor-of-a-binary-tree/) | 问左右子树"你那里有没有" |
+| 4 | [力扣 110 平衡二叉树](https://leetcode.cn/problems/balanced-binary-tree/) | 求高度的时候，顺手检查 |
+| 4 | [力扣 98 验证二叉搜索树](https://leetcode.cn/problems/validate-binary-search-tree/) | 向子树要三样东西 |
+| 4 | [力扣 337 打家劫舍 III](https://leetcode.cn/problems/house-robber-iii/) | 向子树要两个数 |
+| 5 | [力扣 113 路径总和 II](https://leetcode.cn/problems/path-sum-ii/) | 带着一个本子走 |
+| 5 | [力扣 669 修剪二叉搜索树](https://leetcode.cn/problems/trim-a-binary-search-tree/) | 返回修剪之后的头 |
 
 **巩固**
 
-| 题目 | 练什么 |
-|---|---|
-| [力扣 222 完全二叉树的节点个数](https://leetcode.cn/problems/count-complete-tree-nodes/) | 题目 9 |
-| [力扣 235 二叉搜索树的最近公共祖先](https://leetcode.cn/problems/lowest-common-ancestor-of-a-binary-search-tree/) | 题目 11 |
-| [力扣 226 翻转二叉树](https://leetcode.cn/problems/invert-binary-tree/) | 最简单的修改树 |
-| [力扣 101 对称二叉树](https://leetcode.cn/problems/symmetric-tree/) | 两个节点一起递归 |
-| [力扣 199 二叉树的右视图](https://leetcode.cn/problems/binary-tree-right-side-view/) | 层序遍历 |
-| [力扣 543 二叉树的直径](https://leetcode.cn/problems/diameter-of-binary-tree/) | 求高度时，顺手更新答案 |
-| [力扣 106 从中序与后序遍历序列构造二叉树](https://leetcode.cn/problems/construct-binary-tree-from-inorder-and-postorder-traversal/) | 题目 7 的变形 |
-| [力扣 230 二叉搜索树中第 K 小的元素](https://leetcode.cn/problems/kth-smallest-element-in-a-bst/) | 中序遍历 |
-| [洛谷 P4913 二叉树深度](https://www.luogu.com.cn/problem/P4913) | 竞赛里用数组存树 |
-| [洛谷 P1030 求先序排列](https://www.luogu.com.cn/problem/P1030) | 不用建树，直接输出 |
+| 第几次 | 题目 | 练什么 |
+|---|---|---|
+| 1 | [力扣 199 二叉树的右视图](https://leetcode.cn/problems/binary-tree-right-side-view/) | 层序遍历 |
+| 2 | [力扣 106 从中序与后序遍历序列构造二叉树](https://leetcode.cn/problems/construct-binary-tree-from-inorder-and-postorder-traversal/) | 题目 7 的变形 |
+| 2 | [洛谷 P1030 求先序排列](https://www.luogu.com.cn/problem/P1030) | 不用建树，直接输出 |
+| 3 | [力扣 222 完全二叉树的节点个数](https://leetcode.cn/problems/count-complete-tree-nodes/) | 题目 9 |
+| 3 | [力扣 235 二叉搜索树的最近公共祖先](https://leetcode.cn/problems/lowest-common-ancestor-of-a-binary-search-tree/) | 题目 11 |
+| 3 | [力扣 101 对称二叉树](https://leetcode.cn/problems/symmetric-tree/) | 两个节点一起递归 |
+| 3 | [洛谷 P4913 二叉树深度](https://www.luogu.com.cn/problem/P4913) | 竞赛里用数组存树 |
+| 4 | [力扣 543 二叉树的直径](https://leetcode.cn/problems/diameter-of-binary-tree/) | 求高度时，顺手更新答案 |
+| 4 | [力扣 230 二叉搜索树中第 K 小的元素](https://leetcode.cn/problems/kth-smallest-element-in-a-bst/) | 中序遍历 |
+| 5 | [力扣 226 翻转二叉树](https://leetcode.cn/problems/invert-binary-tree/) | 最简单的修改树 |
 
 **挑战**
 
-| 题目 | 练什么 |
-|---|---|
-| [力扣 124 二叉树中的最大路径和](https://leetcode.cn/problems/binary-tree-maximum-path-sum/) | 返回的和更新的，不是同一个东西 |
-| [力扣 99 恢复二叉搜索树](https://leetcode.cn/problems/recover-binary-search-tree/) | 中序遍历里找逆序的位置 |
-| [力扣 1123 最深叶节点的最近公共祖先](https://leetcode.cn/problems/lowest-common-ancestor-of-deepest-leaves/) | 自己设计要返回的信息 |
+| 第几次 | 题目 | 练什么 |
+|---|---|---|
+| 4 | [力扣 124 二叉树中的最大路径和](https://leetcode.cn/problems/binary-tree-maximum-path-sum/) | 返回的和更新的，不是同一个东西 |
+| 4 | [力扣 1123 最深叶节点的最近公共祖先](https://leetcode.cn/problems/lowest-common-ancestor-of-deepest-leaves/) | 自己设计要返回的信息 |
+| 5 | [力扣 99 恢复二叉搜索树](https://leetcode.cn/problems/recover-binary-search-tree/) | 中序遍历里找逆序的位置 |
+
+提示和上面的顺序一样，想过之后再点开：
+
+<details>
+<summary>P1030 的提示</summary>
+
+后序的最后一个是头。先输出头，再在中序里找到它，切成左右两段，先递归左边，再递归右边。用字符串的 `substr` 切就可以，数据很小。
+
+</details>
 
 <details>
 <summary>101 的提示</summary>
@@ -1267,13 +1287,6 @@ pair<int, int> f(TreeNode* u) {
 <summary>543 的提示</summary>
 
 一条最长的路，一定有一个最高点。以 u 为最高点的路，最长是"左边的高度 + 右边的高度"。所以在求高度的函数里，每来到一个节点，就用 `l + r` 更新一下答案。
-
-</details>
-
-<details>
-<summary>P1030 的提示</summary>
-
-后序的最后一个是头。先输出头，再在中序里找到它，切成左右两段，先递归左边，再递归右边。用字符串的 `substr` 切就可以，数据很小。
 
 </details>
 

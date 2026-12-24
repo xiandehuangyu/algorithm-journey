@@ -10,6 +10,14 @@
 - 把"最大矩形""所有子数组的最小值"变成"每个数能管多远"
 - 明白栈里为什么可以扔掉一些东西：它们再也不可能有用了
 
+这一章有 10 道题，分三次学。每学完一次，就去[练习路线](#十四练习路线)里，把写着这一次的题做了，再学下一次。
+
+| 第几次 | 题目 | 学什么 |
+|---|---|---|
+| 1 | [1. 左右两边最近的更小的位置](#一题目-1左右两边最近的更小的位置)、[2. 每日温度](#二题目-2每日温度)、[3. 单调栈模板](#三题目-3单调栈模板) | 左边、右边最近的更大或者更小 |
+| 2 | [4. 所有子数组的最小值之和](#四题目-4所有子数组的最小值之和)、[5. 柱状图中最大的矩形](#五题目-5柱状图中最大的矩形)、[6. 最大矩形](#六题目-6最大矩形)、[7. 全是 1 的子矩形有多少个](#七题目-7全是-1-的子矩形有多少个) | 每个数能管多远：求和、求最大的矩形 |
+| 3 | [单调栈的另一种用法：扔掉没有希望的](#八单调栈的另一种用法扔掉没有希望的)、[8. 最大宽度坡](#九题目-8最大宽度坡)、[9. 去除重复字母](#十题目-9去除重复字母)、[10. 大鱼吃小鱼](#十一题目-10大鱼吃小鱼) | 扔掉没有希望的；栈里多记一个数 |
+
 ---
 
 ## 一、题目 1：左右两边最近的更小的位置
@@ -754,42 +762,46 @@ for (int i = n - 1; i >= 0; i--) {
 
 ## 十四、练习路线
 
+第一列是**学完第几次以后做**。
+
 **必做**
 
-| 题目 | 练什么 |
-|---|---|
-| [力扣 739 每日温度](https://leetcode.cn/problems/daily-temperatures/) | 最近的更大 |
-| [洛谷 P5788 单调栈](https://www.luogu.com.cn/problem/P5788) | 模板 |
-| [力扣 907 子数组的最小值之和](https://leetcode.cn/problems/sum-of-subarray-minimums/) | 贡献、相等 |
-| [力扣 84 柱状图中最大的矩形](https://leetcode.cn/problems/largest-rectangle-in-histogram/) | 最经典的一题 |
-| [力扣 85 最大矩形](https://leetcode.cn/problems/maximal-rectangle/) | 二维变一维 |
-| [力扣 316 去除重复字母](https://leetcode.cn/problems/remove-duplicate-letters/) | 扔掉没有希望的 |
+| 第几次 | 题目 | 练什么 |
+|---|---|---|
+| 1 | [力扣 739 每日温度](https://leetcode.cn/problems/daily-temperatures/) | 最近的更大 |
+| 1 | [洛谷 P5788 单调栈](https://www.luogu.com.cn/problem/P5788) | 模板 |
+| 2 | [力扣 907 子数组的最小值之和](https://leetcode.cn/problems/sum-of-subarray-minimums/) | 贡献、相等 |
+| 2 | [力扣 84 柱状图中最大的矩形](https://leetcode.cn/problems/largest-rectangle-in-histogram/) | 最经典的一题 |
+| 2 | [力扣 85 最大矩形](https://leetcode.cn/problems/maximal-rectangle/) | 二维变一维 |
+| 3 | [力扣 316 去除重复字母](https://leetcode.cn/problems/remove-duplicate-letters/) | 扔掉没有希望的 |
 
 **巩固**
 
-| 题目 | 练什么 |
-|---|---|
-| [力扣 496 下一个更大元素 I](https://leetcode.cn/problems/next-greater-element-i/) | 单调栈 + 哈希表 |
-| [力扣 503 下一个更大元素 II](https://leetcode.cn/problems/next-greater-element-ii/) | 环形 |
-| [力扣 901 股票价格跨度](https://leetcode.cn/problems/online-stock-span/) | 左边最近的更大 |
-| [力扣 402 移掉 K 位数字](https://leetcode.cn/problems/remove-k-digits/) | 和题目 9 类似 |
-| [洛谷 P2866 Bad Hair Day S](https://www.luogu.com.cn/problem/P2866) | 每个位置能看多远 |
-| [洛谷 P1901 发射站](https://www.luogu.com.cn/problem/P1901) | 左右两边最近的更大 |
-| [力扣 1504 统计全 1 子矩形](https://leetcode.cn/problems/count-submatrices-with-all-ones/) | 题目 7 |
-| [力扣 962 最大宽度坡](https://leetcode.cn/problems/maximum-width-ramp/) | 题目 8 |
+| 第几次 | 题目 | 练什么 |
+|---|---|---|
+| 1 | [力扣 496 下一个更大元素 I](https://leetcode.cn/problems/next-greater-element-i/) | 单调栈 + 哈希表 |
+| 1 | [力扣 503 下一个更大元素 II](https://leetcode.cn/problems/next-greater-element-ii/) | 环形 |
+| 1 | [力扣 901 股票价格跨度](https://leetcode.cn/problems/online-stock-span/) | 左边最近的更大 |
+| 1 | [洛谷 P2866 Bad Hair Day S](https://www.luogu.com.cn/problem/P2866) | 每个位置能看多远 |
+| 1 | [洛谷 P1901 发射站](https://www.luogu.com.cn/problem/P1901) | 左右两边最近的更大 |
+| 2 | [力扣 1504 统计全 1 子矩形](https://leetcode.cn/problems/count-submatrices-with-all-ones/) | 题目 7 |
+| 3 | [力扣 402 移掉 K 位数字](https://leetcode.cn/problems/remove-k-digits/) | 和题目 9 类似 |
+| 3 | [力扣 962 最大宽度坡](https://leetcode.cn/problems/maximum-width-ramp/) | 题目 8 |
 
 **挑战**
 
-| 题目 | 练什么 |
-|---|---|
-| [力扣 2104 子数组范围和](https://leetcode.cn/problems/sum-of-subarray-ranges/) | 做两遍，再相减 |
-| [力扣 1856 子数组最小乘积的最大值](https://leetcode.cn/problems/maximum-subarray-min-product/) | 柱状图 + 前缀和 |
-| [力扣 1944 队列中可以看到的人数](https://leetcode.cn/problems/number-of-visible-people-in-a-queue/) | 弹出几个 |
-| [力扣 456 132 模式](https://leetcode.cn/problems/132-pattern/) | 弹出的里面最大的 |
-| [力扣 42 接雨水](https://leetcode.cn/problems/trapping-rain-water/) | 用单调栈再做一遍 |
-| [洛谷 P1950 长方形](https://www.luogu.com.cn/problem/P1950) | 题目 7，更大的数据 |
-| [洛谷 P1823 音乐会的等待](https://www.luogu.com.cn/problem/P1823) | 相等的要合并 |
-| [力扣 2289 使数组按非递减顺序排列](https://leetcode.cn/problems/steps-to-make-array-non-decreasing/) | 题目 10 |
+| 第几次 | 题目 | 练什么 |
+|---|---|---|
+| 1 | [力扣 1944 队列中可以看到的人数](https://leetcode.cn/problems/number-of-visible-people-in-a-queue/) | 弹出几个 |
+| 1 | [洛谷 P1823 音乐会的等待](https://www.luogu.com.cn/problem/P1823) | 相等的要合并 |
+| 2 | [力扣 2104 子数组范围和](https://leetcode.cn/problems/sum-of-subarray-ranges/) | 做两遍，再相减 |
+| 2 | [力扣 1856 子数组最小乘积的最大值](https://leetcode.cn/problems/maximum-subarray-min-product/) | 柱状图 + 前缀和 |
+| 2 | [力扣 42 接雨水](https://leetcode.cn/problems/trapping-rain-water/) | 用单调栈再做一遍 |
+| 2 | [洛谷 P1950 长方形](https://www.luogu.com.cn/problem/P1950) | 题目 7，更大的数据 |
+| 3 | [力扣 456 132 模式](https://leetcode.cn/problems/132-pattern/) | 弹出的里面最大的 |
+| 3 | [力扣 2289 使数组按非递减顺序排列](https://leetcode.cn/problems/steps-to-make-array-non-decreasing/) | 题目 10 |
+
+提示和上面的顺序一样，想过之后再点开：
 
 <details>
 <summary>503 的提示</summary>
@@ -802,15 +814,6 @@ for (int i = n - 1; i >= 0; i--) {
 <summary>901 的提示</summary>
 
 跨度 = 今天 - 左边最近的**更高**的那一天。栈里从栈底到栈顶越来越低，来了一个新的，把小于等于它的都弹出。弹完之后，栈顶就是左边最近的更高的。
-
-</details>
-
-<details>
-<summary>402 的提示</summary>
-
-末尾的数字比新来的大，而且还能删（k > 0），就删掉它，k 减 1。全部处理完，如果 k 还有剩，就从末尾继续删（这时已经是从小到大了，末尾最大）。
-
-最后去掉开头的 0；全都删光了，返回 `"0"`。
 
 </details>
 
@@ -829,16 +832,11 @@ for (int i = n - 1; i >= 0; i--) {
 </details>
 
 <details>
-<summary>2104 的提示</summary>
+<summary>402 的提示</summary>
 
-范围 = 最大值 - 最小值，所以答案 = 所有最大值之和 - 所有最小值之和。最小值之和就是题目 4，最大值之和把比较的方向反过来。结果用 `long long`，有负数也没关系。
+末尾的数字比新来的大，而且还能删（k > 0），就删掉它，k 减 1。全部处理完，如果 k 还有剩，就从末尾继续删（这时已经是从小到大了，末尾最大）。
 
-</details>
-
-<details>
-<summary>1856 的提示</summary>
-
-以每个数为最小值，能扩展到哪里，和柱状图一样；宽度换成这一段的和，用第 31 章的前缀和。先求出最大值，**最后再取余**。乘积最大是 10⁷ × 10¹² = 10¹⁹，会超过 long long 吗？题目保证了不会。
+最后去掉开头的 0；全都删光了，返回 `"0"`。
 
 </details>
 
@@ -850,11 +848,25 @@ for (int i = n - 1; i >= 0; i--) {
 </details>
 
 <details>
-<summary>456 的提示</summary>
+<summary>P1823 的提示</summary>
 
-从右往左，用单调栈（从栈底到栈顶越来越小）维护"3"的候选人。来了一个 x，把比它小的弹出来：这些被弹出的数，左边有一个更大的 x，所以可以当"2"。记住被弹出的里面**最大**的，叫 two。
+每来一个人 x，栈里从栈底到栈顶越来越矮。比 x 矮的都能和 x 互相看见，弹出。和 x 一样高的，也能看见，而且他们**以后还有用**。再往下第一个更高的，也能看见，再往后就被挡住了。
 
-如果后来遇到一个数比 two 还小，它就是"1"，找到了。
+如果很多人一样高，每次都一个一个数，会变成 O(n²)。所以栈里存 `{身高, 有几个人}`，相同的合并成一个。答案用 `long long`。
+
+</details>
+
+<details>
+<summary>2104 的提示</summary>
+
+范围 = 最大值 - 最小值，所以答案 = 所有最大值之和 - 所有最小值之和。最小值之和就是题目 4，最大值之和把比较的方向反过来。结果用 `long long`，有负数也没关系。
+
+</details>
+
+<details>
+<summary>1856 的提示</summary>
+
+以每个数为最小值，能扩展到哪里，和柱状图一样；宽度换成这一段的和，用第 31 章的前缀和。先求出最大值，**最后再取余**。乘积最大是 10⁷ × 10¹² = 10¹⁹，会超过 long long 吗？题目保证了不会。
 
 </details>
 
@@ -875,11 +887,11 @@ for (int i = n - 1; i >= 0; i--) {
 </details>
 
 <details>
-<summary>P1823 的提示</summary>
+<summary>456 的提示</summary>
 
-每来一个人 x，栈里从栈底到栈顶越来越矮。比 x 矮的都能和 x 互相看见，弹出。和 x 一样高的，也能看见，而且他们**以后还有用**。再往下第一个更高的，也能看见，再往后就被挡住了。
+从右往左，用单调栈（从栈底到栈顶越来越小）维护"3"的候选人。来了一个 x，把比它小的弹出来：这些被弹出的数，左边有一个更大的 x，所以可以当"2"。记住被弹出的里面**最大**的，叫 two。
 
-如果很多人一样高，每次都一个一个数，会变成 O(n²)。所以栈里存 `{身高, 有几个人}`，相同的合并成一个。答案用 `long long`。
+如果后来遇到一个数比 two 还小，它就是"1"，找到了。
 
 </details>
 

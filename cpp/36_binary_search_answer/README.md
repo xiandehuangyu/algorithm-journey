@@ -9,6 +9,14 @@
 - 自己找出答案的范围，写出检查函数
 - 说清楚为什么能二分，而不是碰运气
 
+这一章有 8 道题，分三次学。每学完一次，就去[练习路线](#十二练习路线)里，把写着这一次的题做了，再学下一次。
+
+| 第几次 | 题目 | 学什么 |
+|---|---|---|
+| 1 | [1. 爱吃香蕉的珂珂](#一题目-1爱吃香蕉的珂珂)、[二分答案的三步](#二二分答案的三步)、[2. 分割数组的最大值](#三题目-2分割数组的最大值)、[3. 机器人跳跃](#四题目-3机器人跳跃) | 不会直接算，但是会检查：猜一个答案，看行不行 |
+| 2 | [4. 第 k 小的数对距离](#五题目-4第-k-小的数对距离) | 第 k 小：猜一个数，看有几个不超过它 |
+| 3 | [5. 同时运行 n 台电脑](#六题目-5同时运行-n-台电脑)、[6. 等位时间](#七题目-6等位时间)、[7. 完成旅途的最少时间](#八题目-7完成旅途的最少时间)、[8. 刀砍毒杀怪兽](#九题目-8刀砍毒杀怪兽) | 二分的是时间 |
+
 ---
 
 ## 一、题目 1：爱吃香蕉的珂珂
@@ -649,39 +657,43 @@ m 定下来以后，这个回合选什么，不影响别的回合有多少伤害
 
 ## 十二、练习路线
 
+第一列是**学完第几次以后做**。
+
 **必做**
 
-| 题目 | 练什么 |
-|---|---|
-| [力扣 875 爱吃香蕉的珂珂](https://leetcode.cn/problems/koko-eating-bananas/) | 最小的、可以的 |
-| [力扣 410 分割数组的最大值](https://leetcode.cn/problems/split-array-largest-sum/) | 最大值最小 |
-| [洛谷 P2440 木材加工](https://www.luogu.com.cn/problem/P2440) | 最大的、可以的 |
-| [洛谷 P2678 跳石头](https://www.luogu.com.cn/problem/P2678) | 最小值最大 |
-| [力扣 719 找出第 K 小的数对距离](https://leetcode.cn/problems/find-k-th-smallest-pair-distance/) | 第 k 小 |
+| 第几次 | 题目 | 练什么 |
+|---|---|---|
+| 1 | [力扣 875 爱吃香蕉的珂珂](https://leetcode.cn/problems/koko-eating-bananas/) | 最小的、可以的 |
+| 1 | [力扣 410 分割数组的最大值](https://leetcode.cn/problems/split-array-largest-sum/) | 最大值最小 |
+| 1 | [洛谷 P2440 木材加工](https://www.luogu.com.cn/problem/P2440) | 最大的、可以的 |
+| 1 | [洛谷 P2678 跳石头](https://www.luogu.com.cn/problem/P2678) | 最小值最大 |
+| 2 | [力扣 719 找出第 K 小的数对距离](https://leetcode.cn/problems/find-k-th-smallest-pair-distance/) | 第 k 小 |
+| 3 | [力扣 2187 完成旅途的最少时间](https://leetcode.cn/problems/minimum-time-to-complete-trips/) | 题目 7 |
 
 **巩固**
 
-| 题目 | 练什么 |
-|---|---|
-| [力扣 1011 在 D 天内送达包裹的能力](https://leetcode.cn/problems/capacity-to-ship-packages-within-d-days/) | 和题目 2 一样 |
-| [洛谷 P1182 数列分段 Section II](https://www.luogu.com.cn/problem/P1182) | 和题目 2 一样，数据更大 |
-| [洛谷 P1873 砍树](https://www.luogu.com.cn/problem/P1873) | 最大的、可以的 |
-| [力扣 1552 两球之间的磁力](https://leetcode.cn/problems/magnetic-force-between-two-balls/) | 最小值最大 |
-| [力扣 1760 袋子里最少数目的球](https://leetcode.cn/problems/minimum-limit-of-balls-in-a-bag/) | 算一算要切几刀 |
-| [力扣 1482 制作 m 束花所需的最少天数](https://leetcode.cn/problems/minimum-number-of-days-to-make-m-bouquets/) | 检查时数连续的 |
-| [力扣 2187 完成旅途的最少时间](https://leetcode.cn/problems/minimum-time-to-complete-trips/) | 题目 7 |
+| 第几次 | 题目 | 练什么 |
+|---|---|---|
+| 1 | [力扣 1011 在 D 天内送达包裹的能力](https://leetcode.cn/problems/capacity-to-ship-packages-within-d-days/) | 和题目 2 一样 |
+| 1 | [洛谷 P1182 数列分段 Section II](https://www.luogu.com.cn/problem/P1182) | 和题目 2 一样，数据更大 |
+| 1 | [洛谷 P1873 砍树](https://www.luogu.com.cn/problem/P1873) | 最大的、可以的 |
+| 1 | [力扣 1552 两球之间的磁力](https://leetcode.cn/problems/magnetic-force-between-two-balls/) | 最小值最大 |
+| 1 | [力扣 1760 袋子里最少数目的球](https://leetcode.cn/problems/minimum-limit-of-balls-in-a-bag/) | 算一算要切几刀 |
+| 3 | [力扣 1482 制作 m 束花所需的最少天数](https://leetcode.cn/problems/minimum-number-of-days-to-make-m-bouquets/) | 检查时数连续的 |
 
 **挑战**
 
-| 题目 | 练什么 |
-|---|---|
-| [力扣 2141 同时运行 N 台电脑的最长时间](https://leetcode.cn/problems/maximum-running-time-of-n-computers/) | 接起来再切开 |
-| [力扣 668 乘法表中第k小的数](https://leetcode.cn/problems/kth-smallest-number-in-multiplication-table/) | 第 k 小 |
-| [力扣 2560 打家劫舍 IV](https://leetcode.cn/problems/house-robber-iv/) | 检查时能选就选 |
-| [洛谷 P1083 借教室](https://www.luogu.com.cn/problem/P1083) | 二分 + 第 32 章的差分 |
-| [洛谷 P3853 路标设置](https://www.luogu.com.cn/problem/P3853) | 算一算要加几个 |
-| [洛谷 P1577 切绳子](https://www.luogu.com.cn/problem/P1577) | 答案是小数 |
-| [洛谷 P1163 银行贷款](https://www.luogu.com.cn/problem/P1163) | 答案是小数，检查时模拟 |
+| 第几次 | 题目 | 练什么 |
+|---|---|---|
+| 1 | [力扣 2560 打家劫舍 IV](https://leetcode.cn/problems/house-robber-iv/) | 检查时能选就选 |
+| 1 | [洛谷 P1083 借教室](https://www.luogu.com.cn/problem/P1083) | 二分 + 第 32 章的差分 |
+| 1 | [洛谷 P3853 路标设置](https://www.luogu.com.cn/problem/P3853) | 算一算要加几个 |
+| 1 | [洛谷 P1577 切绳子](https://www.luogu.com.cn/problem/P1577) | 答案是小数 |
+| 1 | [洛谷 P1163 银行贷款](https://www.luogu.com.cn/problem/P1163) | 答案是小数，检查时模拟 |
+| 2 | [力扣 668 乘法表中第k小的数](https://leetcode.cn/problems/kth-smallest-number-in-multiplication-table/) | 第 k 小 |
+| 3 | [力扣 2141 同时运行 N 台电脑的最长时间](https://leetcode.cn/problems/maximum-running-time-of-n-computers/) | 接起来再切开 |
+
+提示和上面的顺序一样，想过之后再点开：
 
 <details>
 <summary>P2440 的提示</summary>
@@ -724,13 +736,6 @@ m 定下来以后，这个回合选什么，不影响别的回合有多少伤害
 <summary>1482 的提示</summary>
 
 二分天数。从左往右，开了的花就加 1，没开就清零；数到 k，就做成一束，重新数。如果 m × k > n，花根本不够，直接返回 -1，这个乘法要用 `long long`。
-
-</details>
-
-<details>
-<summary>668 的提示</summary>
-
-不超过 x 的有几个？第 i 行是 i、2i、3i……，不超过 x 的有 `min(x / i, 这一行的长度)` 个。每一行加起来。
 
 </details>
 
@@ -785,6 +790,13 @@ for (int i = 0; i < 100; i++) {  // 每次范围减半，100 次之后足够精�
 试的利率很高时，剩下的贷款每个月最多变成 4 倍，3000 个月之后，double 也放不下。所以只要它比一开始的贷款还多，就提前返回"还不完"：这个月都越还越多，以后也一样。
 
 最后输出的是百分数，要乘以 100。
+
+</details>
+
+<details>
+<summary>668 的提示</summary>
+
+不超过 x 的有几个？第 i 行是 i、2i、3i……，不超过 x 的有 `min(x / i, 这一行的长度)` 个。每一行加起来。
 
 </details>
 
