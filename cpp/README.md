@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 63 个知识点，对应 `class001` ~ `class099`。**
+**目前完成了前 64 个知识点，对应 `class001` ~ `class101`。**
 
 ## 目录
 
@@ -74,6 +74,7 @@
 | 61 | [质数](61_primes/README.md) | class097 | ★★★ 试到根号 n；分解质因数；一次筛出几百万个质数；很大的数用 Miller-Rabin |
 | 62 | [快速幂和矩阵快速幂](62_matrix_power/README.md) | class098 | ★★★ n 有 10¹⁸ 也能马上算出第 n 项；把"走一步"写成一张表 |
 | 63 | [逆元、组合数、容斥](63_inverse_and_inclusion_exclusion/README.md) | class099 | ★★★ 要取余的时候怎么做除法；直接数很难，就用总数减 |
+| 64 | [KMP：字符串匹配](64_kmp/README.md) | class100 ~ 101 | ★★★ 不匹配的时候，不用从头再来；用 next 数组找循环节 |
 
 ## 怎么学
 
@@ -87,7 +88,7 @@
 6. **做练习**：每章最后的"练习路线"，先做"必做"，有余力再做"巩固"和"挑战"。提示是折叠的，想过之后再点开。
 7. **隔几天再写一次**：不看任何资料，能写出来才是真的会了。
 
-一章不用一天学完。第 04、11、12、13、23、24、30、31、34、35、36、37、39、41、43、45、46、47、49、50、51、52、53、54、55、56、59 章比较重要，值得多花时间。
+一章不用一天学完。第 04、11、12、13、23、24、30、31、34、35、36、37、39、41、43、45、46、47、49、50、51、52、53、54、55、56、59、61、62、63、64 章比较重要，值得多花时间。
 
 有的章题目很多，比如第 59 章贪心有 35 道，**不用一次学完**。题目超过 10 道的章，开头都写了分成几次学。学完一次，先去"练习路线"里做几道相关的题，再学下一次。表里写了"第几次"的，照着做就行。
 
@@ -561,5 +562,11 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class099/Code04_NumberOfSubsetGcdK | 63_inverse_and_inclusion_exclusion/06_coprime_subsequences.cpp |
 | class099/Code05_NumberOfBuyWay | 63_inverse_and_inclusion_exclusion/04_coin_shopping.cpp |
 | class099/Code06_NumberOfMusicPlaylists | 63_inverse_and_inclusion_exclusion/05_music_playlists.cpp |
+| class100/Code01_KMP | 64_kmp/01_kmp.cpp |
+| class100/Code02_SubtreeOfAnotherTree | 64_kmp/02_subtree.cpp |
+| class101/Code01_RepeatMinimumLength | 64_kmp/03_shortest_period.cpp |
+| class101/Code02_DeleteAgainAndAgain | 64_kmp/04_censoring.cpp |
+| class101/Code03_LinkedListInBinaryTree | 64_kmp/05_linked_list_in_tree.cpp |
+| class101/Code04_FindAllGoodStrings | 64_kmp/06_good_strings.cpp |
 
 </details>
