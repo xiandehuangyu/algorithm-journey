@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 63 个知识点，对应 `class001` ~ `class090`。**
+**目前完成了前 64 个知识点，对应 `class001` ~ `class092`。**
 
 ## 目录
 
@@ -74,6 +74,7 @@
 | 61 | [动态规划：写出具体的方案](61_restore_choice/README.md) | class086 | ★★ 不只算最多是多少，还要写出选了哪些 |
 | 62 | [动态规划：看数据量选写法](62_dp_by_data_size/README.md) | class087（088 只有讲义） | ★★ 数太大不能当下标怎么办；最后有整个动态规划的总结 |
 | 63 | [贪心（一）：排序、会议、堆、数学](63_greedy_1/README.md) | class089 ~ 090 | ★★★ 怎么确认贪心是对的；三种会议题；先选上再反悔 |
+| 64 | [贪心（二）：扫一遍、配对、反悔、最窄的区间](64_greedy_2/README.md) | class091 ~ 092 | ★★★ 自己推出按什么排序；不够了再反悔；每次只动最小的 |
 
 ## 怎么学
 
@@ -87,7 +88,7 @@
 6. **做练习**：每章最后的"练习路线"，先做"必做"，有余力再做"巩固"和"挑战"。提示是折叠的，想过之后再点开。
 7. **隔几天再写一次**：不看任何资料，能写出来才是真的会了。
 
-一章不用一天学完。第 04、11、12、13、23、24、30、31、34、35、36、37、39、41、43、45、47、48、51、52、53、54、55、56、57、58、59、60、63 章比较重要，值得多花时间。第 23 章有 16 道题，开头写了怎么分成四次学。
+一章不用一天学完。第 04、11、12、13、23、24、30、31、34、35、36、37、39、41、43、45、47、48、51、52、53、54、55、56、57、58、59、60、63、64 章比较重要，值得多花时间。第 23 章有 16 道题，开头写了怎么分成四次学。
 
 ## 怎么运行
 
@@ -499,5 +500,18 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class090/Code04_MeetingOneDay | 63_greedy_1/06_one_day_events.cpp |
 | class090/Code05_IPO | 63_greedy_1/08_ipo.cpp |
 | class090/Code06_AbsoluteValueAddToArray | 63_greedy_1/13_add_differences.cpp |
+| class091/Code01_ShortestUnsortedContinuousSubarray | 64_greedy_2/01_shortest_unsorted.cpp |
+| class091/Code02_SmallestRange | 64_greedy_2/11_smallest_range.cpp |
+| class091/Code03_GroupBuyTickets1 | 64_greedy_2/10_group_tickets.cpp |
+| class091/Code03_GroupBuyTickets2 | 64_greedy_2/10_group_tickets.cpp |
+| class091/Code04_SplitMinimumAverageSum | 64_greedy_2/05_min_average_sum.cpp |
+| class091/Code05_MinimalBatteryPower | 64_greedy_2/07_initial_energy.cpp |
+| class091/Code06_LongestSameZerosOnes | 64_greedy_2/04_same_zeros_ones.cpp |
+| class092/Code01_MinimizeDeviation | 64_greedy_2/12_min_deviation.cpp |
+| class092/Code02_RabbitsInForest | 64_greedy_2/02_rabbits.cpp |
+| class092/Code03_MinimumOperationsMakeSimilar | 64_greedy_2/06_make_similar.cpp |
+| class092/Code04_Quiz | 64_greedy_2/08_quiz.cpp |
+| class092/Code05_DivideArrayIncreasingSequences | 64_greedy_2/03_increasing_sequences.cpp |
+| class092/Code06_MinimumNumberRefuelingStops | 64_greedy_2/09_refueling.cpp |
 
 </details>
