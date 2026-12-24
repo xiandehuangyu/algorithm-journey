@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 61 个知识点，对应 `class001` ~ `class096`。**
+**目前完成了前 60 个知识点，对应 `class001` ~ `class096`。**
 
 ## 目录
 
@@ -55,8 +55,7 @@
 | 42 | [最小生成树](42_minimum_spanning_tree/README.md) | class061 | ★★ |
 | 43 | [宽度优先搜索](43_bfs/README.md) | class062 | ★★★ |
 | 44 | [双向广搜和折半搜索](44_meet_in_the_middle/README.md) | class063 | ★★★ |
-| 45 | [Dijkstra 和分层图](45_dijkstra/README.md) | class064 | ★★★ |
-| 46 | [Floyd、Bellman-Ford、SPFA 和 A\*](46_other_shortest_paths/README.md) | class065 | ★★★ |
+| 45 | [最短路](45_shortest_path/README.md) | class064、065 | ★★★ 有 10 道题，分六次学。Dijkstra、分层图、Floyd、Bellman-Ford、SPFA |
 | 47 | [从递归到动态规划](47_dp_1d/README.md) | class066 | ★★★ 动态规划从这里开始 |
 | 48 | [二维动态规划](48_dp_2d/README.md) | class067、068 | ★★★ 有 11 道题，分五次学。最长公共子序列、编辑距离是面试常考题 |
 | 50 | [三维动态规划](50_dp_3d/README.md) | class069 | ★★★ |
@@ -343,18 +342,18 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class063/Code02_SnacksWaysBuyTickets | 44_meet_in_the_middle/02_ticket_plans.cpp |
 | class063/Code03_ClosestSubsequenceSum | 44_meet_in_the_middle/03_closest_sum.cpp |
 | class063/Code04_PartitionMinimizeDifference | 44_meet_in_the_middle/04_split_array.cpp |
-| class064/Code01_DijkstraLeetcode | 45_dijkstra/01_dijkstra.cpp、45_dijkstra/02_dijkstra_indexed_heap.cpp、45_dijkstra/03_network_delay.cpp |
-| class064/Code01_DijkstraLuogu | 45_dijkstra/02_dijkstra_indexed_heap.cpp |
-| class064/Code02_PathWithMinimumEffort | 45_dijkstra/04_min_effort.cpp |
-| class064/Code03_SwimInRisingWater | 45_dijkstra/05_swim.cpp |
-| class064/Code04_ShortestPathToGetAllKeys | 45_dijkstra/06_all_keys.cpp |
-| class064/Code05_VisitCityMinCost | 45_dijkstra/07_electric_car.cpp |
-| class064/Code06_FlightPath1 | 45_dijkstra/08_flight_path.cpp |
-| class064/Code06_FlightPath2 | 45_dijkstra/08_flight_path.cpp |
-| class065/Code01_AStarAlgorithm | 46_other_shortest_paths/04_a_star.cpp |
-| class065/Code02_Floyd | 46_other_shortest_paths/01_floyd.cpp |
-| class065/Code03_BellmanFord | 46_other_shortest_paths/02_cheapest_flights.cpp |
-| class065/Code04_SPFA | 46_other_shortest_paths/03_negative_cycle.cpp |
+| class064/Code01_DijkstraLeetcode | 45_shortest_path/01_dijkstra.cpp、45_shortest_path/02_dijkstra_indexed_heap.cpp、45_shortest_path/03_network_delay.cpp |
+| class064/Code01_DijkstraLuogu | 45_shortest_path/02_dijkstra_indexed_heap.cpp |
+| class064/Code02_PathWithMinimumEffort | 45_shortest_path/04_min_effort.cpp |
+| class064/Code03_SwimInRisingWater | 45_shortest_path/05_swim.cpp |
+| class064/Code04_ShortestPathToGetAllKeys | 45_shortest_path/06_all_keys.cpp |
+| class064/Code05_VisitCityMinCost | 45_shortest_path/07_electric_car.cpp |
+| class064/Code06_FlightPath1 | 45_shortest_path/08_flight_path.cpp |
+| class064/Code06_FlightPath2 | 45_shortest_path/08_flight_path.cpp |
+| class065/Code01_AStarAlgorithm | 45_shortest_path/12_a_star.cpp |
+| class065/Code02_Floyd | 45_shortest_path/09_floyd.cpp |
+| class065/Code03_BellmanFord | 45_shortest_path/10_cheapest_flights.cpp |
+| class065/Code04_SPFA | 45_shortest_path/11_negative_cycle.cpp |
 | class066/Code01_FibonacciNumber | 47_dp_1d/01_fibonacci.cpp |
 | class066/Code02_MinimumCostForTickets | 47_dp_1d/02_ticket_cost.cpp |
 | class066/Code03_DecodeWays | 47_dp_1d/03_decode_ways.cpp |
