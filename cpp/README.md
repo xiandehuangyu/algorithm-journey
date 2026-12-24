@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 60 个知识点，对应 `class001` ~ `class096`。**
+**目前完成了前 62 个知识点，对应 `class001` ~ `class098`。**
 
 ## 目录
 
@@ -71,6 +71,8 @@
 | 58 | [动态规划：看数据量选写法](58_dp_by_data_size/README.md) | class087（088 只有讲义） | ★★ 数太大不能当下标怎么办；最后有整个动态规划的总结 |
 | 59 | [贪心](59_greedy/README.md) | class089 ~ 094 | ★★★ 有 35 道题，分十二次学。怎么确认贪心是对的；按什么排序；先选上再反悔；最远能到哪 |
 | 60 | [博弈：必胜必败、Nim、SG 值](60_game_theory/README.md) | class095 ~ 096 | ★★ 两个人轮流玩，谁会赢；先打表找规律；把大游戏拆成小游戏 |
+| 61 | [质数](61_primes/README.md) | class097 | ★★★ 试到根号 n；分解质因数；一次筛出几百万个质数；很大的数用 Miller-Rabin |
+| 62 | [快速幂和矩阵快速幂](62_matrix_power/README.md) | class098 | ★★★ n 有 10¹⁸ 也能马上算出第 n 项；把"走一步"写成一张表 |
 
 ## 怎么学
 
@@ -535,5 +537,22 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class096/Code05_EDGame1 | 60_game_theory/07_ed_game.cpp |
 | class096/Code05_EDGame2 | 60_game_theory/07_ed_game.cpp |
 | class096/Code06_SplitGame | 60_game_theory/08_split_game.cpp |
+| class097/Code01_SmallNumberIsPrime | 61_primes/01_is_prime.cpp |
+| class097/Code02_InputLong | 61_primes/05_miller_rabin.cpp |
+| class097/Code02_LargeNumberIsPrime1 | 61_primes/05_miller_rabin.cpp |
+| class097/Code02_LargeNumberIsPrime2 | 61_primes/05_miller_rabin.cpp |
+| class097/Code02_LargeNumberIsPrime3 | 61_primes/05_miller_rabin.cpp |
+| class097/Code02_LargeNumberIsPrime4 | 61_primes/05_miller_rabin.cpp |
+| class097/Code03_PrimeFactors | 61_primes/02_prime_factors.cpp |
+| class097/Code03_PrimeFactors | 61_primes/03_largest_component.cpp |
+| class097/Code04_EhrlichAndEuler | 61_primes/04_count_primes.cpp |
+| class098/Code01_QuickPower | 62_matrix_power/01_quick_power.cpp |
+| class098/Code02_BigShow | 62_matrix_power/02_matrix_power.cpp |
+| class098/Code02_FibonacciNumber | 62_matrix_power/03_fibonacci.cpp |
+| class098/Code03_ClimbingStairs | 62_matrix_power/03_fibonacci.cpp |
+| class098/Code04_TribonacciNumber | 62_matrix_power/04_tribonacci.cpp |
+| class098/Code05_DominoTromino | 62_matrix_power/05_domino_tromino.cpp |
+| class098/Code06_CountVowelsPermutation | 62_matrix_power/06_count_vowels.cpp |
+| class098/Code07_StudentAttendanceRecordII | 62_matrix_power/07_attendance_record.cpp |
 
 </details>
