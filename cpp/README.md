@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 39 个知识点，对应 `class001` ~ `class057`。**
+**目前完成了前 43 个知识点，对应 `class001` ~ `class062`。**
 
 ## 目录
 
@@ -50,6 +50,10 @@
 | 37 | [单调栈](37_monotonic_stack/README.md) | class052、class053 | ★★★ |
 | 38 | [单调队列](38_monotonic_queue/README.md) | class054、class055 | ★★★ |
 | 39 | [并查集](39_union_find/README.md) | class056、class057 | ★★★ |
+| 40 | [洪水填充](40_flood_fill/README.md) | class058 | ★★ |
+| 41 | [建图和拓扑排序](41_topological_sort/README.md) | class059、class060 | ★★★ |
+| 42 | [最小生成树](42_minimum_spanning_tree/README.md) | class061 | ★★ |
+| 43 | [宽度优先搜索](43_bfs/README.md) | class062 | ★★★ |
 
 ## 怎么学
 
@@ -63,7 +67,7 @@
 6. **做练习**：每章最后的"练习路线"，先做"必做"，有余力再做"巩固"和"挑战"。提示是折叠的，想过之后再点开。
 7. **隔几天再写一次**：不看任何资料，能写出来才是真的会了。
 
-一章不用一天学完。第 04、11、12、13、23、24、30、31、34、35、36、37、39 章比较重要，值得多花时间。第 23 章有 16 道题，开头写了怎么分成四次学。
+一章不用一天学完。第 04、11、12、13、23、24、30、31、34、35、36、37、39、41、43 章比较重要，值得多花时间。第 23 章有 16 道题，开头写了怎么分成四次学。
 
 ## 怎么运行
 
@@ -291,5 +295,31 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class057/Code02_FindAllPeopleWithSecret | 39_union_find/07_share_secret.cpp |
 | class057/Code03_NumberOfGoodPaths | 39_union_find/08_good_paths.cpp |
 | class057/Code04_MinimizeMalwareSpreadII | 39_union_find/09_malware_spread.cpp |
+| class058/Code01_NumberOfIslands | 40_flood_fill/01_islands.cpp |
+| class058/Code02_SurroundedRegions | 40_flood_fill/02_surrounded_regions.cpp |
+| class058/Code03_MakingLargeIsland | 40_flood_fill/03_large_island.cpp |
+| class058/Code04_BricksFallingWhenHit | 40_flood_fill/04_bricks.cpp |
+| class059/Code01_CreateGraph | 41_topological_sort/01_build_graph.cpp |
+| class059/Code02_TopoSortDynamicLeetcode | 41_topological_sort/02_course_order.cpp |
+| class059/Code02_TopoSortDynamicNowcoder、Code02_TopoSortStaticNowcoder | 41_topological_sort/03_topo_sort.cpp |
+| class059/Code03_TopoSortStaticLuogu | 41_topological_sort/04_smallest_order.cpp |
+| class059/Code04_AlienDictionary | 41_topological_sort/05_alien_dictionary.cpp |
+| class059/Code05_StampingTheSequence | 41_topological_sort/06_stamping.cpp |
+| class060/Code01_FoodLines | 41_topological_sort/07_food_chains.cpp |
+| class060/Code02_LoudAndRich | 41_topological_sort/08_loud_and_rich.cpp |
+| class060/Code03_ParallelCoursesIII | 41_topological_sort/09_parallel_courses.cpp |
+| class060/Code04_MaximumEmployeesToBeInvitedToAMeeting | 41_topological_sort/10_meeting.cpp |
+| class061/Code01_Kruskal | 42_minimum_spanning_tree/01_kruskal.cpp |
+| class061/Code02_PrimDynamic | 42_minimum_spanning_tree/02_prim.cpp |
+| class061/Code02_PrimStatic | 42_minimum_spanning_tree/03_prim_indexed_heap.cpp |
+| class061/Code03_Water_Leetcode、Code03_Water_Luogu | 42_minimum_spanning_tree/04_wells.cpp |
+| class061/Code04_CheckingExistenceOfEdgeLengthLimit | 42_minimum_spanning_tree/05_limited_paths.cpp |
+| class061/Code05_BusyCities | 42_minimum_spanning_tree/06_busy_cities.cpp |
+| class062/Code01_AsFarFromLandAsPossible | 43_bfs/01_far_from_land.cpp |
+| class062/Code02_StickersToSpellWord | 43_bfs/02_stickers.cpp |
+| class062/Code03_MinimumObstacleRemovalToReachCorner | 43_bfs/03_remove_obstacles.cpp |
+| class062/Code04_MinimumCostToMakeAtLeastOneValidPath | 43_bfs/04_valid_path.cpp |
+| class062/Code05_TrappingRainWaterII | 43_bfs/05_trap_rain_2.cpp |
+| class062/Code06_WordLadderII | 43_bfs/06_word_ladder_2.cpp |
 
 </details>
