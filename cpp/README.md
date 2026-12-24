@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 35 个知识点，对应 `class001` ~ `class050`。**
+**目前完成了前 39 个知识点，对应 `class001` ~ `class057`。**
 
 ## 目录
 
@@ -46,6 +46,10 @@
 | 33 | [二维前缀和、二维差分、离散化](33_2d_prefix_and_diff/README.md) | class048 | ★★ |
 | 34 | [滑动窗口](34_sliding_window/README.md) | class049 | ★★★ |
 | 35 | [双指针](35_two_pointers/README.md) | class050 | ★★★ |
+| 36 | [二分答案](36_binary_search_answer/README.md) | class051 | ★★★ |
+| 37 | [单调栈](37_monotonic_stack/README.md) | class052、class053 | ★★★ |
+| 38 | [单调队列](38_monotonic_queue/README.md) | class054、class055 | ★★★ |
+| 39 | [并查集](39_union_find/README.md) | class056、class057 | ★★★ |
 
 ## 怎么学
 
@@ -59,7 +63,7 @@
 6. **做练习**：每章最后的"练习路线"，先做"必做"，有余力再做"巩固"和"挑战"。提示是折叠的，想过之后再点开。
 7. **隔几天再写一次**：不看任何资料，能写出来才是真的会了。
 
-一章不用一天学完。第 04、11、12、13、23、24、30、31、34、35 章比较重要，值得多花时间。第 23 章有 16 道题，开头写了怎么分成四次学。
+一章不用一天学完。第 04、11、12、13、23、24、30、31、34、35、36、37、39 章比较重要，值得多花时间。第 23 章有 16 道题，开头写了怎么分成四次学。
 
 ## 怎么运行
 
@@ -254,5 +258,38 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class050/Code05_ContainerWithMostWater | 35_two_pointers/04_max_container.cpp |
 | class050/Code06_Heaters | 35_two_pointers/06_heaters.cpp |
 | class050/Code07_FirstMissingPositive | 35_two_pointers/07_first_missing_positive.cpp |
+| class051/Code01_KokoEatingBananas | 36_binary_search_answer/01_koko_bananas.cpp |
+| class051/Code02_SplitArrayLargestSum | 36_binary_search_answer/02_split_array.cpp |
+| class051/Code03_RobotPassThroughBuilding | 36_binary_search_answer/03_robot_jump.cpp |
+| class051/Code04_FindKthSmallestPairDistance | 36_binary_search_answer/04_kth_pair_distance.cpp |
+| class051/Code05_MaximumRunningTimeOfNComputers | 36_binary_search_answer/05_run_computers.cpp |
+| class051/Code06_WaitingTime | 36_binary_search_answer/06_waiting_time.cpp |
+| class051/Code06_WaitingTime2 | 36_binary_search_answer/07_complete_trips.cpp |
+| class051/Code07_CutOrPoison | 36_binary_search_answer/08_cut_or_poison.cpp |
+| class052/Code01_LeftRightLess | 37_monotonic_stack/01_left_right_less.cpp |
+| class052/Code02_DailyTemperatures | 37_monotonic_stack/02_daily_temperatures.cpp |
+| class052/Code03_SumOfSubarrayMinimums | 37_monotonic_stack/04_sum_of_minimums.cpp |
+| class052/Code04_LargestRectangleInHistogram | 37_monotonic_stack/05_largest_rectangle.cpp |
+| class052/Code05_MaximalRectangle | 37_monotonic_stack/06_maximal_rectangle.cpp |
+| class052/Code06_MonotonicStackLuogu | 37_monotonic_stack/03_next_greater.cpp |
+| class053/Code01_MaximumWidthRamp | 37_monotonic_stack/08_max_width_ramp.cpp |
+| class053/Code02_RemoveDuplicateLetters | 37_monotonic_stack/09_remove_duplicate_letters.cpp |
+| class053/Code03_BigFishEatSmallFish | 37_monotonic_stack/10_big_fish.cpp |
+| class053/Code04_CountSubmatricesWithAllOnes | 37_monotonic_stack/07_count_submatrices.cpp |
+| class054/Code01_SlidingWindowMaximum | 38_monotonic_queue/01_sliding_window_max.cpp |
+| class054/Code02_LongestSubarrayAbsoluteLimit | 38_monotonic_queue/02_longest_abs_limit.cpp |
+| class054/Code03_FallingWaterSmallestFlowerPot | 38_monotonic_queue/03_flowerpot.cpp |
+| class055/Code01_ShortestSubarrayWithSumAtLeastK | 38_monotonic_queue/04_shortest_sum_k.cpp |
+| class055/Code02_MaxValueOfEquation | 38_monotonic_queue/05_max_equation.cpp |
+| class055/Code03_MaximumNumberOfTasksYouCanAssign | 38_monotonic_queue/06_assign_tasks.cpp |
+| class056/Code01_UnionFindNowCoder | 39_union_find/01_union_find.cpp |
+| class056/Code02_UnionFindLuogu | 39_union_find/02_union_find_short.cpp |
+| class056/Code03_CouplesHoldingHands | 39_union_find/03_couples.cpp |
+| class056/Code04_SimilarStringGroups | 39_union_find/04_similar_strings.cpp |
+| class056/Code05_NumberOfIslands | 39_union_find/05_islands.cpp |
+| class057/Code01_MostStonesRemovedWithSameRowOrColumn | 39_union_find/06_remove_stones.cpp |
+| class057/Code02_FindAllPeopleWithSecret | 39_union_find/07_share_secret.cpp |
+| class057/Code03_NumberOfGoodPaths | 39_union_find/08_good_paths.cpp |
+| class057/Code04_MinimizeMalwareSpreadII | 39_union_find/09_malware_spread.cpp |
 
 </details>
