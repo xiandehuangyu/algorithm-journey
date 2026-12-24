@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 49 个知识点，对应 `class001` ~ `class068`。**
+**目前完成了前 51 个知识点，对应 `class001` ~ `class071`。**
 
 ## 目录
 
@@ -60,6 +60,8 @@
 | 47 | [从递归到动态规划](47_dp_1d/README.md) | class066 | ★★★ 动态规划从这里开始 |
 | 48 | [二维动态规划](48_dp_2d/README.md) | class067 | ★★★ |
 | 49 | [更多二维动态规划题](49_dp_2d_more/README.md) | class068 | ★★★ |
+| 50 | [三维动态规划](50_dp_3d/README.md) | class069 | ★★★ |
+| 51 | [子数组最大累加和](51_max_subarray/README.md) | class070 ~ 071 | ★★★ 有 12 道题，分四次学 |
 
 ## 怎么学
 
@@ -73,7 +75,7 @@
 6. **做练习**：每章最后的"练习路线"，先做"必做"，有余力再做"巩固"和"挑战"。提示是折叠的，想过之后再点开。
 7. **隔几天再写一次**：不看任何资料，能写出来才是真的会了。
 
-一章不用一天学完。第 04、11、12、13、23、24、30、31、34、35、36、37、39、41、43、45、47、48 章比较重要，值得多花时间。第 23 章有 16 道题，开头写了怎么分成四次学。
+一章不用一天学完。第 04、11、12、13、23、24、30、31、34、35、36、37、39、41、43、45、47、48、51 章比较重要，值得多花时间。第 23 章有 16 道题，开头写了怎么分成四次学。
 
 ## 怎么运行
 
@@ -363,5 +365,22 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class068/Code04_FillCellsUseAllColorsWays | 49_dp_2d_more/04_use_all_colors.cpp |
 | class068/Code04_OnlineJudge | 49_dp_2d_more/04_use_all_colors.cpp |
 | class068/Code05_MinimumDeleteBecomeSubstring | 49_dp_2d_more/05_delete_to_substring.cpp |
+| class069/Code01_OnesAndZeroes | 50_dp_3d/01_ones_and_zeroes.cpp |
+| class069/Code02_ProfitableSchemes | 50_dp_3d/02_profitable_schemes.cpp |
+| class069/Code03_KnightProbabilityInChessboard | 50_dp_3d/03_knight_probability.cpp |
+| class069/Code04_PathsDivisibleByK | 50_dp_3d/04_paths_divisible_by_k.cpp |
+| class069/Code05_ScrambleString | 50_dp_3d/05_scramble_string.cpp |
+| class070/Code01_MaximumSubarray | 51_max_subarray/01_max_subarray.cpp |
+| class070/Code02_HouseRobber | 51_max_subarray/05_house_robber.cpp |
+| class070/Code03_MaximumSumCircularSubarray | 51_max_subarray/02_circular_subarray.cpp |
+| class070/Code04_HouseRobberII | 51_max_subarray/06_house_robber_2.cpp |
+| class070/Code05_HouseRobberIV | 51_max_subarray/07_house_robber_4.cpp |
+| class070/Code06_MaximumSubmatrix | 51_max_subarray/03_max_submatrix.cpp |
+| class071/Code01_MaximumProductSubarray | 51_max_subarray/04_max_product.cpp |
+| class071/Code02_MaxSumDividedBy7 | 51_max_subarray/11_sum_divisible_by_7.cpp |
+| class071/Code03_MagicScrollProbelm | 51_max_subarray/10_magic_scroll.cpp |
+| class071/Code04_MaximumSum3UnoverlappingSubarrays | 51_max_subarray/08_three_subarrays.cpp |
+| class071/Code05_ReverseArraySubarrayMaxSum | 51_max_subarray/09_reverse_once.cpp |
+| class071/Code06_DeleteOneNumberLengthKMaxSum | 51_max_subarray/12_delete_one_length_k.cpp |
 
 </details>
