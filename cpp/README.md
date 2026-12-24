@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 68 个知识点，对应 `class001` ~ `class107`。**
+**目前完成了前 69 个知识点，对应 `class001` ~ `class109`。**
 
 ## 目录
 
@@ -79,6 +79,7 @@
 | 66 | [回文（Manacher）和 Z 函数](66_manacher_and_z/README.md) | class103 ~ 104 | ★★ 走一遍，求出所有的回文；从每个位置开始，和开头有几个一样 |
 | 67 | [哈希](67_hash/README.md) | class105 ~ 106 | ★★★ 把一段字符变成一个数，马上看出两段一不一样；哈希表、布隆过滤器、一致性哈希 |
 | 68 | [面试里常聊的题](68_interview_puzzles/README.md) | class107 | ★ 等概率地选；内存放不下怎么办；囚徒问题 |
+| 69 | [树状数组](69_binary_indexed_tree/README.md) | class108 ~ 109 | ★★★ 一边改一边求和；数逆序对 |
 
 ## 怎么学
 
@@ -601,5 +602,17 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class107 的讲义 | 68_interview_puzzles/05_hot_words.cpp |
 | class107 的讲义 | 68_interview_puzzles/06_multi_thread.cpp |
 | class107 的讲义 | 68_interview_puzzles/07_uuid.cpp |
+| class108/Code01_IndexTreeSingleAddIntervalQuery | 69_binary_indexed_tree/01_point_add_range_sum.cpp |
+| class108/Code02_IndexTreeIntervalAddSingleQuery | 69_binary_indexed_tree/02_range_add_point_query.cpp |
+| class108/Code03_IndexTreeIntervalAddIntervalQuery | 69_binary_indexed_tree/03_range_add_range_sum.cpp |
+| class108/Code04_TwoDimensionSingleAddIntervalQuery | 69_binary_indexed_tree/04_2d_point_add_range_sum.cpp |
+| class108/Code05_TwoDimensionIntervalAddIntervalQuery1 | 69_binary_indexed_tree/05_2d_range_add_range_sum.cpp |
+| class108/Code05_TwoDimensionIntervalAddIntervalQuery2 | 69_binary_indexed_tree/05_2d_range_add_range_sum.cpp |
+| class109/Code01_NumberOfReversePair1 | 69_binary_indexed_tree/06_inversions.cpp |
+| class109/Code01_NumberOfReversePair2 | 69_binary_indexed_tree/06_inversions.cpp |
+| class109/Code02_IncreasingTriples | 69_binary_indexed_tree/07_increasing_triples.cpp |
+| class109/Code03_NumberOfLIS | 69_binary_indexed_tree/08_number_of_lis.cpp |
+| class109/Code04_DifferentColors | 69_binary_indexed_tree/09_different_colors.cpp |
+| class109/Code05_MinimumNumberOfMovesToMakePalindrome | 69_binary_indexed_tree/10_palindrome_moves.cpp |
 
 </details>
