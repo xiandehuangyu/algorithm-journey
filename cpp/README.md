@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 59 个知识点，对应 `class001` ~ `class083`。**
+**目前完成了前 60 个知识点，对应 `class001` ~ `class085`。**
 
 ## 目录
 
@@ -70,6 +70,7 @@
 | 57 | [树形动态规划](57_tree_dp/README.md) | class078 ~ 079 | ★★★ 站在一个节点上，向子树要信息；dfn 序；树上的背包 |
 | 58 | [状态压缩动态规划](58_bitmask_dp/README.md) | class080 ~ 081 | ★★★ 用一个整数表示哪些用过了；n 不超过 20 就想到它 |
 | 59 | [动态规划：少试一些](59_dp_optimize_enumeration/README.md) | class082 ~ 083 | ★★★ 买卖股票六道题；把"每格要试很多种"变快 |
+| 60 | [数位动态规划](60_digit_dp/README.md) | class084 ~ 085 | ★★★ 一到 n 里有几个数满足条件；一份模板，换"要记住什么" |
 
 ## 怎么学
 
@@ -83,7 +84,7 @@
 6. **做练习**：每章最后的"练习路线"，先做"必做"，有余力再做"巩固"和"挑战"。提示是折叠的，想过之后再点开。
 7. **隔几天再写一次**：不看任何资料，能写出来才是真的会了。
 
-一章不用一天学完。第 04、11、12、13、23、24、30、31、34、35、36、37、39、41、43、45、47、48、51、52、53、54、55、56、57、58、59 章比较重要，值得多花时间。第 23 章有 16 道题，开头写了怎么分成四次学。
+一章不用一天学完。第 04、11、12、13、23、24、30、31、34、35、36、37、39、41、43、45、47、48、51、52、53、54、55、56、57、58、59、60 章比较重要，值得多花时间。第 23 章有 16 道题，开头写了怎么分成四次学。
 
 ## 怎么运行
 
@@ -460,5 +461,17 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class083/Code03_FreedomTrail | 59_dp_optimize_enumeration/10_freedom_trail.cpp |
 | class083/Code04_LongestSubarraySumNoMoreK | 59_dp_optimize_enumeration/11_longest_subarray.cpp |
 | class083/Code04_LongestSubarraySumNoMoreK | 59_dp_optimize_enumeration/12_longest_subarray_linear.cpp |
+| class084/Code01_CountNumbersWithUniqueDigits | 60_digit_dp/01_unique_digits.cpp |
+| class084/Code02_NumbersAtMostGivenDigitSet | 60_digit_dp/03_given_digit_set.cpp |
+| class084/Code03_CountOfIntegers | 60_digit_dp/02_count_of_integers.cpp |
+| class084/Code04_CountSpecialIntegers | 60_digit_dp/04_special_integers.cpp |
+| class084/Code04_NumbersWithRepeatedDigits | 60_digit_dp/05_repeated_digits.cpp |
+| class085/Code01_WindyNumber | 60_digit_dp/06_windy.cpp |
+| class085/Code02_MengNumber | 60_digit_dp/07_meng.cpp |
+| class085/Code03_IntegersWithoutConsecutiveOnes | 60_digit_dp/08_no_consecutive_ones.cpp |
+| class085/Code04_DigitCount1 | 60_digit_dp/09_digit_count.cpp |
+| class085/Code04_DigitCount2 | 60_digit_dp/09_digit_count.cpp |
+| class085/Code04_DigitCount3 | 60_digit_dp/10_digit_one.cpp |
+| class085/FollowUpWindy | 60_digit_dp/06_windy.cpp |
 
 </details>
