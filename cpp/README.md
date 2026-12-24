@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 58 个知识点，对应 `class001` ~ `class081`。**
+**目前完成了前 59 个知识点，对应 `class001` ~ `class083`。**
 
 ## 目录
 
@@ -69,6 +69,7 @@
 | 56 | [区间动态规划](56_interval_dp/README.md) | class076 ~ 077 | ★★★ 有 12 道题，分四次学 |
 | 57 | [树形动态规划](57_tree_dp/README.md) | class078 ~ 079 | ★★★ 站在一个节点上，向子树要信息；dfn 序；树上的背包 |
 | 58 | [状态压缩动态规划](58_bitmask_dp/README.md) | class080 ~ 081 | ★★★ 用一个整数表示哪些用过了；n 不超过 20 就想到它 |
+| 59 | [动态规划：少试一些](59_dp_optimize_enumeration/README.md) | class082 ~ 083 | ★★★ 买卖股票六道题；把"每格要试很多种"变快 |
 
 ## 怎么学
 
@@ -82,7 +83,7 @@
 6. **做练习**：每章最后的"练习路线"，先做"必做"，有余力再做"巩固"和"挑战"。提示是折叠的，想过之后再点开。
 7. **隔几天再写一次**：不看任何资料，能写出来才是真的会了。
 
-一章不用一天学完。第 04、11、12、13、23、24、30、31、34、35、36、37、39、41、43、45、47、48、51、52、53、54、55、56、57、58 章比较重要，值得多花时间。第 23 章有 16 道题，开头写了怎么分成四次学。
+一章不用一天学完。第 04、11、12、13、23、24、30、31、34、35、36、37、39、41、43、45、47、48、51、52、53、54、55、56、57、58、59 章比较重要，值得多花时间。第 23 章有 16 道题，开头写了怎么分成四次学。
 
 ## 怎么运行
 
@@ -447,5 +448,17 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class081/Code02_OptimalAccountBalancing | 58_bitmask_dp/07_account_balancing.cpp |
 | class081/Code03_TheNumberOfGoodSubsets | 58_bitmask_dp/08_good_subsets.cpp |
 | class081/Code04_DistributeRepeatingIntegers | 58_bitmask_dp/09_distribute_integers.cpp |
+| class082/Code01_Stock1 | 59_dp_optimize_enumeration/01_stock_once.cpp |
+| class082/Code02_Stock2 | 59_dp_optimize_enumeration/02_stock_unlimited.cpp |
+| class082/Code03_Stock3 | 59_dp_optimize_enumeration/03_stock_twice.cpp |
+| class082/Code04_Stock4 | 59_dp_optimize_enumeration/04_stock_k_times.cpp |
+| class082/Code05_Stack5 | 59_dp_optimize_enumeration/05_stock_fee.cpp |
+| class082/Code06_Stack6 | 59_dp_optimize_enumeration/06_stock_cooldown.cpp |
+| class082/Code07_DiSequence | 59_dp_optimize_enumeration/07_di_sequence.cpp |
+| class083/Code01_MaximumProfitInJobScheduling | 59_dp_optimize_enumeration/08_job_scheduling.cpp |
+| class083/Code02_KInversePairsArray | 59_dp_optimize_enumeration/09_k_inverse_pairs.cpp |
+| class083/Code03_FreedomTrail | 59_dp_optimize_enumeration/10_freedom_trail.cpp |
+| class083/Code04_LongestSubarraySumNoMoreK | 59_dp_optimize_enumeration/11_longest_subarray.cpp |
+| class083/Code04_LongestSubarraySumNoMoreK | 59_dp_optimize_enumeration/12_longest_subarray_linear.cpp |
 
 </details>
