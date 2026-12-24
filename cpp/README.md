@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 66 个知识点，对应 `class001` ~ `class104`。**
+**目前完成了前 67 个知识点，对应 `class001` ~ `class106`。**
 
 ## 目录
 
@@ -77,6 +77,7 @@
 | 64 | [KMP：字符串匹配](64_kmp/README.md) | class100 ~ 101 | ★★★ 不匹配的时候，不用从头再来；用 next 数组找循环节 |
 | 65 | [AC 自动机](65_ac_automaton/README.md) | class102 | ★★ 一次找很多个单词：前缀树加 KMP |
 | 66 | [回文（Manacher）和 Z 函数](66_manacher_and_z/README.md) | class103 ~ 104 | ★★ 走一遍，求出所有的回文；从每个位置开始，和开头有几个一样 |
+| 67 | [哈希](67_hash/README.md) | class105 ~ 106 | ★★★ 把一段字符变成一个数，马上看出两段一不一样；哈希表、布隆过滤器、一致性哈希 |
 
 ## 怎么学
 
@@ -580,5 +581,16 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class104/Code03_SplitMaximumPalindromes | 66_manacher_and_z/04_split_palindromes.cpp |
 | class104/Code04_TopKOddLengthProduct | 66_manacher_and_z/05_top_k_odd.cpp |
 | class104/Code05_LongestDoublePalindrome | 66_manacher_and_z/06_double_palindrome.cpp |
+| class105/Code01_DifferentStrings | 67_hash/01_different_strings.cpp |
+| class105/Code02_NumberOfUniqueString | 67_hash/02_equal_frequency.cpp |
+| class105/Code03_SubstringHash | 67_hash/03_substring_hash.cpp |
+| class105/Code04_RepeatedStringMatch | 67_hash/04_repeated_match.cpp |
+| class105/Code05_ConcatenationAllWords | 67_hash/05_concatenation.cpp |
+| class105/Code06_DNA | 67_hash/06_dna.cpp |
+| class106/HashFunction | 67_hash/07_hash_function.cpp |
+| class106 的讲义 | 67_hash/08_split_count.cpp |
+| class106 的讲义 | 67_hash/09_hash_map.cpp |
+| class106 的讲义 | 67_hash/10_bloom_filter.cpp |
+| class106 的讲义 | 67_hash/11_consistent_hash.cpp |
 
 </details>
