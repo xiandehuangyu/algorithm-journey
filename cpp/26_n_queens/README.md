@@ -1,7 +1,7 @@
 # 26 N 皇后
 
 > **对应原库**：`class040`
-> **需要先会**：[24 经典递归过程](../24_classic_recursion/README.md)（恢复现场）、[17 异或运算的妙用](../17_xor/README.md)（`x & -x`）
+> **需要先会**：[24 经典递归过程](../24_classic_recursion/README.md)（恢复现场）、[17 异或的妙用](../17_xor/README.md)（`x & -x`）
 
 **学完这一章，你应该能：**
 

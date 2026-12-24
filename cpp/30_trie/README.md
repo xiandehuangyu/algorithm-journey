@@ -1,7 +1,7 @@
 # 30 前缀树
 
 > **对应原库**：`class044`（原理和实现）、`class045`（相关题目）
-> **需要先会**：[14 哈希表、有序表、比较器](../14_hash_ordered_comparator/README.md)、[17 异或运算的妙用](../17_xor/README.md)、[24 经典递归过程](../24_classic_recursion/README.md)
+> **需要先会**：[14 哈希表、有序表、比较器](../14_hash_ordered_comparator/README.md)、[17 异或的妙用](../17_xor/README.md)、[24 经典递归过程](../24_classic_recursion/README.md)
 
 **学完这一章，你应该能：**
 

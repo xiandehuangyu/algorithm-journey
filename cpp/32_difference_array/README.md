@@ -1,7 +1,7 @@
 # 32 差分
 
 > **对应原库**：`class047`
-> **需要先会**：[31 前缀和与子数组](../31_prefix_sum/README.md)（只需要第一节）、[09 输入输出](../09_input_output/README.md)
+> **需要先会**：[31 前缀和与子数组](../31_prefix_sum/README.md)（只需要第一节）、[09 输入和输出](../09_input_output/README.md)
 
 **学完这一章，你应该能：**
 

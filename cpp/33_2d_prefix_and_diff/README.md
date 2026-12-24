@@ -1,7 +1,7 @@
 # 33 二维前缀和、二维差分、离散化
 
 > **对应原库**：`class048`
-> **需要先会**：[31 前缀和与子数组](../31_prefix_sum/README.md)（第一节）、[32 差分](../32_difference_array/README.md)（第一节）、[04 二分查找](../04_binary_search/README.md)
+> **需要先会**：[31 前缀和与子数组](../31_prefix_sum/README.md)（第一节）、[32 差分](../32_difference_array/README.md)（第一节）、[04 二分搜索](../04_binary_search/README.md)
 
 **学完这一章，你应该能：**
 

@@ -1,7 +1,7 @@
 # 28 打表找规律
 
 > **对应原库**：`class042`
-> **需要先会**：[10 递归和 master 公式](../10_recursion_master/README.md)、[03 简单排序和对数器](../03_simple_sort/README.md)
+> **需要先会**：[10 递归和 master 公式](../10_recursion_master/README.md)、[03 三种简单排序，以及对数器](../03_simple_sort/README.md)
 
 **学完这一章，你应该能：**
 

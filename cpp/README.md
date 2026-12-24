@@ -11,9 +11,9 @@
 
 | # | 知识点 | 对应原库 | 重要程度 |
 |---|---|---|---|
-| 01 | [热身：Java 到 C++，用代码做实验](01_warmup/README.md) | class001、002 | ★ |
+| 01 | [热身：看懂竞赛代码，用代码做实验](01_warmup/README.md) | class001、002 | ★ |
 | 02 | [二进制和位运算](02_binary/README.md) | class003 | ★★★ |
-| 03 | [简单排序和对数器](03_simple_sort/README.md) | class004、005 | ★★★ 对数器必会 |
+| 03 | [三种简单排序，以及对数器](03_simple_sort/README.md) | class004、005 | ★★★ 对数器必会 |
 | 04 | [二分搜索](04_binary_search/README.md) | class006 | ★★★ |
 | 05 | [时间复杂度和空间复杂度](05_complexity/README.md) | class007（008 只有讲义） | ★★★ |
 | 06 | [链表入门](06_linked_list/README.md) | class009 ~ 012 | ★★ |
@@ -22,13 +22,13 @@
 | 09 | [输入和输出](09_input_output/README.md) | class019 | ★★ |
 | 10 | [递归和 master 公式](10_recursion_master/README.md) | class020 | ★★★ |
 | 11 | [归并排序和归并分治](11_merge_sort/README.md) | class021、022 | ★★★ |
-| 12 | [随机快排和随机选择](12_quick_sort/README.md) | class023、024 | ★★★ |
+| 12 | [随机快速排序和随机选择](12_quick_sort/README.md) | class023、024 | ★★★ |
 | 13 | [堆结构和堆排序](13_heap/README.md) | class025 | ★★★ |
 | 14 | [哈希表、有序表、比较器](14_hash_ordered_comparator/README.md) | class026 | ★★★ |
-| 15 | [堆的常见题](15_heap_problems/README.md) | class027 | ★★★ |
-| 16 | [基数排序和排序总结](16_radix_sort/README.md) | class028（029 只有讲义） | ★★ |
-| 17 | [异或运算的妙用](17_xor/README.md) | class030 | ★★★ |
-| 18 | [位运算的技巧](18_bit_tricks/README.md) | class031 | ★★ |
+| 15 | [堆的经典题目](15_heap_problems/README.md) | class027 | ★★★ |
+| 16 | [基数排序，以及排序算法总结](16_radix_sort/README.md) | class028（029 只有讲义） | ★★ |
+| 17 | [异或的妙用](17_xor/README.md) | class030 | ★★★ |
+| 18 | [位运算的骚操作](18_bit_tricks/README.md) | class031 | ★★ |
 | 19 | [位图](19_bitset/README.md) | class032 | ★★ |
 | 20 | [用位运算实现加减乘除](20_bit_arithmetic/README.md) | class033 | ★★ |
 | 21 | [链表高频题](21_linked_list_problems/README.md) | class034 | ★★★ |
@@ -56,21 +56,21 @@
 | 43 | [宽度优先搜索](43_bfs/README.md) | class062 | ★★★ |
 | 44 | [双向广搜和折半搜索](44_meet_in_the_middle/README.md) | class063 | ★★★ |
 | 45 | [最短路](45_shortest_path/README.md) | class064、065 | ★★★ 有 10 道题，分六次学。Dijkstra、分层图、Floyd、Bellman-Ford、SPFA |
-| 47 | [从递归到动态规划](47_dp_1d/README.md) | class066 | ★★★ 动态规划从这里开始 |
-| 48 | [二维动态规划](48_dp_2d/README.md) | class067、068 | ★★★ 有 11 道题，分五次学。最长公共子序列、编辑距离是面试常考题 |
-| 50 | [三维动态规划](50_dp_3d/README.md) | class069 | ★★★ |
-| 51 | [子数组最大累加和](51_max_subarray/README.md) | class070 ~ 071 | ★★★ 有 12 道题，分四次学 |
-| 52 | [最长递增子序列](52_lis/README.md) | class072 | ★★ |
-| 53 | [背包](53_knapsack/README.md) | class073 ~ 075 | ★★★ 有 16 道题，分八次学。01 背包、分组背包、完全背包、多重背包，一次讲完 |
-| 56 | [区间动态规划](56_interval_dp/README.md) | class076 ~ 077 | ★★★ 有 12 道题，分四次学 |
-| 57 | [树形动态规划](57_tree_dp/README.md) | class078 ~ 079 | ★★★ 站在一个节点上，向子树要信息；dfn 序；树上的背包 |
-| 58 | [状态压缩动态规划](58_bitmask_dp/README.md) | class080 ~ 081 | ★★★ 用一个整数表示哪些用过了；n 不超过 20 就想到它 |
-| 59 | [动态规划：少试一些](59_dp_optimize_enumeration/README.md) | class082 ~ 083 | ★★★ 买卖股票六道题；把"每格要试很多种"变快 |
-| 60 | [数位动态规划](60_digit_dp/README.md) | class084 ~ 085 | ★★★ 一到 n 里有几个数满足条件；一份模板，换"要记住什么" |
-| 61 | [动态规划：写出具体的方案](61_restore_choice/README.md) | class086 | ★★ 不只算最多是多少，还要写出选了哪些 |
-| 62 | [动态规划：看数据量选写法](62_dp_by_data_size/README.md) | class087（088 只有讲义） | ★★ 数太大不能当下标怎么办；最后有整个动态规划的总结 |
-| 63 | [贪心](63_greedy/README.md) | class089 ~ 094 | ★★★ 有 35 道题，分十二次学。怎么确认贪心是对的；按什么排序；先选上再反悔；最远能到哪 |
-| 66 | [博弈：必胜必败、Nim、SG 值](66_game_theory/README.md) | class095 ~ 096 | ★★ 两个人轮流玩，谁会赢；先打表找规律；把大游戏拆成小游戏 |
+| 46 | [从递归到动态规划](46_dp_1d/README.md) | class066 | ★★★ 动态规划从这里开始 |
+| 47 | [二维动态规划](47_dp_2d/README.md) | class067、068 | ★★★ 有 11 道题，分五次学。最长公共子序列、编辑距离是面试常考题 |
+| 48 | [三维动态规划](48_dp_3d/README.md) | class069 | ★★★ |
+| 49 | [子数组最大累加和](49_max_subarray/README.md) | class070 ~ 071 | ★★★ 有 12 道题，分四次学 |
+| 50 | [最长递增子序列](50_lis/README.md) | class072 | ★★ |
+| 51 | [背包](51_knapsack/README.md) | class073 ~ 075 | ★★★ 有 16 道题，分八次学。01 背包、分组背包、完全背包、多重背包，一次讲完 |
+| 52 | [区间动态规划](52_interval_dp/README.md) | class076 ~ 077 | ★★★ 有 12 道题，分四次学 |
+| 53 | [树形动态规划](53_tree_dp/README.md) | class078 ~ 079 | ★★★ 站在一个节点上，向子树要信息；dfn 序；树上的背包 |
+| 54 | [状态压缩动态规划](54_bitmask_dp/README.md) | class080 ~ 081 | ★★★ 用一个整数表示哪些用过了；n 不超过 20 就想到它 |
+| 55 | [动态规划：少试一些](55_dp_optimize_enumeration/README.md) | class082 ~ 083 | ★★★ 买卖股票六道题；把"每格要试很多种"变快 |
+| 56 | [数位动态规划](56_digit_dp/README.md) | class084 ~ 085 | ★★★ 一到 n 里有几个数满足条件；一份模板，换"要记住什么" |
+| 57 | [动态规划：写出具体的方案](57_restore_choice/README.md) | class086 | ★★ 不只算最多是多少，还要写出选了哪些 |
+| 58 | [动态规划：看数据量选写法](58_dp_by_data_size/README.md) | class087（088 只有讲义） | ★★ 数太大不能当下标怎么办；最后有整个动态规划的总结 |
+| 59 | [贪心](59_greedy/README.md) | class089 ~ 094 | ★★★ 有 35 道题，分十二次学。怎么确认贪心是对的；按什么排序；先选上再反悔；最远能到哪 |
+| 60 | [博弈：必胜必败、Nim、SG 值](60_game_theory/README.md) | class095 ~ 096 | ★★ 两个人轮流玩，谁会赢；先打表找规律；把大游戏拆成小游戏 |
 
 ## 怎么学
 
@@ -84,7 +84,9 @@
 6. **做练习**：每章最后的"练习路线"，先做"必做"，有余力再做"巩固"和"挑战"。提示是折叠的，想过之后再点开。
 7. **隔几天再写一次**：不看任何资料，能写出来才是真的会了。
 
-一章不用一天学完。第 04、11、12、13、23、24、30、31、34、35、36、37、39、41、43、45、47、48、51、52、53、56、57、58、59、60、63 章比较重要，值得多花时间。第 23 章有 16 道题，开头写了怎么分成四次学。
+一章不用一天学完。第 04、11、12、13、23、24、30、31、34、35、36、37、39、41、43、45、46、47、49、50、51、52、53、54、55、56、59 章比较重要，值得多花时间。
+
+有的章题目很多，比如第 59 章贪心有 35 道，**不用一次学完**。题目超过 10 道的章，开头都写了分成几次学。学完一次，先去"练习路线"里做几道相关的题，再学下一次。表里写了"第几次"的，照着做就行。
 
 ## 怎么运行
 
@@ -354,184 +356,184 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class065/Code02_Floyd | 45_shortest_path/09_floyd.cpp |
 | class065/Code03_BellmanFord | 45_shortest_path/10_cheapest_flights.cpp |
 | class065/Code04_SPFA | 45_shortest_path/11_negative_cycle.cpp |
-| class066/Code01_FibonacciNumber | 47_dp_1d/01_fibonacci.cpp |
-| class066/Code02_MinimumCostForTickets | 47_dp_1d/02_ticket_cost.cpp |
-| class066/Code03_DecodeWays | 47_dp_1d/03_decode_ways.cpp |
-| class066/Code04_DecodeWaysII | 47_dp_1d/04_decode_ways_2.cpp |
-| class066/Code05_UglyNumberII | 47_dp_1d/05_ugly_number.cpp |
-| class066/Code06_LongestValidParentheses | 47_dp_1d/06_longest_parentheses.cpp |
-| class066/Code07_UniqueSubstringsWraparoundString | 47_dp_1d/07_wraparound_substrings.cpp |
-| class066/Code08_DistinctSubsequencesII | 47_dp_1d/08_distinct_subsequences_2.cpp |
-| class067/Code01_MinimumPathSum | 48_dp_2d/01_min_path_sum.cpp |
-| class067/Code02_WordSearch | 48_dp_2d/02_word_search.cpp |
-| class067/Code03_LongestCommonSubsequence | 48_dp_2d/03_lcs.cpp |
-| class067/Code04_LongestPalindromicSubsequence | 48_dp_2d/04_longest_palindrome_subsequence.cpp |
-| class067/Code05_NodenHeightNotLargerThanm | 48_dp_2d/05_count_trees.cpp |
-| class067/Code06_LongestIncreasingPath | 48_dp_2d/06_longest_increasing_path.cpp |
-| class068/Code01_DistinctSubsequences | 48_dp_2d/07_distinct_subsequences.cpp |
-| class068/Code02_EditDistance | 48_dp_2d/08_edit_distance.cpp |
-| class068/Code03_InterleavingString | 48_dp_2d/09_interleaving_string.cpp |
-| class068/Code04_FillCellsUseAllColorsWays | 48_dp_2d/10_use_all_colors.cpp |
-| class068/Code04_OnlineJudge | 48_dp_2d/10_use_all_colors.cpp |
-| class068/Code05_MinimumDeleteBecomeSubstring | 48_dp_2d/11_delete_to_substring.cpp |
-| class069/Code01_OnesAndZeroes | 50_dp_3d/01_ones_and_zeroes.cpp |
-| class069/Code02_ProfitableSchemes | 50_dp_3d/02_profitable_schemes.cpp |
-| class069/Code03_KnightProbabilityInChessboard | 50_dp_3d/03_knight_probability.cpp |
-| class069/Code04_PathsDivisibleByK | 50_dp_3d/04_paths_divisible_by_k.cpp |
-| class069/Code05_ScrambleString | 50_dp_3d/05_scramble_string.cpp |
-| class070/Code01_MaximumSubarray | 51_max_subarray/01_max_subarray.cpp |
-| class070/Code02_HouseRobber | 51_max_subarray/05_house_robber.cpp |
-| class070/Code03_MaximumSumCircularSubarray | 51_max_subarray/02_circular_subarray.cpp |
-| class070/Code04_HouseRobberII | 51_max_subarray/06_house_robber_2.cpp |
-| class070/Code05_HouseRobberIV | 51_max_subarray/07_house_robber_4.cpp |
-| class070/Code06_MaximumSubmatrix | 51_max_subarray/03_max_submatrix.cpp |
-| class071/Code01_MaximumProductSubarray | 51_max_subarray/04_max_product.cpp |
-| class071/Code02_MaxSumDividedBy7 | 51_max_subarray/11_sum_divisible_by_7.cpp |
-| class071/Code03_MagicScrollProbelm | 51_max_subarray/10_magic_scroll.cpp |
-| class071/Code04_MaximumSum3UnoverlappingSubarrays | 51_max_subarray/08_three_subarrays.cpp |
-| class071/Code05_ReverseArraySubarrayMaxSum | 51_max_subarray/09_reverse_once.cpp |
-| class071/Code06_DeleteOneNumberLengthKMaxSum | 51_max_subarray/12_delete_one_length_k.cpp |
-| class072/Code01_LongestIncreasingSubsequence | 52_lis/01_lis.cpp |
-| class072/Code02_RussianDollEnvelopes | 52_lis/02_russian_dolls.cpp |
-| class072/Code03_MinimumOperationsToMakeArraykIncreasing | 52_lis/03_k_increasing.cpp |
-| class072/Code04_MaximumLengthOfPairChain | 52_lis/04_pair_chain.cpp |
-| class072/Code05_LongestNoDecreaseModifyKSubarray | 52_lis/05_modify_k.cpp |
-| class073/Code01_01Knapsack | 53_knapsack/01_knapsack.cpp |
-| class073/Code02_BuyGoodsHaveDiscount | 53_knapsack/02_discount_games.cpp |
-| class073/Code03_TargetSum | 53_knapsack/03_target_sum.cpp |
-| class073/Code04_LastStoneWeightII | 53_knapsack/04_last_stone.cpp |
-| class073/Code05_DependentKnapsack | 53_knapsack/05_dependent_knapsack.cpp |
-| class073/Code06_TopKMinimumSubsequenceSum | 53_knapsack/06_smallest_k_sums.cpp |
-| class073/Code07_FindKthSum | 53_knapsack/07_kth_largest_sum.cpp |
-| class074/Code01_PartitionedKnapsack | 53_knapsack/08_group_knapsack.cpp |
-| class074/Code02_MaximumValueOfKcoinsFromPiles | 53_knapsack/09_coins_from_piles.cpp |
-| class074/Code03_UnboundedKnapsack | 53_knapsack/10_unbounded_knapsack.cpp |
-| class074/Code04_RegularExpressionMatching | 53_knapsack/11_regex_match.cpp |
-| class074/Code05_WildcardMatching | 53_knapsack/12_wildcard_match.cpp |
-| class074/Code06_BuyingHayMinimumCost | 53_knapsack/13_buy_hay.cpp |
-| class075/Code01_BoundedKnapsack | 53_knapsack/14_bounded_brute.cpp |
-| class075/Code02_BoundedKnapsackWithBinarySplitting | 53_knapsack/15_binary_split.cpp |
-| class075/Code03_CherryBlossomViewing | 53_knapsack/16_cherry_blossom.cpp |
-| class075/Code04_BoundedKnapsackWithMonotonicQueue | 53_knapsack/17_monotonic_queue.cpp |
-| class075/Code05_MixedKnapsack | 53_knapsack/18_coins.cpp |
-| class076/Code01_MinimumInsertionToPalindrome | 56_interval_dp/01_palindrome_insert.cpp |
-| class076/Code02_PredictTheWinner | 56_interval_dp/02_predict_winner.cpp |
-| class076/Code03_MinimumScoreTriangulationOfPolygon | 56_interval_dp/04_triangulation.cpp |
-| class076/Code04_MinimumCostToCutAStick | 56_interval_dp/05_cut_stick.cpp |
-| class076/Code05_BurstBalloons | 56_interval_dp/06_burst_balloons.cpp |
-| class076/Code06_BooleanEvaluation | 56_interval_dp/07_boolean_evaluation.cpp |
-| class077/Code01_MinimumInsertionsToMatch | 56_interval_dp/08_brackets.cpp |
-| class077/Code02_Coloring | 56_interval_dp/09_strange_printer.cpp |
-| class077/Code03_HeightAndChoir | 56_interval_dp/03_choir.cpp |
-| class077/Code04_RemoveBoxes | 56_interval_dp/11_remove_boxes.cpp |
-| class077/Code05_MinimumCostToMergeStones | 56_interval_dp/10_merge_stones.cpp |
-| class077/Code06_CountDifferentPalindromicSubsequences | 56_interval_dp/12_distinct_palindromes.cpp |
-| class078/Code01_LargestBstSubtree | 57_tree_dp/01_largest_bst.cpp |
-| class078/Code01_LargestBstSubtreeNowcoder | 57_tree_dp/01_largest_bst.cpp |
-| class078/Code02_MaximumSumBst | 57_tree_dp/02_max_sum_bst.cpp |
-| class078/Code03_DiameterOfBinaryTree | 57_tree_dp/03_diameter.cpp |
-| class078/Code04_DistributeCoins | 57_tree_dp/04_distribute_coins.cpp |
-| class078/Code05_Dancing | 57_tree_dp/05_dancing.cpp |
-| class078/Code06_BinaryTreeCameras | 57_tree_dp/06_cameras.cpp |
-| class078/Code07_PathSumIII | 57_tree_dp/07_path_sum.cpp |
-| class079/Code01_MinimumFuelCost | 57_tree_dp/08_fuel_cost.cpp |
-| class079/Code02_LongestPathWithDifferentAdjacent | 57_tree_dp/09_different_adjacent.cpp |
-| class079/Code03_HeightRemovalQueries | 57_tree_dp/10_removal_queries.cpp |
-| class079/Code04_MinimumScoreAfterRemovals | 57_tree_dp/11_three_components.cpp |
-| class079/Code05_CourseSelection1 | 57_tree_dp/12_course_selection.cpp |
-| class079/Code05_CourseSelection2 | 57_tree_dp/13_course_selection_dfn.cpp |
-| class080/Code01_CanIWin | 58_bitmask_dp/01_can_i_win.cpp |
-| class080/Code02_MatchsticksToSquare | 58_bitmask_dp/02_matchsticks.cpp |
-| class080/Code03_PartitionToKEqualSumSubsets | 58_bitmask_dp/03_partition_k.cpp |
-| class080/Code04_TSP1 | 58_bitmask_dp/04_tsp.cpp |
-| class080/Code04_TSP2 | 58_bitmask_dp/05_tsp_half_memory.cpp |
-| class081/Code01_NumberOfWaysWearDifferentHats | 58_bitmask_dp/06_hats.cpp |
-| class081/Code02_OptimalAccountBalancing | 58_bitmask_dp/07_account_balancing.cpp |
-| class081/Code03_TheNumberOfGoodSubsets | 58_bitmask_dp/08_good_subsets.cpp |
-| class081/Code04_DistributeRepeatingIntegers | 58_bitmask_dp/09_distribute_integers.cpp |
-| class082/Code01_Stock1 | 59_dp_optimize_enumeration/01_stock_once.cpp |
-| class082/Code02_Stock2 | 59_dp_optimize_enumeration/02_stock_unlimited.cpp |
-| class082/Code03_Stock3 | 59_dp_optimize_enumeration/03_stock_twice.cpp |
-| class082/Code04_Stock4 | 59_dp_optimize_enumeration/04_stock_k_times.cpp |
-| class082/Code05_Stack5 | 59_dp_optimize_enumeration/05_stock_fee.cpp |
-| class082/Code06_Stack6 | 59_dp_optimize_enumeration/06_stock_cooldown.cpp |
-| class082/Code07_DiSequence | 59_dp_optimize_enumeration/07_di_sequence.cpp |
-| class083/Code01_MaximumProfitInJobScheduling | 59_dp_optimize_enumeration/08_job_scheduling.cpp |
-| class083/Code02_KInversePairsArray | 59_dp_optimize_enumeration/09_k_inverse_pairs.cpp |
-| class083/Code03_FreedomTrail | 59_dp_optimize_enumeration/10_freedom_trail.cpp |
-| class083/Code04_LongestSubarraySumNoMoreK | 59_dp_optimize_enumeration/11_longest_subarray.cpp |
-| class083/Code04_LongestSubarraySumNoMoreK | 59_dp_optimize_enumeration/12_longest_subarray_linear.cpp |
-| class084/Code01_CountNumbersWithUniqueDigits | 60_digit_dp/01_unique_digits.cpp |
-| class084/Code02_NumbersAtMostGivenDigitSet | 60_digit_dp/03_given_digit_set.cpp |
-| class084/Code03_CountOfIntegers | 60_digit_dp/02_count_of_integers.cpp |
-| class084/Code04_CountSpecialIntegers | 60_digit_dp/04_special_integers.cpp |
-| class084/Code04_NumbersWithRepeatedDigits | 60_digit_dp/05_repeated_digits.cpp |
-| class085/Code01_WindyNumber | 60_digit_dp/06_windy.cpp |
-| class085/Code02_MengNumber | 60_digit_dp/07_meng.cpp |
-| class085/Code03_IntegersWithoutConsecutiveOnes | 60_digit_dp/08_no_consecutive_ones.cpp |
-| class085/Code04_DigitCount1 | 60_digit_dp/09_digit_count.cpp |
-| class085/Code04_DigitCount2 | 60_digit_dp/09_digit_count.cpp |
-| class085/Code04_DigitCount3 | 60_digit_dp/10_digit_one.cpp |
-| class085/FollowUpWindy | 60_digit_dp/06_windy.cpp |
-| class086/Code01_LCS | 61_restore_choice/01_lcs.cpp |
-| class086/Code02_SmallestSufficientTeam | 61_restore_choice/02_sufficient_team.cpp |
-| class086/Code03_LIS | 61_restore_choice/03_lis_smallest.cpp |
-| class086/Code04_Diving1 | 61_restore_choice/04_diving.cpp |
-| class086/Code04_Diving2 | 61_restore_choice/04_diving.cpp |
-| class087/Code01_BuyMonster | 62_dp_by_data_size/01_buy_monster.cpp |
-| class087/Code02_PickNumbersClosedSum | 62_dp_by_data_size/02_pick_numbers.cpp |
-| class087/Code03_PermutationLCS | 62_dp_by_data_size/03_permutation_lcs.cpp |
-| class087/Code04_MakeArrayStrictlyIncreasing | 62_dp_by_data_size/04_make_increasing.cpp |
-| class089/Code01_LargestNumber | 63_greedy/01_largest_number.cpp |
-| class089/Code02_TwoCityScheduling | 63_greedy/02_two_city.cpp |
-| class089/Code03_MinimumNumberEatOranges | 63_greedy/10_eat_oranges.cpp |
-| class089/Code04_MeetingRoomsII | 63_greedy/03_meeting_rooms.cpp |
-| class089/Code05_CourseScheduleIII | 63_greedy/07_course_schedule.cpp |
-| class089/Code06_MinimumCostToConnectSticks1 | 63_greedy/09_merge_sticks.cpp |
-| class089/Code06_MinimumCostToConnectSticks2 | 63_greedy/09_merge_sticks.cpp |
-| class090/Code01_CuttingBamboo | 63_greedy/11_cut_bamboo.cpp |
-| class090/Code02_MaximumProduct | 63_greedy/12_split_k.cpp |
-| class090/Code03_MeetingMonopoly1 | 63_greedy/04_no_overlap.cpp |
-| class090/Code03_MeetingMonopoly2 | 63_greedy/05_contests.cpp |
-| class090/Code04_MeetingOneDay | 63_greedy/06_one_day_events.cpp |
-| class090/Code05_IPO | 63_greedy/08_ipo.cpp |
-| class090/Code06_AbsoluteValueAddToArray | 63_greedy/13_add_differences.cpp |
-| class091/Code01_ShortestUnsortedContinuousSubarray | 63_greedy/14_shortest_unsorted.cpp |
-| class091/Code02_SmallestRange | 63_greedy/24_smallest_range.cpp |
-| class091/Code03_GroupBuyTickets1 | 63_greedy/23_group_tickets.cpp |
-| class091/Code03_GroupBuyTickets2 | 63_greedy/23_group_tickets.cpp |
-| class091/Code04_SplitMinimumAverageSum | 63_greedy/18_min_average_sum.cpp |
-| class091/Code05_MinimalBatteryPower | 63_greedy/20_initial_energy.cpp |
-| class091/Code06_LongestSameZerosOnes | 63_greedy/17_same_zeros_ones.cpp |
-| class092/Code01_MinimizeDeviation | 63_greedy/25_min_deviation.cpp |
-| class092/Code02_RabbitsInForest | 63_greedy/15_rabbits.cpp |
-| class092/Code03_MinimumOperationsMakeSimilar | 63_greedy/19_make_similar.cpp |
-| class092/Code04_Quiz | 63_greedy/21_quiz.cpp |
-| class092/Code05_DivideArrayIncreasingSequences | 63_greedy/16_increasing_sequences.cpp |
-| class092/Code06_MinimumNumberRefuelingStops | 63_greedy/22_refueling.cpp |
-| class093/Code01_JumpGameII | 63_greedy/29_jump_game.cpp |
-| class093/Code02_MinimumTaps | 63_greedy/30_water_garden.cpp |
-| class093/Code03_StringTransforms | 63_greedy/33_string_transform.cpp |
-| class093/Code04_CrossRiver | 63_greedy/31_cross_river.cpp |
-| class093/Code05_SuperWashingMachines | 63_greedy/32_washing_machines.cpp |
-| class094/Code01_EliminateMaximumMonsters | 63_greedy/26_monsters.cpp |
-| class094/Code02_LargestPalindromicNumber | 63_greedy/27_largest_palindrome.cpp |
-| class094/Code03_MaximumAveragePassRatio | 63_greedy/28_pass_ratio.cpp |
-| class094/Code04_MinimumCostToHireWorkers | 63_greedy/34_hire_workers.cpp |
-| class094/Code05_CuttingTree | 63_greedy/35_cutting_trees.cpp |
-| class094/Code06_CookingPlan | 63_greedy/36_cooking_plan.cpp |
-| class095/Code01_BashGame | 66_game_theory/01_bash_game.cpp |
-| class095/Code02_PrimePowerStones | 66_game_theory/02_prime_power_stones.cpp |
-| class095/Code03_NimGame | 66_game_theory/03_nim.cpp |
-| class095/Code04_AntiNimGame | 66_game_theory/04_anti_nim.cpp |
-| class095/Code05_FibonacciGame | 66_game_theory/09_fibonacci_game.cpp |
-| class095/Code06_WythoffGame | 66_game_theory/10_wythoff_game.cpp |
-| class096/Code01_BashGameSG | 66_game_theory/05_two_piles.cpp |
-| class096/Code02_NimGameSG | 66_game_theory/05_two_piles.cpp |
-| class096/Code03_TwoStonesBashGame | 66_game_theory/05_two_piles.cpp |
-| class096/Code04_ThreeStonesPickFibonacci | 66_game_theory/06_three_piles_fibonacci.cpp |
-| class096/Code05_EDGame1 | 66_game_theory/07_ed_game.cpp |
-| class096/Code05_EDGame2 | 66_game_theory/07_ed_game.cpp |
-| class096/Code06_SplitGame | 66_game_theory/08_split_game.cpp |
+| class066/Code01_FibonacciNumber | 46_dp_1d/01_fibonacci.cpp |
+| class066/Code02_MinimumCostForTickets | 46_dp_1d/02_ticket_cost.cpp |
+| class066/Code03_DecodeWays | 46_dp_1d/03_decode_ways.cpp |
+| class066/Code04_DecodeWaysII | 46_dp_1d/04_decode_ways_2.cpp |
+| class066/Code05_UglyNumberII | 46_dp_1d/05_ugly_number.cpp |
+| class066/Code06_LongestValidParentheses | 46_dp_1d/06_longest_parentheses.cpp |
+| class066/Code07_UniqueSubstringsWraparoundString | 46_dp_1d/07_wraparound_substrings.cpp |
+| class066/Code08_DistinctSubsequencesII | 46_dp_1d/08_distinct_subsequences_2.cpp |
+| class067/Code01_MinimumPathSum | 47_dp_2d/01_min_path_sum.cpp |
+| class067/Code02_WordSearch | 47_dp_2d/02_word_search.cpp |
+| class067/Code03_LongestCommonSubsequence | 47_dp_2d/03_lcs.cpp |
+| class067/Code04_LongestPalindromicSubsequence | 47_dp_2d/04_longest_palindrome_subsequence.cpp |
+| class067/Code05_NodenHeightNotLargerThanm | 47_dp_2d/05_count_trees.cpp |
+| class067/Code06_LongestIncreasingPath | 47_dp_2d/06_longest_increasing_path.cpp |
+| class068/Code01_DistinctSubsequences | 47_dp_2d/07_distinct_subsequences.cpp |
+| class068/Code02_EditDistance | 47_dp_2d/08_edit_distance.cpp |
+| class068/Code03_InterleavingString | 47_dp_2d/09_interleaving_string.cpp |
+| class068/Code04_FillCellsUseAllColorsWays | 47_dp_2d/10_use_all_colors.cpp |
+| class068/Code04_OnlineJudge | 47_dp_2d/10_use_all_colors.cpp |
+| class068/Code05_MinimumDeleteBecomeSubstring | 47_dp_2d/11_delete_to_substring.cpp |
+| class069/Code01_OnesAndZeroes | 48_dp_3d/01_ones_and_zeroes.cpp |
+| class069/Code02_ProfitableSchemes | 48_dp_3d/02_profitable_schemes.cpp |
+| class069/Code03_KnightProbabilityInChessboard | 48_dp_3d/03_knight_probability.cpp |
+| class069/Code04_PathsDivisibleByK | 48_dp_3d/04_paths_divisible_by_k.cpp |
+| class069/Code05_ScrambleString | 48_dp_3d/05_scramble_string.cpp |
+| class070/Code01_MaximumSubarray | 49_max_subarray/01_max_subarray.cpp |
+| class070/Code02_HouseRobber | 49_max_subarray/05_house_robber.cpp |
+| class070/Code03_MaximumSumCircularSubarray | 49_max_subarray/02_circular_subarray.cpp |
+| class070/Code04_HouseRobberII | 49_max_subarray/06_house_robber_2.cpp |
+| class070/Code05_HouseRobberIV | 49_max_subarray/07_house_robber_4.cpp |
+| class070/Code06_MaximumSubmatrix | 49_max_subarray/03_max_submatrix.cpp |
+| class071/Code01_MaximumProductSubarray | 49_max_subarray/04_max_product.cpp |
+| class071/Code02_MaxSumDividedBy7 | 49_max_subarray/11_sum_divisible_by_7.cpp |
+| class071/Code03_MagicScrollProbelm | 49_max_subarray/10_magic_scroll.cpp |
+| class071/Code04_MaximumSum3UnoverlappingSubarrays | 49_max_subarray/08_three_subarrays.cpp |
+| class071/Code05_ReverseArraySubarrayMaxSum | 49_max_subarray/09_reverse_once.cpp |
+| class071/Code06_DeleteOneNumberLengthKMaxSum | 49_max_subarray/12_delete_one_length_k.cpp |
+| class072/Code01_LongestIncreasingSubsequence | 50_lis/01_lis.cpp |
+| class072/Code02_RussianDollEnvelopes | 50_lis/02_russian_dolls.cpp |
+| class072/Code03_MinimumOperationsToMakeArraykIncreasing | 50_lis/03_k_increasing.cpp |
+| class072/Code04_MaximumLengthOfPairChain | 50_lis/04_pair_chain.cpp |
+| class072/Code05_LongestNoDecreaseModifyKSubarray | 50_lis/05_modify_k.cpp |
+| class073/Code01_01Knapsack | 51_knapsack/01_knapsack.cpp |
+| class073/Code02_BuyGoodsHaveDiscount | 51_knapsack/02_discount_games.cpp |
+| class073/Code03_TargetSum | 51_knapsack/03_target_sum.cpp |
+| class073/Code04_LastStoneWeightII | 51_knapsack/04_last_stone.cpp |
+| class073/Code05_DependentKnapsack | 51_knapsack/05_dependent_knapsack.cpp |
+| class073/Code06_TopKMinimumSubsequenceSum | 51_knapsack/06_smallest_k_sums.cpp |
+| class073/Code07_FindKthSum | 51_knapsack/07_kth_largest_sum.cpp |
+| class074/Code01_PartitionedKnapsack | 51_knapsack/08_group_knapsack.cpp |
+| class074/Code02_MaximumValueOfKcoinsFromPiles | 51_knapsack/09_coins_from_piles.cpp |
+| class074/Code03_UnboundedKnapsack | 51_knapsack/10_unbounded_knapsack.cpp |
+| class074/Code04_RegularExpressionMatching | 51_knapsack/11_regex_match.cpp |
+| class074/Code05_WildcardMatching | 51_knapsack/12_wildcard_match.cpp |
+| class074/Code06_BuyingHayMinimumCost | 51_knapsack/13_buy_hay.cpp |
+| class075/Code01_BoundedKnapsack | 51_knapsack/14_bounded_brute.cpp |
+| class075/Code02_BoundedKnapsackWithBinarySplitting | 51_knapsack/15_binary_split.cpp |
+| class075/Code03_CherryBlossomViewing | 51_knapsack/16_cherry_blossom.cpp |
+| class075/Code04_BoundedKnapsackWithMonotonicQueue | 51_knapsack/17_monotonic_queue.cpp |
+| class075/Code05_MixedKnapsack | 51_knapsack/18_coins.cpp |
+| class076/Code01_MinimumInsertionToPalindrome | 52_interval_dp/01_palindrome_insert.cpp |
+| class076/Code02_PredictTheWinner | 52_interval_dp/02_predict_winner.cpp |
+| class076/Code03_MinimumScoreTriangulationOfPolygon | 52_interval_dp/04_triangulation.cpp |
+| class076/Code04_MinimumCostToCutAStick | 52_interval_dp/05_cut_stick.cpp |
+| class076/Code05_BurstBalloons | 52_interval_dp/06_burst_balloons.cpp |
+| class076/Code06_BooleanEvaluation | 52_interval_dp/07_boolean_evaluation.cpp |
+| class077/Code01_MinimumInsertionsToMatch | 52_interval_dp/08_brackets.cpp |
+| class077/Code02_Coloring | 52_interval_dp/09_strange_printer.cpp |
+| class077/Code03_HeightAndChoir | 52_interval_dp/03_choir.cpp |
+| class077/Code04_RemoveBoxes | 52_interval_dp/11_remove_boxes.cpp |
+| class077/Code05_MinimumCostToMergeStones | 52_interval_dp/10_merge_stones.cpp |
+| class077/Code06_CountDifferentPalindromicSubsequences | 52_interval_dp/12_distinct_palindromes.cpp |
+| class078/Code01_LargestBstSubtree | 53_tree_dp/01_largest_bst.cpp |
+| class078/Code01_LargestBstSubtreeNowcoder | 53_tree_dp/01_largest_bst.cpp |
+| class078/Code02_MaximumSumBst | 53_tree_dp/02_max_sum_bst.cpp |
+| class078/Code03_DiameterOfBinaryTree | 53_tree_dp/03_diameter.cpp |
+| class078/Code04_DistributeCoins | 53_tree_dp/04_distribute_coins.cpp |
+| class078/Code05_Dancing | 53_tree_dp/05_dancing.cpp |
+| class078/Code06_BinaryTreeCameras | 53_tree_dp/06_cameras.cpp |
+| class078/Code07_PathSumIII | 53_tree_dp/07_path_sum.cpp |
+| class079/Code01_MinimumFuelCost | 53_tree_dp/08_fuel_cost.cpp |
+| class079/Code02_LongestPathWithDifferentAdjacent | 53_tree_dp/09_different_adjacent.cpp |
+| class079/Code03_HeightRemovalQueries | 53_tree_dp/10_removal_queries.cpp |
+| class079/Code04_MinimumScoreAfterRemovals | 53_tree_dp/11_three_components.cpp |
+| class079/Code05_CourseSelection1 | 53_tree_dp/12_course_selection.cpp |
+| class079/Code05_CourseSelection2 | 53_tree_dp/13_course_selection_dfn.cpp |
+| class080/Code01_CanIWin | 54_bitmask_dp/01_can_i_win.cpp |
+| class080/Code02_MatchsticksToSquare | 54_bitmask_dp/02_matchsticks.cpp |
+| class080/Code03_PartitionToKEqualSumSubsets | 54_bitmask_dp/03_partition_k.cpp |
+| class080/Code04_TSP1 | 54_bitmask_dp/04_tsp.cpp |
+| class080/Code04_TSP2 | 54_bitmask_dp/05_tsp_half_memory.cpp |
+| class081/Code01_NumberOfWaysWearDifferentHats | 54_bitmask_dp/06_hats.cpp |
+| class081/Code02_OptimalAccountBalancing | 54_bitmask_dp/07_account_balancing.cpp |
+| class081/Code03_TheNumberOfGoodSubsets | 54_bitmask_dp/08_good_subsets.cpp |
+| class081/Code04_DistributeRepeatingIntegers | 54_bitmask_dp/09_distribute_integers.cpp |
+| class082/Code01_Stock1 | 55_dp_optimize_enumeration/01_stock_once.cpp |
+| class082/Code02_Stock2 | 55_dp_optimize_enumeration/02_stock_unlimited.cpp |
+| class082/Code03_Stock3 | 55_dp_optimize_enumeration/03_stock_twice.cpp |
+| class082/Code04_Stock4 | 55_dp_optimize_enumeration/04_stock_k_times.cpp |
+| class082/Code05_Stack5 | 55_dp_optimize_enumeration/05_stock_fee.cpp |
+| class082/Code06_Stack6 | 55_dp_optimize_enumeration/06_stock_cooldown.cpp |
+| class082/Code07_DiSequence | 55_dp_optimize_enumeration/07_di_sequence.cpp |
+| class083/Code01_MaximumProfitInJobScheduling | 55_dp_optimize_enumeration/08_job_scheduling.cpp |
+| class083/Code02_KInversePairsArray | 55_dp_optimize_enumeration/09_k_inverse_pairs.cpp |
+| class083/Code03_FreedomTrail | 55_dp_optimize_enumeration/10_freedom_trail.cpp |
+| class083/Code04_LongestSubarraySumNoMoreK | 55_dp_optimize_enumeration/11_longest_subarray.cpp |
+| class083/Code04_LongestSubarraySumNoMoreK | 55_dp_optimize_enumeration/12_longest_subarray_linear.cpp |
+| class084/Code01_CountNumbersWithUniqueDigits | 56_digit_dp/01_unique_digits.cpp |
+| class084/Code02_NumbersAtMostGivenDigitSet | 56_digit_dp/03_given_digit_set.cpp |
+| class084/Code03_CountOfIntegers | 56_digit_dp/02_count_of_integers.cpp |
+| class084/Code04_CountSpecialIntegers | 56_digit_dp/04_special_integers.cpp |
+| class084/Code04_NumbersWithRepeatedDigits | 56_digit_dp/05_repeated_digits.cpp |
+| class085/Code01_WindyNumber | 56_digit_dp/06_windy.cpp |
+| class085/Code02_MengNumber | 56_digit_dp/07_meng.cpp |
+| class085/Code03_IntegersWithoutConsecutiveOnes | 56_digit_dp/08_no_consecutive_ones.cpp |
+| class085/Code04_DigitCount1 | 56_digit_dp/09_digit_count.cpp |
+| class085/Code04_DigitCount2 | 56_digit_dp/09_digit_count.cpp |
+| class085/Code04_DigitCount3 | 56_digit_dp/10_digit_one.cpp |
+| class085/FollowUpWindy | 56_digit_dp/06_windy.cpp |
+| class086/Code01_LCS | 57_restore_choice/01_lcs.cpp |
+| class086/Code02_SmallestSufficientTeam | 57_restore_choice/02_sufficient_team.cpp |
+| class086/Code03_LIS | 57_restore_choice/03_lis_smallest.cpp |
+| class086/Code04_Diving1 | 57_restore_choice/04_diving.cpp |
+| class086/Code04_Diving2 | 57_restore_choice/04_diving.cpp |
+| class087/Code01_BuyMonster | 58_dp_by_data_size/01_buy_monster.cpp |
+| class087/Code02_PickNumbersClosedSum | 58_dp_by_data_size/02_pick_numbers.cpp |
+| class087/Code03_PermutationLCS | 58_dp_by_data_size/03_permutation_lcs.cpp |
+| class087/Code04_MakeArrayStrictlyIncreasing | 58_dp_by_data_size/04_make_increasing.cpp |
+| class089/Code01_LargestNumber | 59_greedy/01_largest_number.cpp |
+| class089/Code02_TwoCityScheduling | 59_greedy/02_two_city.cpp |
+| class089/Code03_MinimumNumberEatOranges | 59_greedy/10_eat_oranges.cpp |
+| class089/Code04_MeetingRoomsII | 59_greedy/03_meeting_rooms.cpp |
+| class089/Code05_CourseScheduleIII | 59_greedy/07_course_schedule.cpp |
+| class089/Code06_MinimumCostToConnectSticks1 | 59_greedy/09_merge_sticks.cpp |
+| class089/Code06_MinimumCostToConnectSticks2 | 59_greedy/09_merge_sticks.cpp |
+| class090/Code01_CuttingBamboo | 59_greedy/11_cut_bamboo.cpp |
+| class090/Code02_MaximumProduct | 59_greedy/12_split_k.cpp |
+| class090/Code03_MeetingMonopoly1 | 59_greedy/04_no_overlap.cpp |
+| class090/Code03_MeetingMonopoly2 | 59_greedy/05_contests.cpp |
+| class090/Code04_MeetingOneDay | 59_greedy/06_one_day_events.cpp |
+| class090/Code05_IPO | 59_greedy/08_ipo.cpp |
+| class090/Code06_AbsoluteValueAddToArray | 59_greedy/13_add_differences.cpp |
+| class091/Code01_ShortestUnsortedContinuousSubarray | 59_greedy/14_shortest_unsorted.cpp |
+| class091/Code02_SmallestRange | 59_greedy/24_smallest_range.cpp |
+| class091/Code03_GroupBuyTickets1 | 59_greedy/23_group_tickets.cpp |
+| class091/Code03_GroupBuyTickets2 | 59_greedy/23_group_tickets.cpp |
+| class091/Code04_SplitMinimumAverageSum | 59_greedy/18_min_average_sum.cpp |
+| class091/Code05_MinimalBatteryPower | 59_greedy/20_initial_energy.cpp |
+| class091/Code06_LongestSameZerosOnes | 59_greedy/17_same_zeros_ones.cpp |
+| class092/Code01_MinimizeDeviation | 59_greedy/25_min_deviation.cpp |
+| class092/Code02_RabbitsInForest | 59_greedy/15_rabbits.cpp |
+| class092/Code03_MinimumOperationsMakeSimilar | 59_greedy/19_make_similar.cpp |
+| class092/Code04_Quiz | 59_greedy/21_quiz.cpp |
+| class092/Code05_DivideArrayIncreasingSequences | 59_greedy/16_increasing_sequences.cpp |
+| class092/Code06_MinimumNumberRefuelingStops | 59_greedy/22_refueling.cpp |
+| class093/Code01_JumpGameII | 59_greedy/29_jump_game.cpp |
+| class093/Code02_MinimumTaps | 59_greedy/30_water_garden.cpp |
+| class093/Code03_StringTransforms | 59_greedy/33_string_transform.cpp |
+| class093/Code04_CrossRiver | 59_greedy/31_cross_river.cpp |
+| class093/Code05_SuperWashingMachines | 59_greedy/32_washing_machines.cpp |
+| class094/Code01_EliminateMaximumMonsters | 59_greedy/26_monsters.cpp |
+| class094/Code02_LargestPalindromicNumber | 59_greedy/27_largest_palindrome.cpp |
+| class094/Code03_MaximumAveragePassRatio | 59_greedy/28_pass_ratio.cpp |
+| class094/Code04_MinimumCostToHireWorkers | 59_greedy/34_hire_workers.cpp |
+| class094/Code05_CuttingTree | 59_greedy/35_cutting_trees.cpp |
+| class094/Code06_CookingPlan | 59_greedy/36_cooking_plan.cpp |
+| class095/Code01_BashGame | 60_game_theory/01_bash_game.cpp |
+| class095/Code02_PrimePowerStones | 60_game_theory/02_prime_power_stones.cpp |
+| class095/Code03_NimGame | 60_game_theory/03_nim.cpp |
+| class095/Code04_AntiNimGame | 60_game_theory/04_anti_nim.cpp |
+| class095/Code05_FibonacciGame | 60_game_theory/09_fibonacci_game.cpp |
+| class095/Code06_WythoffGame | 60_game_theory/10_wythoff_game.cpp |
+| class096/Code01_BashGameSG | 60_game_theory/05_two_piles.cpp |
+| class096/Code02_NimGameSG | 60_game_theory/05_two_piles.cpp |
+| class096/Code03_TwoStonesBashGame | 60_game_theory/05_two_piles.cpp |
+| class096/Code04_ThreeStonesPickFibonacci | 60_game_theory/06_three_piles_fibonacci.cpp |
+| class096/Code05_EDGame1 | 60_game_theory/07_ed_game.cpp |
+| class096/Code05_EDGame2 | 60_game_theory/07_ed_game.cpp |
+| class096/Code06_SplitGame | 60_game_theory/08_split_game.cpp |
 
 </details>
