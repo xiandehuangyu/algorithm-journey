@@ -44,9 +44,9 @@
 
 ### 笨办法
 
-试所有的"哪天买、哪天卖"，O(n²)。
+试所有的"哪天买、哪天卖"，O(n²)。10 万天，约 50 亿种。
 
-### 关键想法
+### 关键想法：边走边记最便宜的
 
 规定**在第 i 天卖**。那么买的那天，要把前面每一天都试一遍，选最便宜的。
 
@@ -68,6 +68,10 @@ for (int x : prices) {
 }
 ```
 
+### 为什么是对的
+
+不管怎么买卖，总要在某一天卖，每一天都试过了。定了哪天卖，买的价格当然越便宜越好，`low` 正好就是到这一天为止最便宜的。
+
 **复杂度**：O(n)。
 
 **现在去写**：[力扣 121](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock/)，对照 [01_stock_once.cpp](01_stock_once.cpp)。
@@ -78,11 +82,17 @@ for (int x : prices) {
 
 **题目**：和上一题一样，但是可以买卖很多次，手里最多一股。
 
+### 笨办法
+
+每天买、卖，还是什么都不做，全部试一遍。最多 3 万天，种数多到不可能。
+
 ### 关键想法：把每一段上涨都拿到
 
 价格 1 → 2 → 5，买在 1，卖在 5，赚 4。也可以看成：第一天到第二天赚 1，第二天到第三天赚 3，加起来还是 4。
 
 所以**只看相邻两天**：今天比昨天贵，就赚到这一段；便宜了，就不要拿着。
+
+### 走一遍
 
 | 价格 | 7 | 1 | 5 | 3 | 6 | 4 |
 |---|---|---|---|---|---|---|
@@ -90,9 +100,19 @@ for (int x : prices) {
 
 4 + 3 = **7**。
 
+### 核心代码
+
 ```cpp
-ans += max(prices[i] - prices[i - 1], 0);
+for (int i = 1; i < (int)prices.size(); i++)
+    ans += max(prices[i] - prices[i - 1], 0);
 ```
+
+### 为什么是对的
+
+- **做得到**：每一段上涨，都是昨天买、今天卖。连着涨好几天，今天卖了马上又买，等于一直拿着，手里还是最多一股
+- **不会更多**：手里拿着股票过一天，赚的（或者赔的）就是"今天 - 昨天"。所以不管怎么买卖，赚的总数都是挑一些相邻两天的差，加起来。把正的全部挑上，就是最多的
+
+**复杂度**：O(n)。
 
 **现在去写**：[力扣 122](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock-ii/)，对照 [02_stock_unlimited.cpp](02_stock_unlimited.cpp)。
 
@@ -102,7 +122,7 @@ ans += max(prices[i] - prices[i - 1], 0);
 
 **题目**：最多买卖两次，第一次卖了，才能买第二次。最多 10 万天。
 
-### 先写最普通的
+### 笨办法：先写最普通的式子
 
 先算好 `once[i]`：前 i 天里，做一次，最多赚多少。就是题目 1，顺便存下来。
 
@@ -112,7 +132,7 @@ ans += max(prices[i] - prices[i - 1], 0);
 
 前 j 天做完第一次，第 j 天买，第 i 天卖。这是对的，但是 O(n²)，太慢。
 
-### 观察式子
+### 关键想法：观察式子，把 i 和 j 分开
 
 把式子换一下顺序：
 
@@ -150,6 +170,10 @@ for (int x : prices) {
 
 有没有可能同一天卖了又买？可能，但是没有关系，就等于一直拿着，还是一次。
 
+### 为什么是对的
+
+第二次总是在某一天 j 买、某一天 i 卖，每一对都比过了（`best` 里记的，就是所有 j 里最好的）。第 j 天要买第二次，第一次就只能在前 j 天里做完，最多赚 `once[j]`。所以不会漏。只做一次更好的时候，也包括在里面：第二次当天买、当天卖，赚 0。
+
 **复杂度**：O(n)。
 
 **现在去写**：[力扣 123](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock-iii/)，先写数组的，再换成变量，对照 [03_stock_twice.cpp](03_stock_twice.cpp)。
@@ -160,14 +184,18 @@ for (int x : prices) {
 
 **题目**：最多买卖 k 次。k 最大 100，最多 1000 天。
 
-### 关键想法
+### 笨办法：先写最普通的式子
 
 `dp[t][i]`：前 i 天，最多做 t 次，最多赚多少。
 
 - 第 i 天不卖：`dp[t][i - 1]`
 - 第 i 天卖，在第 j 天买的：`dp[t - 1][j] - prices[j] + prices[i]`，j 都要试
 
-又是一样的：和 j 有关的是 `dp[t - 1][j] - prices[j]`，边走边记住最大的 `best`。
+这样是 O(n² × k)，1000 × 1000 × 100 = 1 亿，有点危险。
+
+### 关键想法：和 j 有关的，边走边记
+
+和上一题一样，把 i 和 j 分开。和 j 有关的是 `dp[t - 1][j] - prices[j]`，边走边记住最大的 `best`。
 
 ### 走一遍
 
@@ -192,7 +220,11 @@ for (int i = 1; i < n; i++) {
 
 一次买卖最少要两天，所以最多做 n / 2 次。k 比这个还大，就是不限次数，用题目 2 的办法。这样 k 非常大的时候也不怕。
 
-**复杂度**：O(n × k)。不优化是 O(n² × k)，1000 × 1000 × 100 = 1 亿，有点危险。
+### 为什么是对的
+
+第 i 天要么卖，要么不卖，两种都比过了。卖的话，这一次总是在某一天 j 买的，前面的 t - 1 次只能在前 j 天里做完。每个 j 都放进 `best` 里比过了，所以不会漏。
+
+**复杂度**：O(n × k)，10 万次。
 
 **现在去写**：[力扣 188](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock-iv/)，对照 [04_stock_k_times.cpp](04_stock_k_times.cpp)。
 
@@ -202,7 +234,11 @@ for (int i = 1; i < n; i++) {
 
 **题目**：可以买卖很多次，但是每买卖一次，要交 fee 元。最多 5 万天。
 
-不能像题目 2 那样，每次涨一点就赚，因为手续费可能更贵。
+### 笨办法
+
+每天买、卖，还是什么都不做，全部试一遍。5 万天，不可能。
+
+也不能像题目 2 那样，每次涨一点就赚，因为手续费可能更贵。
 
 ### 关键想法：手里有，和手里没有
 
@@ -237,6 +273,12 @@ for (int x : prices) {
 }
 ```
 
+### 为什么是对的
+
+以后还能赚多少，只和今天晚上手里有没有股票有关。以前买卖了几次、在哪天买的，都不影响以后。所以手里有、手里没有，各自只留下钱最多的那一种，不会丢掉最好的答案。
+
+**复杂度**：O(n)。
+
 **现在去写**：[力扣 714](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock-with-transaction-fee/)，对照 [05_stock_fee.cpp](05_stock_fee.cpp)。
 
 ---
@@ -245,7 +287,15 @@ for (int x : prices) {
 
 **题目**：可以买卖很多次，但是卖了以后，第二天不能买，要再隔一天。
 
+### 笨办法
+
+每天买、卖，还是什么都不做，全部试一遍。最多 5000 天，不可能。
+
+### 关键想法：买的时候，用前天的
+
 和上一题一样，只有一个地方不同：**今天要买，昨天就不能卖。** 所以不能用昨天的 `empty`，要用**前天的**。多记一个 `last`。
+
+### 走一遍
 
 | 价格 | 1 | 2 | 3 | 0 | 2 |
 |---|---|---|---|---|---|
@@ -255,6 +305,8 @@ for (int x : prices) {
 
 看第 4 天，价格 0：前天为止有 1 元，花 0 元买，手里有股票，还剩 1 元。如果用昨天的 2 元，就是昨天刚卖，今天就买，不可以。
 
+### 核心代码
+
 ```cpp
 int now = max(empty, hold + x);
 hold = max(hold, last - x);
@@ -263,6 +315,14 @@ empty = now;
 ```
 
 最后两行的顺序不能反，不然 `last` 就和 `empty` 一样了。
+
+### 为什么是对的
+
+用前天为止的 `empty` 来买，昨天就一定没有卖，合规矩。会不会少算？不会：如果昨天没有卖，昨天为止和前天为止，手里没有股票的钱是一样多的，用哪个都一样。
+
+**复杂度**：O(n)。
+
+**现在去写**：[力扣 309](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock-with-cooldown/)，对照 [06_stock_cooldown.cpp](06_stock_cooldown.cpp)。
 
 ### 六道题放在一起看
 
@@ -277,8 +337,6 @@ empty = now;
 
 不用背，都是一句话：**今天做的事，只和前面某个最好的有关，把它记住。**
 
-**现在去写**：[力扣 309](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock-with-cooldown/)，对照 [06_stock_cooldown.cpp](06_stock_cooldown.cpp)。
-
 ---
 
 ## 八、题目 7：DI 序列的有效排列
@@ -287,11 +345,13 @@ empty = now;
 
 比如 `DID`，可以是 `1 0 3 2`、`2 0 3 1` 等等，一共 5 种。
 
-### 难在哪里
+### 笨办法
 
-一个一个地放，要知道哪些数用过了，可是 200 个数，不能状压。
+所有的排法都试一遍，n = 200，有 201! 种，不可能。
 
-### 关键想法：不管是几，只管排第几
+一个一个地放，要知道哪些数用过了。可是有 201 个数，也不能[状压](../54_bitmask_dp/README.md)。
+
+### 关键想法 1：不管是几，只管排第几
 
 已经放了 i 个数，后面能怎么放，和前面具体是哪些数有关系吗？没有。**只和最后一个数，在这 i 个里面排第几，有关系。**
 
@@ -304,7 +364,7 @@ empty = now;
 
 这些都要加起来。每格要加很多个，O(n³)。
 
-### 观察式子
+### 关键想法 2：观察式子，用前缀和
 
 加的都是**连续的一段**，用前缀和，一次减法就行，变成 O(n²)。
 
@@ -332,6 +392,14 @@ for (int r = 0; r <= i; r++)
 
 `sum[r]` 是 `dp[0]` 加到 `dp[r - 1]`。减法以后可能是负的，加上 MOD 再取余。
 
+### 为什么是对的
+
+为什么只看排第几就够了？已经放好的几个数，全部换成别的数，只要谁比谁大没有变，前面的 D 和 I 就都还是对的。所以接下来怎么放，只和最后一个排第几有关。
+
+全部放完以后，每一种"排第几"的放法，正好就是 0 到 n 的一种排法，不多也不少。
+
+**复杂度**：O(n²)，约 4 万次。
+
 **现在去写**：[力扣 903](https://leetcode.cn/problems/valid-permutations-for-di-sequence/)，对照 [07_di_sequence.cpp](07_di_sequence.cpp)。
 
 ---
@@ -340,7 +408,11 @@ for (int r = 0; r <= i; r++)
 
 **题目**：n 份工作，每份有开始时间、结束时间、报酬。时间不能重叠，一份刚结束，另一份可以马上开始。最多赚多少？n 最大 5 万，时间最大 10⁹。
 
-### 关键想法
+### 笨办法
+
+每份工作做或者不做，全部试一遍，有 2ⁿ 种。n 最大 5 万，不可能。
+
+### 关键想法：按结束时间排好，再二分
 
 按**结束时间**从小到大排好，然后一份一份看，做或者不做，和 01 背包很像：
 
@@ -371,6 +443,12 @@ dp[i + 1] = max(dp[i], dp[j] + money);
 
 `a` 里存的是（结束、开始、报酬）。要找结束时间 ≤ start 的有几个，所以后面两个放最大的，这样结束时间等于 start 的，也都算进去。
 
+### 为什么是对的
+
+第 i 份要么做，要么不做，两种都比过了。要做它，前面做的都必须在它开始之前结束。因为按结束时间排好了，能做的正好是最前面的 j 份，一份不多，一份不少，所以可以直接用 `dp[j]`。
+
+**复杂度**：排序和二分都是 O(n log n)。
+
 **现在去写**：[力扣 1235](https://leetcode.cn/problems/maximum-profit-in-job-scheduling/)，对照 [08_job_scheduling.cpp](08_job_scheduling.cpp)。
 
 ---
@@ -379,7 +457,11 @@ dp[i + 1] = max(dp[i], dp[j] + money);
 
 **题目**：1 到 n 排成一排，正好有 k 个逆序对的，有几种？逆序对就是前面的比后面的大。n 和 k 最大 1000。
 
-### 关键想法：把最大的放进去
+### 笨办法
+
+把所有的排法都列出来，一个一个数逆序对，有 n! 种。只有 15 个数，就有 1.3 万亿种。
+
+### 关键想法 1：把最大的放进去
 
 1 到 i - 1 已经排好了，把 i 插进去。i 比它们都大，所以**它后面有几个数，就多几个逆序对**。可以放在最后，多 0 个；也可以放在最前面，多 i - 1 个。
 
@@ -389,7 +471,7 @@ dp[i + 1] = max(dp[i], dp[j] + money);
 
 每格要加 i 个，O(n × n × k)，10 亿，太慢。
 
-### 观察式子
+### 关键想法 2：观察式子，用窗口
 
 看相邻的两格，i = 3：
 
@@ -418,6 +500,12 @@ if (j >= i) window = (window - dp[i - 1][j - i] + MOD) % MOD;
 dp[i][j] = window;
 ```
 
+### 为什么是对的
+
+任何一种 1 到 i 的排法，把 i 拿走，剩下的就是 1 到 i - 1 的一种排法，而且它们之间的逆序对没有变。i 在哪里，就决定了多出来几个。所以每一种排法，正好数到一次。
+
+**复杂度**：O(n × k)，约 100 万次。
+
 **现在去写**：[力扣 629](https://leetcode.cn/problems/k-inverse-pairs-array/)，对照 [09_k_inverse_pairs.cpp](09_k_inverse_pairs.cpp)。
 
 ---
@@ -426,7 +514,7 @@ dp[i][j] = window;
 
 **题目**：一个转盘，上面有一圈字母，指针开始指着第一个。每一步，可以把转盘转一格（往哪边都行），或者按一下按钮，拼出现在指着的字母。要拼出 key，最少几步？长度都不超过 100。
 
-### 先写最普通的
+### 笨办法：先写最普通的式子
 
 `dp[i]`：现在指着 i，把 key 剩下的拼完，最少几步。
 
@@ -434,11 +522,7 @@ dp[i][j] = window;
 
 ### 关键想法：只试最近的
 
-往右转，经过第一个想要的字母，**不停，继续转到第二个**，有必要吗？
-
-没有。不如在第一个那里先按了，再什么都不按，转到第二个。位置一样，步数一样，而且那个字母已经拼好了。所以在第一个停下来，**只会更好，不会更差**。
-
-往左转也一样。所以只要试两个：**往右的第一个，和往左的第一个**。如果现在指着的就是，距离是 0，两个都是它。
+往右转，碰到第一个想要的字母，就停下来按；往左转也一样。所以只要试两个：**往右的第一个，和往左的第一个**。如果现在指着的就是，距离是 0，两个都是它。
 
 ### 走一遍
 
@@ -460,6 +544,14 @@ now[i] = min(a + dp[(i + a) % n], b + dp[(i - b + n) % n]) + 1;
 
 这里直接一格一格地找，最多 100 格，够快了。转盘很大的时候，可以先把每个位置往左、往右最近的字母都算好，或者把每个字母的位置存下来，用二分找。
 
+### 为什么是对的
+
+往右转，经过第一个想要的字母，**不停，继续转到第二个**，有必要吗？
+
+没有。不如在第一个那里先按了，再什么都不按，转到第二个。位置一样，步数一样，而且那个字母已经拼好了。所以在第一个停下来，**只会更好，不会更差**。
+
+**复杂度**：这样写，最多还是约 100 万次；如果先把每个位置左右最近的字母都算好，就是 O(key 的长度 × n)，1 万次。
+
 **现在去写**：[力扣 514](https://leetcode.cn/problems/freedom-trail/)，对照 [10_freedom_trail.cpp](10_freedom_trail.cpp)。
 
 ---
@@ -470,7 +562,11 @@ now[i] = min(a + dp[(i + a) % n], b + dp[(i - b + n) % n]) + 1;
 
 如果都是正数，用滑动窗口就行。有负数，窗口就不行了：现在超过 k，再往右接一个负的，可能又不超过了。
 
-### 办法 1：前缀和 + 二分
+### 笨办法
+
+每个开头、每个结尾都试一遍，O(n²)。10 万个数，约 50 亿次。
+
+### 关键想法：办法 1，前缀和 + 二分
 
 以 i 结尾，从 j 后面开始，和是 `sum[i] - sum[j]`。要不超过 k，就是
 
@@ -482,6 +578,8 @@ now[i] = min(a + dp[(i + a) % n], b + dp[(i - b + n) % n]) + 1;
 
 所以在 `high` 上二分就行，O(n log n)。
 
+### 走一遍办法 1
+
 `3 -2 -4 0 6`，k = -2：
 
 | i | 0 | 1 | 2 | 3 | 4 | 5 |
@@ -492,7 +590,18 @@ now[i] = min(a + dp[(i + a) % n], b + dp[(i - b + n) % n]) + 1;
 | 最左边的 j | 没有 | 没有 | 1 | 0 | 0 | 没有 |
 | 长度 | 0 | 0 | 1 | 3 | **4** | 0 |
 
-### 办法 2：O(n)，一次接一整段
+### 核心代码：办法 1
+
+```cpp
+for (int i = 1; i <= n; i++) {
+    int j = lower_bound(high.begin(), high.begin() + i, sum[i] - k) - high.begin();
+    ans = max(ans, i - j);
+}
+```
+
+只在 i 前面找。没有找到的时候，j 就是 i，长度是 0。
+
+### 关键想法：办法 2，O(n)，一次接一整段
 
 先算好，从每个位置开始，**和最小的一段**是多少，到哪里为止：
 
@@ -507,7 +616,19 @@ now[i] = min(a + dp[(i + a) % n], b + dp[(i - b + n) % n]) + 1;
 
 然后用窗口。右边不是一次接一个，而是**一次接一整段最小的**。如果连最小的都接不上，再往右，也不可能不超过 k，就停下来。
 
-左边往右走一格的时候，**右边不用退回来**。这时窗口里的和，可能已经超过 k 了，没有关系：比刚才还短的，没有必要看。只有右边能再往外接的时候，才会变成新的答案，而那时一定是不超过 k 的。
+左边往右走一格的时候，**右边不用退回来**。
+
+### 走一遍办法 2
+
+| 左边 l | 右边 | 窗口里的和 | 长度 | 最长 |
+|---|---|---|---|---|
+| 0 | 接上 0 到 3 | -3 | 4 | **4** |
+| 1 | 下一段是 6，接上是 0，接不上 | -6 | 3 | 4 |
+| 2 | 下一段是 6，接上是 2，接不上 | -4 | 2 | 4 |
+| 3 | 下一段是 6，接上是 6，接不上 | 0 | 1 | 4 |
+| 4 | 下一段是 6，接上是 6，接不上 | 空的 | 0 | 4 |
+
+### 核心代码：办法 2
 
 ```cpp
 while (r < n && sum + low[r] <= k) {
@@ -520,6 +641,13 @@ ans = max(ans, r - l);
 左边和右边都只往右走，所以是 O(n)。
 
 办法 1 好想，也够快，**先学会办法 1**。办法 2 里"比现在的答案还差的，就不看了"，这个想法很有用，值得多想一想。
+
+### 为什么是对的
+
+- 办法 1：每个结尾 i 都试过了，每次都找到了最左边的 j，所以不会漏
+- 办法 2：左边走一格，右边没有退回来，这时窗口里的和可能已经超过 k 了。没有关系：比刚才还短的，没有必要看。只有右边又往外接的时候，才会有更长的答案，而接之前检查过，接完一定不超过 k
+
+**复杂度**：办法 1 是 O(n log n)，办法 2 是 O(n)。
 
 **现在去写**：[牛客](https://www.nowcoder.com/practice/3473e545d6924077a4f7cbc850408ade)，对照 [11_longest_subarray.cpp](11_longest_subarray.cpp)、[12_longest_subarray_linear.cpp](12_longest_subarray_linear.cpp)。
 
@@ -558,42 +686,44 @@ ans = max(ans, r - l);
 
 ## 十五、练习路线
 
+第一列是**学完第几次以后做**。
+
 **必做**
 
-| 题目 | 练什么 |
-|---|---|
-| [力扣 121 买卖股票的最佳时机](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock/) | 记住最好的 |
-| [力扣 122 买卖股票的最佳时机 II](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock-ii/) | 只看相邻两天 |
-| [力扣 123 买卖股票的最佳时机 III](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock-iii/) | 把 i 和 j 分开 |
-| [力扣 309 买卖股票的最佳时机含冷冻期](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock-with-cooldown/) | 手里有、手里没有 |
-| [力扣 1235 规划兼职工作](https://leetcode.cn/problems/maximum-profit-in-job-scheduling/) | 二分 |
-| [力扣 629 K 个逆序对数组](https://leetcode.cn/problems/k-inverse-pairs-array/) | 窗口 |
+| 第几次 | 题目 | 练什么 |
+|---|---|---|
+| 1 | [力扣 121 买卖股票的最佳时机](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock/) | 记住最好的 |
+| 1 | [力扣 122 买卖股票的最佳时机 II](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock-ii/) | 只看相邻两天 |
+| 1 | [力扣 123 买卖股票的最佳时机 III](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock-iii/) | 把 i 和 j 分开 |
+| 2 | [力扣 309 买卖股票的最佳时机含冷冻期](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock-with-cooldown/) | 手里有、手里没有 |
+| 3 | [力扣 1235 规划兼职工作](https://leetcode.cn/problems/maximum-profit-in-job-scheduling/) | 二分 |
+| 3 | [力扣 629 K 个逆序对数组](https://leetcode.cn/problems/k-inverse-pairs-array/) | 窗口 |
 
 **巩固**
 
-| 题目 | 练什么 |
-|---|---|
-| [力扣 188 买卖股票的最佳时机 IV](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock-iv/) | 最多 k 次 |
-| [力扣 714 买卖股票的最佳时机含手续费](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock-with-transaction-fee/) | 手里有、手里没有 |
-| [力扣 1014 最佳观光组合](https://leetcode.cn/problems/best-sightseeing-pair/) | 把 i 和 j 分开 |
-| [力扣 1911 最大交替子序列和](https://leetcode.cn/problems/maximum-alternating-subsequence-sum/) | 两种情况 |
-| [力扣 1289 下降路径最小和 II](https://leetcode.cn/problems/minimum-falling-path-sum-ii/) | 记最好的和第二好的 |
-| [力扣 2008 出租车的最大盈利](https://leetcode.cn/problems/maximum-earnings-from-taxi/) | 和兼职工作一样 |
-| [力扣 2054 两个最好的不重叠活动](https://leetcode.cn/problems/two-best-non-overlapping-events/) | 二分 |
-| [力扣 903 DI 序列的有效排列](https://leetcode.cn/problems/valid-permutations-for-di-sequence/) | 前缀和 |
-| [力扣 514 自由之路](https://leetcode.cn/problems/freedom-trail/) | 只试最近的 |
-| [洛谷 P2513 逆序对数列](https://www.luogu.com.cn/problem/P2513) | 和 629 一样 |
+| 第几次 | 题目 | 练什么 |
+|---|---|---|
+| 1 | [力扣 188 买卖股票的最佳时机 IV](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock-iv/) | 最多 k 次 |
+| 1 | [力扣 1014 最佳观光组合](https://leetcode.cn/problems/best-sightseeing-pair/) | 把 i 和 j 分开 |
+| 1 | [力扣 1289 下降路径最小和 II](https://leetcode.cn/problems/minimum-falling-path-sum-ii/) | 记最好的和第二好的 |
+| 2 | [力扣 714 买卖股票的最佳时机含手续费](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock-with-transaction-fee/) | 手里有、手里没有 |
+| 2 | [力扣 1911 最大交替子序列和](https://leetcode.cn/problems/maximum-alternating-subsequence-sum/) | 两种情况 |
+| 2 | [力扣 903 DI 序列的有效排列](https://leetcode.cn/problems/valid-permutations-for-di-sequence/) | 前缀和 |
+| 3 | [力扣 2008 出租车的最大盈利](https://leetcode.cn/problems/maximum-earnings-from-taxi/) | 和兼职工作一样 |
+| 3 | [力扣 2054 两个最好的不重叠活动](https://leetcode.cn/problems/two-best-non-overlapping-events/) | 二分 |
+| 3 | [力扣 514 自由之路](https://leetcode.cn/problems/freedom-trail/) | 只试最近的 |
+| 3 | [洛谷 P2513 逆序对数列](https://www.luogu.com.cn/problem/P2513) | 和 629 一样 |
 
 **挑战**
 
-| 题目 | 练什么 |
-|---|---|
-| [力扣 1937 扣分后的最大得分](https://leetcode.cn/problems/maximum-number-of-points-with-cost/) | 分成左右两边 |
-| [力扣 1425 带限制的子序列和](https://leetcode.cn/problems/constrained-subsequence-sum/) | 单调队列 |
-| [力扣 1751 最多可以参加的会议数目 II](https://leetcode.cn/problems/maximum-number-of-events-that-can-be-attended-ii/) | 二分，最多 k 个 |
-| [洛谷 P5662 纪念品](https://www.luogu.com.cn/problem/P5662) | 股票 + 完全背包 |
-| [洛谷 P4933 大师](https://www.luogu.com.cn/problem/P4933) | 公差当下标 |
-| [洛谷 P2511 木棍分割](https://www.luogu.com.cn/problem/P2511) | 二分答案 + 窗口 |
+| 第几次 | 题目 | 练什么 |
+|---|---|---|
+| 1 | [力扣 1937 扣分后的最大得分](https://leetcode.cn/problems/maximum-number-of-points-with-cost/) | 分成左右两边 |
+| 2 | [洛谷 P5662 纪念品](https://www.luogu.com.cn/problem/P5662) | 股票 + 完全背包 |
+| 3 | [力扣 1425 带限制的子序列和](https://leetcode.cn/problems/constrained-subsequence-sum/) | 单调队列 |
+| 3 | [力扣 1751 最多可以参加的会议数目 II](https://leetcode.cn/problems/maximum-number-of-events-that-can-be-attended-ii/) | 二分，最多 k 个 |
+| 3 | [洛谷 P4933 大师](https://www.luogu.com.cn/problem/P4933) | 公差当下标 |
+| 3 | [洛谷 P2511 木棍分割](https://www.luogu.com.cn/problem/P2511) | 二分答案 + 窗口 |
 
 <details>
 <summary>1014、1911 和 1289 的提示</summary>

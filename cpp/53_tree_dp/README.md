@@ -99,6 +99,11 @@ c.size = c.bst ? a.size + b.size + 1 : max(a.size, b.size);
 
 用一个 `struct` 装四个信息，一次返回。
 
+### 为什么是对的
+
+- 最大的那一棵，头要么是 u，要么在左子树里，要么在右子树里，三种都比过了，所以不会漏
+- 左右两边都是搜索二叉树，左边最大的比 u 小，那么左边的全部都比 u 小；右边也一样。所以比较这两个数就够了，不用一个一个看
+
 **复杂度**：每个节点走一次，O(n)。
 
 **现在去写**：[牛客 找到搜索二叉树](https://www.nowcoder.com/practice/380d49d7f99242709ab4b91c36bf2acc)（力扣 333 是会员题），对照 [01_largest_bst.cpp](01_largest_bst.cpp)。
@@ -109,7 +114,11 @@ c.size = c.bst ? a.size + b.size + 1 : max(a.size, b.size);
 
 **题目**：在所有本身是搜索二叉树的子树里，**节点值的和**最大是多少？值可能是负数，都是负的，就选空的，是 0。
 
-### 和上一题有什么不同
+### 笨办法
+
+每个节点都当一次头，检查是不是搜索二叉树，是的话再加一遍。最多 4 万个节点，连成一条链的时候，要 8 亿次。
+
+### 关键想法：答案不用往上交
 
 上一题，整棵是搜索二叉树的时候，整棵一定最大。现在有负数，整棵的和，可能还没有里面一小部分大。
 
@@ -144,6 +153,10 @@ if (c.bst) ans = max(ans, c.sum);
 
 `ans` 从 0 开始，这样全是负数的时候，答案就是 0。
 
+### 为什么是对的
+
+每个节点都当过一次头，只要是搜索二叉树，它的和就拿去和 `ans` 比过，所以不会漏。父亲要算自己是不是、最小、最大、和，用左右交上来的这四个就够了，不需要知道 `ans`。
+
 **复杂度**：O(n)。
 
 **现在去写**：[力扣 1373](https://leetcode.cn/problems/maximum-sum-bst-in-binary-tree/)，对照 [02_max_sum_bst.cpp](02_max_sum_bst.cpp)。
@@ -163,6 +176,10 @@ if (c.bst) ans = max(ans, c.sum);
 ```
 
 最长的是 `4 2 1 3`，3 条边。
+
+### 笨办法
+
+每个节点都当一次起点，走遍整棵树，看最远能走到哪里，O(n²)。最多 1 万个节点，要 1 亿次，也能过，但是可以快很多。
 
 ### 关键想法：在哪里拐弯
 
@@ -247,6 +264,11 @@ return a + b + u->val - 1;
 
 **"看每条边（每个位置）做了多少贡献"**，是很常用的办法，以后还会见到很多次。
 
+### 为什么是对的
+
+- **不能更少**：左子树多出来的硬币，没有别的路，只能从这条边出去；缺的，也只能从这条边进来
+- **做得到**：先从下往上，把多的都送上去；再从上往下，把缺的都送下来。每条边都只往一个方向过，正好就是这么多次
+
 **复杂度**：O(n)。
 
 **现在去写**：[力扣 979](https://leetcode.cn/problems/distribute-coins-in-binary-tree/)，对照 [04_distribute_coins.cpp](04_distribute_coins.cpp)。
@@ -258,6 +280,10 @@ return a + b + u->val - 1;
 **题目**：公司里的上下级，是一棵树。每个人来参加舞会有一个快乐值（可能是负的）。一个人和他的**直接上司**，不能都来。快乐值的和最大是多少？最多 6000 人。
 
 在 [23 章](../23_binary_tree_problems/README.md)做过"二叉树上的打家劫舍"，这是一样的，只是一个人可以有很多个下属。
+
+### 笨办法
+
+每个人来或者不来，全部试一遍，再去掉不合规矩的。30 个人就有 10 亿种，6000 个人不可能。
 
 ### 关键想法：来和不来，分开算
 
@@ -301,6 +327,10 @@ for (int v : son[u]) {
 
 输入没有告诉谁是头，要自己找：没有上司的那个。
 
+### 为什么是对的
+
+u 要么来，要么不来，只有这两种。定了以后，每个下属的那一棵子树，互相没有关系，各自选最多的，加起来就是最多的。
+
 **复杂度**：O(n)。
 
 **现在去写**：[洛谷 P1352](https://www.luogu.com.cn/problem/P1352)，对照 [05_dancing.cpp](05_dancing.cpp)。
@@ -310,6 +340,10 @@ for (int v : son[u]) {
 ## 七、题目 6：监控二叉树
 
 **题目**：在节点上装摄像头，一个摄像头能看到自己、父亲、两个孩子。要看到所有的节点，最少装几个？
+
+### 笨办法
+
+每个节点装或者不装，全部试一遍。最多 1000 个节点，有 2¹⁰⁰⁰ 种，不可能。
 
 ### 关键想法：从下往上，能不装就不装
 
@@ -362,6 +396,10 @@ return 0;
 顺序不能换：一个孩子是 0，另一个是 2 的时候，也必须装。
 
 如果每个节点装摄像头要花的**钱不一样**，就不能这样贪心了，要像舞会那样，把三种情况的最少花费都算出来。练习里的 P2458 就是这样。
+
+### 为什么是对的
+
+假设有一个最好的装法，在最下面的叶子上装了一个。把它搬到父亲那里：原来能看到的，现在还是都能看到，个数也没有变。所以"叶子不装，让父亲装"不会吃亏。把看到的都去掉，剩下的又有新的最下面的节点，道理是一样的。
 
 **复杂度**：O(n)。
 
@@ -434,6 +472,10 @@ cnt[sum]--;
 
 这道题的信息，是从上往下**带着走**的，不是从下往上交的。树上的题，这两种都要会。
 
+### 为什么是对的
+
+以 u 结尾的一段，开头一定在"从头到 u"的这条路上，所以就是两个前缀和相减。表里正好只有这条路上的前缀和：进来的时候放进去，离开的时候擦掉。所以不会漏，也不会把别的分支算进来。
+
 **复杂度**：O(n)。
 
 **现在去写**：[力扣 437](https://leetcode.cn/problems/path-sum-iii/)，对照 [07_path_sum.cpp](07_path_sum.cpp)。
@@ -444,11 +486,13 @@ cnt[sum]--;
 
 **题目**：n 个城市连成一棵树，0 是首都。每个城市有一个人和一辆车，每辆车有 seats 个座位。车每走一条路，用一升油。人可以换车。所有人都到首都，最少用几升？n 最大 10 万。
 
+### 笨办法
+
+想清楚谁坐谁的车，在哪里换车。太复杂了。
+
 ### 关键想法：还是看每条边
 
 看 v 和它父亲之间的这条路。v 下面所有的人，都要从这里经过，假设有 x 个。每辆车坐 seats 个，所以**最少要 x / seats 辆车，向上取整**。每辆车过这条路，用一升。
-
-能不能每条路都做到最少？能：到了一个城市，大家重新换座位，尽量坐满，多出来的车扔在那里就行，不花油。
 
 所以向子树要的信息，就是**有几个人**。
 
@@ -492,6 +536,11 @@ for (int v : g[u]) {
 - 向上取整的写法：`(x + seats - 1) / seats`
 - seats 是 1，又是一条链的时候，答案约 50 亿，要用 `long long`
 
+### 为什么是对的
+
+- **不能更少**：v 下面的 x 个人，都要经过这条路，一辆车最多坐 seats 个，所以至少要这么多辆
+- **做得到**：到了一个城市，大家重新换座位，尽量坐满，多出来的车扔在那里就行，不花油。v 下面一共有 x 辆车，一定够用。所以每条路都能同时做到最少
+
 **复杂度**：O(n)。
 
 **现在去写**：[力扣 2477](https://leetcode.cn/problems/minimum-fuel-cost-to-report-to-the-capital/)，对照 [08_fuel_cost.cpp](08_fuel_cost.cpp)。
@@ -501,6 +550,10 @@ for (int v : g[u]) {
 ## 十、题目 9：相邻字符不同的最长路径
 
 **题目**：一棵树，每个节点有一个字母。找一条最长的路，**相邻的两个节点，字母都不一样**，有几个节点？n 最大 10 万。
+
+### 笨办法
+
+每个节点都当一次起点，往四周走，碰到字母一样的就停，看最远能走几个。10 万个节点，最多要 100 亿次。
 
 ### 关键想法：直径，加上两个变化
 
@@ -542,6 +595,10 @@ else second = max(second, x);
 ```
 
 循环结束以后，在 u 拐弯是 `best + second + 1`，往上交的是 `best + 1`。
+
+### 为什么是对的
+
+任何一条路，都有一个最高的节点，就是拐弯的地方。从它往下最多走两边，所以选最长的两条就行。每个节点都当过一次拐弯的地方，所以不会漏。
 
 **复杂度**：O(n)。
 
@@ -622,6 +679,10 @@ int dfs(TreeNode* u, int d) {
 
 注意下标：`dfn` 用**节点的值**当下标，`sz` 和 `deep` 用**次序**当下标，不要弄混。
 
+### 为什么是对的
+
+去掉 x 的子树以后，别的节点还在原来的地方，深度没有变。剩下的节点，次序要么在 x 前面，要么在 x 的子树后面，正好就是左边一截和右边一截。所以两截里最大的，就是新的高度。
+
 **复杂度**：O(n + 询问次数)。
 
 **现在去写**：[力扣 2458](https://leetcode.cn/problems/height-of-binary-tree-after-subtree-removal-queries/)，对照 [10_removal_queries.cpp](10_removal_queries.cpp)。
@@ -688,6 +749,10 @@ if (b < a + sz[a]) {
 }
 ```
 
+### 为什么是对的
+
+去掉两条边，就是选两个节点（不能选头），每一对都试过了，所以不会漏。两棵子树要么一个在另一个里面，要么完全分开，没有别的可能，两种情况都算对了，答案就是对的。
+
 **复杂度**：O(n²)。
 
 **现在去写**：[力扣 2322](https://leetcode.cn/problems/minimum-score-after-removals-on-a-tree/)，对照 [11_three_components.cpp](11_three_components.cpp)。
@@ -698,7 +763,11 @@ if (b < a + sz[a]) {
 
 **题目**：n 门课，每门有一个学分。有的课，要先学了另一门才能选。正好选 m 门，学分最多是多少？n 和 m 最大 300。
 
-### 先变成一棵树
+### 笨办法
+
+从 n 门里选 m 门，每一种都试一遍，再看每门课要先学的有没有选。40 门选 20 门，就有 1378 亿种。
+
+### 关键想法 1：先变成一棵树
 
 "要先学 a，才能学 b"，就让 a 当 b 的父亲。没有要求的课，都接在一个**假的 0 号课**下面，学分是 0。这样就是一棵树了。0 号一定要选，所以改成选 **m + 1** 门。
 
@@ -714,13 +783,15 @@ if (b < a + sz[a]) {
    2(5)   4(4)
 ```
 
-### 办法 1：一个一个孩子合并
+### 关键想法 2：办法 1，一个一个孩子合并
 
 `dp[u][j]`：在 u 的子树里选 j 门，**u 一定要选**，最多几个学分。
 
 开始只有 u 自己：`dp[u][1]` 是它的学分。然后来一个孩子 v，可以给 v 那边 1 门、2 门、3 门……**只能选一种**，这就是[分组背包](../51_knapsack/README.md#八题目-8分组背包模板)：
 
 > dp[u][j] = max(dp[u][j]，dp[u][j - k] + dp[v][k])
+
+### 走一遍办法 1
 
 | | 选 1 门 | 选 2 门 | 选 3 门 |
 |---|---|---|---|
@@ -731,6 +802,8 @@ if (b < a + sz[a]) {
 
 看最后一格：给课 3 那边 1 门，是 1 + 2 = 3；给 2 门，是 0 + 6 = 6；不给，是 6。
 
+### 核心代码：办法 1
+
 ```cpp
 for (int j = min(m, sz[u] + sz[v]); j >= 2; j--)
     for (int k = max(1, j - sz[u]); k <= min(sz[v], j - 1); k++)
@@ -739,7 +812,7 @@ for (int j = min(m, sz[u] + sz[v]); j >= 2; j--)
 
 循环的范围，都用"最多有几个"卡住了，这很重要。看起来是三层循环，其实 u 这边的每个节点，和 v 那边的每个节点，**只在这里碰面一次**，所以全部加起来，不超过 O(n²)。如果不管大小，每次都从 1 到 m，就是 O(n × m²)，会慢很多。
 
-### 办法 2：按 dfn 序来
+### 关键想法 3：办法 2，按 dfn 序来
 
 更短，也更巧妙。按 dfn 序排好，从后往前做，和 01 背包很像：
 
@@ -750,6 +823,8 @@ for (int j = min(m, sz[u] + sz[v]); j >= 2; j--)
 
 普通的 01 背包，不选就看 i + 1；这里不选，就跳过一整段。**dfn 序里，子树是连续的一段，所以才能这样跳。**
 
+### 走一遍办法 2
+
 | 次序 | 课 | 子树 | j = 1 | j = 2 |
 |---|---|---|---|---|
 | 5 | 4 | 1 | 4 | 4 |
@@ -759,6 +834,8 @@ for (int j = min(m, sz[u] + sz[v]); j >= 2; j--)
 
 看次序 3，课 2 的 7：选课 2 和课 3，可是课 2 要先选课 1，这样行吗？**这里只看次序 3 和后面的，当成课 1 已经选了**。到了次序 2，如果不选课 1，就会跳过课 2，用次序 4 的，不会用到这个 7。
 
+### 核心代码：办法 2
+
 ```cpp
 for (int i = cnt; i >= 2; i--)
     for (int j = 1; j <= m; j++)
@@ -766,6 +843,11 @@ for (int i = cnt; i >= 2; i--)
 ```
 
 次序 1 是假的 0 号课，不用选，所以答案是 `dp[2][m]`，这里不用 m + 1。
+
+### 为什么是对的
+
+- 办法 1：u 一定选了，剩下的就是每个孩子那边给几门。各个孩子互相没有关系，每一种分法都试过了，所以不会漏
+- 办法 2：第 i 个只有选和不选两种。选了，它的孩子就都可以选；不选，就跳过它下面的全部。所以不会选到"没有先学父亲"的课，合规矩的选法也一种都不会漏
 
 **复杂度**：两种都不超过 O(n²)，办法 2 是 O(n × m)。
 
@@ -812,40 +894,42 @@ for (int i = cnt; i >= 2; i--)
 
 ## 十七、练习路线
 
+第一列是**学完第几次以后做**。
+
 **必做**
 
-| 题目 | 练什么 |
-|---|---|
-| [力扣 543 二叉树的直径](https://leetcode.cn/problems/diameter-of-binary-tree/) | 拐弯 |
-| [力扣 1373 二叉搜索子树的最大键值和](https://leetcode.cn/problems/maximum-sum-bst-in-binary-tree/) | 要四个信息 |
-| [洛谷 P1352 没有上司的舞会](https://www.luogu.com.cn/problem/P1352) | 选和不选 |
-| [力扣 979 在二叉树中分配硬币](https://leetcode.cn/problems/distribute-coins-in-binary-tree/) | 看每条边 |
-| [力扣 2246 相邻字符不同的最长路径](https://leetcode.cn/problems/longest-path-with-different-adjacent-characters/) | 孩子不止两个 |
+| 第几次 | 题目 | 练什么 |
+|---|---|---|
+| 1 | [力扣 543 二叉树的直径](https://leetcode.cn/problems/diameter-of-binary-tree/) | 拐弯 |
+| 1 | [力扣 1373 二叉搜索子树的最大键值和](https://leetcode.cn/problems/maximum-sum-bst-in-binary-tree/) | 要四个信息 |
+| 2 | [洛谷 P1352 没有上司的舞会](https://www.luogu.com.cn/problem/P1352) | 选和不选 |
+| 2 | [力扣 979 在二叉树中分配硬币](https://leetcode.cn/problems/distribute-coins-in-binary-tree/) | 看每条边 |
+| 3 | [力扣 2246 相邻字符不同的最长路径](https://leetcode.cn/problems/longest-path-with-different-adjacent-characters/) | 孩子不止两个 |
 
 **巩固**
 
-| 题目 | 练什么 |
-|---|---|
-| [力扣 2265 统计值等于子树平均值的节点数](https://leetcode.cn/problems/count-nodes-equal-to-average-of-subtree/) | 要两个信息 |
-| [力扣 1339 分裂二叉树的最大乘积](https://leetcode.cn/problems/maximum-product-of-splitted-binary-tree/) | 切下一棵子树 |
-| [力扣 1372 二叉树中的最长交错路径](https://leetcode.cn/problems/longest-zigzag-path-in-a-binary-tree/) | 往左和往右分开 |
-| [力扣 968 监控二叉树](https://leetcode.cn/problems/binary-tree-cameras/) | 三种情况 |
-| [力扣 2477 到达首都的最少油耗](https://leetcode.cn/problems/minimum-fuel-cost-to-report-to-the-capital/) | 看每条边 |
-| [洛谷 P1122 最大子树和](https://www.luogu.com.cn/problem/P1122) | 负的就不要 |
-| [洛谷 P2016 战略游戏](https://www.luogu.com.cn/problem/P2016) | 看住每条边 |
-| [洛谷 P2014 选课](https://www.luogu.com.cn/problem/P2014) | 树上的背包 |
+| 第几次 | 题目 | 练什么 |
+|---|---|---|
+| 1 | [力扣 2265 统计值等于子树平均值的节点数](https://leetcode.cn/problems/count-nodes-equal-to-average-of-subtree/) | 要两个信息 |
+| 1 | [力扣 1339 分裂二叉树的最大乘积](https://leetcode.cn/problems/maximum-product-of-splitted-binary-tree/) | 切下一棵子树 |
+| 1 | [力扣 1372 二叉树中的最长交错路径](https://leetcode.cn/problems/longest-zigzag-path-in-a-binary-tree/) | 往左和往右分开 |
+| 2 | [力扣 968 监控二叉树](https://leetcode.cn/problems/binary-tree-cameras/) | 三种情况 |
+| 2 | [洛谷 P2016 战略游戏](https://www.luogu.com.cn/problem/P2016) | 看住每条边 |
+| 3 | [力扣 2477 到达首都的最少油耗](https://leetcode.cn/problems/minimum-fuel-cost-to-report-to-the-capital/) | 看每条边 |
+| 3 | [洛谷 P1122 最大子树和](https://www.luogu.com.cn/problem/P1122) | 负的就不要 |
+| 4 | [洛谷 P2014 选课](https://www.luogu.com.cn/problem/P2014) | 树上的背包 |
 
 **挑战**
 
-| 题目 | 练什么 |
-|---|---|
-| [洛谷 P2015 二叉苹果树](https://www.luogu.com.cn/problem/P2015) | 背包，数在边上 |
-| [洛谷 P2458 保安站岗](https://www.luogu.com.cn/problem/P2458) | 摄像头，花的钱不一样 |
-| [力扣 834 树中距离之和](https://leetcode.cn/problems/sum-of-distances-in-tree/) | 换一个头 |
-| [洛谷 P3478 Station](https://www.luogu.com.cn/problem/P3478) | 换一个头 |
-| [力扣 2458 移除子树后的二叉树高度](https://leetcode.cn/problems/height-of-binary-tree-after-subtree-removal-queries/) | dfn 序 |
-| [力扣 2440 创建价值相同的连通块](https://leetcode.cn/problems/create-components-with-same-value/) | 试每一种块数 |
-| [洛谷 P1273 有线电视网](https://www.luogu.com.cn/problem/P1273) | 背包，下标是人数 |
+| 第几次 | 题目 | 练什么 |
+|---|---|---|
+| 2 | [洛谷 P2458 保安站岗](https://www.luogu.com.cn/problem/P2458) | 摄像头，花的钱不一样 |
+| 3 | [力扣 834 树中距离之和](https://leetcode.cn/problems/sum-of-distances-in-tree/) | 换一个头 |
+| 3 | [洛谷 P3478 Station](https://www.luogu.com.cn/problem/P3478) | 换一个头 |
+| 3 | [力扣 2440 创建价值相同的连通块](https://leetcode.cn/problems/create-components-with-same-value/) | 试每一种块数 |
+| 4 | [洛谷 P2015 二叉苹果树](https://www.luogu.com.cn/problem/P2015) | 背包，数在边上 |
+| 4 | [力扣 2458 移除子树后的二叉树高度](https://leetcode.cn/problems/height-of-binary-tree-after-subtree-removal-queries/) | dfn 序 |
+| 4 | [洛谷 P1273 有线电视网](https://www.luogu.com.cn/problem/P1273) | 背包，下标是人数 |
 
 <details>
 <summary>1339、1372 和 P1122 的提示</summary>

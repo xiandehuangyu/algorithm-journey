@@ -891,40 +891,42 @@ cout << (a != lose) << "\n";
 
 ## 十五、练习路线
 
+第一列是**学完第几次以后做**。
+
 **必做**
 
-| 题目 | 练什么 |
-|---|---|
-| [洛谷 P4018 Roy&October 之取石子](https://www.luogu.com.cn/problem/P4018) | 打表找规律 |
-| [力扣 1510 石子游戏 IV](https://leetcode.cn/problems/stone-game-iv/) | 必胜、必败的表 |
-| [洛谷 P2197 Nim 游戏](https://www.luogu.com.cn/problem/P2197) | 异或起来 |
-| [洛谷 P1247 取火柴游戏](https://www.luogu.com.cn/problem/P1247) | Nim 的第一步怎么拿 |
-| [洛谷 P4279 小约翰的游戏](https://www.luogu.com.cn/problem/P4279) | 拿到最后一颗的人输 |
-| [洛谷 P2148 E&D](https://www.luogu.com.cn/problem/P2148) | SG 值打表 |
-| [洛谷 P3185 分裂游戏](https://www.luogu.com.cn/problem/P3185) | 每颗豆子是一个小游戏 |
+| 第几次 | 题目 | 练什么 |
+|---|---|---|
+| 1 | [洛谷 P4018 Roy&October 之取石子](https://www.luogu.com.cn/problem/P4018) | 打表找规律 |
+| 1 | [力扣 1510 石子游戏 IV](https://leetcode.cn/problems/stone-game-iv/) | 必胜、必败的表 |
+| 2 | [洛谷 P2197 Nim 游戏](https://www.luogu.com.cn/problem/P2197) | 异或起来 |
+| 2 | [洛谷 P1247 取火柴游戏](https://www.luogu.com.cn/problem/P1247) | Nim 的第一步怎么拿 |
+| 2 | [洛谷 P4279 小约翰的游戏](https://www.luogu.com.cn/problem/P4279) | 拿到最后一颗的人输 |
+| 4 | [洛谷 P2148 E&D](https://www.luogu.com.cn/problem/P2148) | SG 值打表 |
+| 4 | [洛谷 P3185 分裂游戏](https://www.luogu.com.cn/problem/P3185) | 每颗豆子是一个小游戏 |
 
 **巩固**
 
-| 题目 | 练什么 |
-|---|---|
-| [洛谷 AT_dp_k Stones](https://www.luogu.com.cn/problem/AT_dp_k) | 必胜、必败的表 |
-| [洛谷 P3150 pb的游戏（1）](https://www.luogu.com.cn/problem/P3150) | 打表找规律 |
-| [洛谷 P4136 谁能赢呢？](https://www.luogu.com.cn/problem/P4136) | 两两配对 |
-| [洛谷 P1290 欧几里德的游戏](https://www.luogu.com.cn/problem/P1290) | 谁先有得选，谁赢 |
-| [力扣 294 翻转游戏 II](https://leetcode.cn/problems/flip-game-ii/)（会员题） | 一段变成两段 |
-| [洛谷 P6487 HRPA](https://www.luogu.com.cn/problem/P6487) | 拆成斐波那契数 |
-| [洛谷 P2252 取石子游戏](https://www.luogu.com.cn/problem/P2252) | 威佐夫博弈 |
+| 第几次 | 题目 | 练什么 |
+|---|---|---|
+| 1 | [洛谷 AT_dp_k Stones](https://www.luogu.com.cn/problem/AT_dp_k) | 必胜、必败的表 |
+| 1 | [洛谷 P3150 pb的游戏（1）](https://www.luogu.com.cn/problem/P3150) | 打表找规律 |
+| 1 | [洛谷 P1290 欧几里德的游戏](https://www.luogu.com.cn/problem/P1290) | 谁先有得选，谁赢 |
+| 2 | [洛谷 P4136 谁能赢呢？](https://www.luogu.com.cn/problem/P4136) | 两两配对 |
+| 4 | [力扣 294 翻转游戏 II](https://leetcode.cn/problems/flip-game-ii/)（会员题） | 一段变成两段 |
+| 5 | [洛谷 P6487 HRPA](https://www.luogu.com.cn/problem/P6487) | 拆成斐波那契数 |
+| 5 | [洛谷 P2252 取石子游戏](https://www.luogu.com.cn/problem/P2252) | 威佐夫博弈 |
 
 **挑战**
 
-| 题目 | 练什么 |
-|---|---|
-| [洛谷 P2575 高手过招](https://www.luogu.com.cn/problem/P2575) | 每一行是一个小游戏 |
-| [洛谷 P3480 KAM-Pebbles](https://www.luogu.com.cn/problem/P3480) | 换个角度，变成 Nim |
-| [洛谷 P5675 取石子游戏](https://www.luogu.com.cn/problem/P5675) | Nim 加上动态规划 |
-| [力扣 810 黑板异或游戏](https://leetcode.cn/problems/chalkboard-xor-game/) | 看个数是奇数还是偶数 |
-| [力扣 2029 石子游戏 IX](https://leetcode.cn/problems/stone-game-ix/) | 看除以 3 的余数 |
-| [洛谷 P6560 时光的流逝](https://www.luogu.com.cn/problem/P6560) | 有平局，倒着推 |
+| 第几次 | 题目 | 练什么 |
+|---|---|---|
+| 1 | [力扣 2029 石子游戏 IX](https://leetcode.cn/problems/stone-game-ix/) | 看除以 3 的余数 |
+| 1 | [洛谷 P6560 时光的流逝](https://www.luogu.com.cn/problem/P6560) | 有平局，倒着推 |
+| 2 | [洛谷 P3480 KAM-Pebbles](https://www.luogu.com.cn/problem/P3480) | 换个角度，变成 Nim |
+| 2 | [洛谷 P5675 取石子游戏](https://www.luogu.com.cn/problem/P5675) | Nim 加上动态规划 |
+| 2 | [力扣 810 黑板异或游戏](https://leetcode.cn/problems/chalkboard-xor-game/) | 看个数是奇数还是偶数 |
+| 3 | [洛谷 P2575 高手过招](https://www.luogu.com.cn/problem/P2575) | 每一行是一个小游戏 |
 
 <details>
 <summary>1510、AT_dp_k 和 P1247 的提示</summary>

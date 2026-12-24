@@ -9,14 +9,14 @@
 - 分清"必须以第 i 个结尾"和"前 i 个里随便选"，知道什么时候用哪一种
 - 遇到围成一圈的、二维的、要选两三段的，都能变回最简单的那一种
 
-这一章有 12 道题，**不要一天做完**。建议分成四次，每次一组：
+这一章有 12 道题，**不要一天做完**，分四次学：
 
-| 组 | 内容 | 题目 |
+| 第几次 | 内容 | 题目 |
 |---|---|---|
-| 一 | 必须以第 i 个结尾 | 1 ~ 4 |
-| 二 | 不能选相邻的 | 5 ~ 7 |
-| 三 | 分成左右两边，再拼起来 | 8 ~ 10 |
-| 四 | 加上余数、加上单调队列 | 11、12 |
+| 第 1 次 | 必须以第 i 个结尾 | 1 ~ 4 |
+| 第 2 次 | 不能选相邻的 | 5 ~ 7 |
+| 第 3 次 | 分成左右两边，再拼起来 | 8 ~ 10 |
+| 第 4 次 | 加上余数、加上单调队列 | 11、12 |
 
 每道题的代码都很短，难的是想法。
 
@@ -73,6 +73,10 @@ for (int i = 1; i < (int)nums.size(); i++) {
 
 多记一个开头 `l`。前面是负数、重新开始的时候，把 `l` 改成现在的位置。每次发现更大的，就把 `l` 和现在的位置都存下来。见代码里的 `locate`，题目 3 会用到。
 
+### 为什么是对的
+
+最大的那一段，总要在某个地方结尾，每个结尾都算过了，所以不会漏。以第 i 个结尾的一段，去掉第 i 个数以后，要么什么都不剩，要么正好是以第 i - 1 个结尾的一段，没有别的可能，所以只比较这两种就够了。
+
 **复杂度**：时间 O(n)，空间 O(1)。
 
 **现在去写**：[力扣 53](https://leetcode.cn/problems/maximum-subarray/)，对照 [01_max_subarray.cpp](01_max_subarray.cpp)。
@@ -84,6 +88,10 @@ for (int i = 1; i < (int)nums.size(); i++) {
 **题目**：和上一题一样，但是数组围成一圈，最后一个的下一个是第一个。每个数最多用一次。
 
 比如 `5 -3 5`，最后的 5 接上最前面的 5，和是 10。
+
+### 笨办法
+
+从每个开头出发，每种长度都试一遍。长度最大 3 万，就有 9 亿段。
 
 ### 关键想法：分成两种情况
 
@@ -138,6 +146,10 @@ for (int i = 1; i < (int)nums.size(); i++) {
 if (maxSum < 0) return maxSum;
 return max(maxSum, all - minSum);
 ```
+
+### 为什么是对的
+
+绕过去的每一段，都对应着中间没有选的一段，两边加起来总是所有数的和。和是固定的，一边最大，另一边就最小。所以求出中间最小的，两头就是最大的。
 
 **复杂度**：时间 O(n)，空间 O(1)。
 
@@ -214,6 +226,10 @@ for (int up = 0; up < n; up++) {
 
 `sum` 在换上边的时候清空，`pre` 和 `l` 在换下边的时候重新开始。
 
+### 为什么是对的
+
+任何一个矩形，都有一个上边、一个下边。上边和下边的每一种搭配都试过了，每一种里，又找到了最好的左右两边，所以最大的矩形一定被比较过。
+
 **复杂度**：时间 O(n²m)，空间 O(m)。
 
 **现在去写**：[力扣 面试题 17.24](https://leetcode.cn/problems/max-submatrix-lcci/)，对照 [03_max_submatrix.cpp](03_max_submatrix.cpp)。
@@ -225,6 +241,10 @@ for (int up = 0; up < n; up++) {
 **题目**：找出连续的、非空的一段，**乘起来**最大。
 
 比如 `2 3 -2 4 -1`，全部乘起来是 48，最大。
+
+### 笨办法
+
+每个开头、每个结尾都试一遍，边走边乘。长度最大 2 万，有 2 亿段，也能过，但是可以快很多。
 
 ### 照搬第 1 题，行不行
 
@@ -267,6 +287,10 @@ for (int i = 1; i < (int)nums.size(); i++) {
 
 `a` 和 `b` 要**先算好**。如果先改了 hi，再用 hi 去算 lo，用的就是新的了。
 
+### 为什么只留两头就够了
+
+以第 i 个结尾的一段，去掉 x 以后，剩下的乘积一定在 lo 和 hi 之间。乘上 x，中间的数乘出来还是在中间，最大的和最小的，只会从两头来。所以别的都不用记。
+
 ### 为什么用 double
 
 力扣的题面说，任何一段的乘积都不超过 int，照这样说，用 int 就够了。但是原库的作者提到，力扣后来增加了会让 int 溢出的数据。
@@ -286,6 +310,10 @@ double 能放下很大的数，只是超过大约 9 × 10¹⁵ 以后，后面�
 **题目**：一排房子，每个里面有一些钱，不能偷**相邻**的两个，最多能偷多少？也就是选一些数，不能选相邻的，加起来最大。都不是负数。
 
 比如 `2 7 9 3 1`，选 2、9、1，答案是 12。
+
+### 笨办法
+
+每个房子偷或者不偷，全部试一遍。100 个房子，就有 2¹⁰⁰ 种。
 
 ### 容易想错的地方
 
@@ -331,6 +359,10 @@ return b;
 
 一开始都是 0，表示前面什么都没有。这样，只有 1 个、2 个数的时候，也不用单独写。
 
+### 为什么是对的
+
+前 i 个里的任何一种选法，要么没有选第 i 个，要么选了。选了的话，第 i - 1 个一定没有选，剩下的都在前 i - 2 个里。两种都取了最好的，所以不会漏。
+
 ### 两种定义，怎么选
 
 | | 必须以第 i 个结尾 | 前 i 个里随便选 |
@@ -350,6 +382,12 @@ return b;
 **题目**：和上一题一样，但是房子围成一圈，第一个和最后一个也算相邻。
 
 比如 `1 2 3 1`，选 1 和 3，答案是 4。
+
+### 笨办法
+
+直接照搬上一题，行不行？不行。比如 `2 3 2`，上一题的做法会选两头的 2，得到 4，但是围成一圈，两头是相邻的，正确的答案是 3。
+
+每种选法都试一遍，还是 2ⁿ 种，太多。
 
 ### 关键想法：从第 0 个断开
 
@@ -381,6 +419,10 @@ return max(best(nums, 1, n - 1), nums[0] + best(nums, 2, n - 2));
 
 **围成一圈的题，常用的办法就是断开，变成一排，再分情况。** 第 2 题也是这样。
 
+### 为什么是对的
+
+第 0 个只有选和不选两种，合起来就是全部。不管哪一种，第 0 个定下来以后，剩下的都是一排，两头不再相邻，所以可以放心用上一题的做法。
+
 **复杂度**：时间 O(n)，空间 O(1)。
 
 **现在去写**：[力扣 213](https://leetcode.cn/problems/house-robber-ii/)，对照 [06_house_robber_2.cpp](06_house_robber_2.cpp)。
@@ -393,15 +435,30 @@ return max(best(nums, 1, n - 1), nums[0] + best(nums, 2, n - 2));
 
 比如 `2 3 5 9`，k = 2：选 2 和 5，最大的是 5。其他的选法，最大的都是 9。答案是 5。
 
+### 笨办法
+
+limit 从小到大，一个一个试，看能不能选够 k 个。数最大是 10⁹，每试一次要看 10 万个数，最多要 100 万亿次。
+
 ### 关键想法：二分答案
 
 看到"最大的最小"，就想到[二分答案](../36_binary_search_answer/README.md)。
 
 换一个问法：**规定只能选不超过 limit 的数，不能相邻，最多能选几个？** limit 越大，能选的越多。找最小的、能选够 k 个的 limit，就是答案。
 
-剩下的就是怎么检查。
+### 核心代码：二分
 
-### 办法 1：动态规划
+```cpp
+while (l < r) {
+    int mid = l + (r - l) / 2;
+    if (most(nums, mid) >= k) r = mid;
+    else l = mid + 1;
+}
+return l;
+```
+
+`l` 从最小的数开始，`r` 从最大的数开始。剩下的就是 `most` 怎么写：不超过 limit 的，最多能选几个。
+
+### 核心代码：检查的办法 1，动态规划
 
 和打家劫舍完全一样，只是每个数变成了：不超过 limit 的是 1，超过的是 0。
 
@@ -417,11 +474,20 @@ int most(vector<int>& nums, int limit) {
 }
 ```
 
-### 办法 2：能选就选
+### 核心代码：检查的办法 2，能选就选
 
 因为每个数都一样，都是 1，所以可以更简单：从左往右，**能选就选，选了就跳过下一个**。
 
-为什么是对的？看第一个能选的数 p。任何一种选法，它选的第一个，要么就是 p，要么在 p 的右边。把它换成 p，离后面的更远，不会相邻，个数也没有变。所以选 p 不会吃亏。后面的也一样。
+```cpp
+int most2(vector<int>& nums, int limit) {
+    int cnt = 0;
+    for (int i = 0; i < (int)nums.size(); i++)
+        if (nums[i] <= limit) cnt++, i++;
+    return cnt;
+}
+```
+
+为什么可以能选就选？看第一个能选的数 p。任何一种选法，它选的第一个，要么就是 p，要么在 p 的右边。把它换成 p，离后面的更远，不会相邻，个数也没有变。所以选 p 不会吃亏。后面的也一样。
 
 上一题不能这样做，因为每个数不一样大，换了以后可能会变少。
 
@@ -436,6 +502,10 @@ int most(vector<int>& nums, int limit) {
 | 4 | 5 | 4 | 2 3 | 1 | 不够，l = 5 |
 
 答案是 5。
+
+### 为什么是对的
+
+limit 变大，能选的数只会多，不会少，所以最多能选的个数也不会变少。从小到大看，前面一段都不够，后面一段都够，可以二分。找到的是最小的够的 limit：再小 1 就不够了，说明等于 limit 的那个数一定被选了，所以它就是最大的那个。
 
 **复杂度**：时间 O(n log V)，V 是最大的数，大约 30 × 10 万 = 300 万；空间 O(1)。
 
@@ -515,6 +585,10 @@ for (int i = k; i + k < c; i++) {
 
 `c` 是一共有几个开头，等于 n - k + 1。
 
+### 为什么是对的
+
+任何一种选法，都有一个中间的段。中间的定了以后，左边选哪个，和右边选哪个互相不影响，各自选最大的，加起来就是最大的。中间的每一种都试过了，所以不会漏。
+
 **复杂度**：时间 O(n)，空间 O(n)。
 
 **现在去写**：[力扣 689](https://leetcode.cn/problems/maximum-sum-of-3-non-overlapping-subarrays/)，对照 [08_three_subarrays.cpp](08_three_subarrays.cpp)。
@@ -585,6 +659,10 @@ cout << max(ans, best) << "\n";
 - 顺序很重要：**先用 best，再把第 i 个加进 best**。反过来，左右两边都用了第 i 个
 - 最后还要和 `best` 比一次，也就是只选一段。全是负数的时候，拼上另一段反而更小
 
+### 为什么是对的
+
+两段不重叠，右边的那段总有一个开头 i，左边的那段整个都在 i 的左边。每个 i 都试过，两边又各自取了最大的，所以最好的两段一定被比较过。
+
 **复杂度**：时间 O(n)，空间 O(n)。
 
 **现在去写**：这道题没有地方提交。写完以后，用 [03 章](../03_simple_sort/README.md)的对数器，和笨办法比较。对照 [09_reverse_once.cpp](09_reverse_once.cpp)。
@@ -597,7 +675,11 @@ cout << max(ans, best) << "\n";
 
 比如 `3 -5 2 1 -4 -1 6`：把 `-5` 变成 0，把 `-4 -1` 变成 0，剩下 3 + 2 + 1 + 6 = 12。
 
-### 先看只有一张
+### 笨办法
+
+每张卷轴盖哪一段，都试一遍。1000 个数里，一段就有 50 万种，两张卷轴要乘起来，是 2500 亿种。
+
+### 关键想法 1：先看只有一张
 
 **`best[i]`：前 i 个数，最多用一张卷轴，加起来最大是多少。**
 
@@ -608,13 +690,7 @@ cout << max(ans, best) << "\n";
 
 第二种，前缀如果正好是全部 i 个，就是没有用卷轴，也包括在里面了。
 
-```cpp
-sum += a[i - 1];
-maxSum = max(maxSum, sum);
-best[i] = max(best[i - 1] + a[i - 1], maxSum);
-```
-
-### 再看两张：分成左右两边
+### 关键想法 2：再看两张，分成左右两边
 
 两张卷轴不重叠（重叠了也不会更好），总能找到一个地方分开，左边用一张，右边用一张：
 
@@ -635,6 +711,35 @@ best[i] = max(best[i - 1] + a[i - 1], maxSum);
 | 加起来 | 9 | 9 | **12** | **12** | **12** | 9 | 9 | 9 |
 
 看第 5 个数 -4：没有盖住是 6 - 4 = 2，盖住了，剩下最大的前缀 3，所以是 3。
+
+### 核心代码
+
+先写一张的，算出每个 `best[i]`：
+
+```cpp
+vector<int> best(n + 1);
+int sum = 0, maxSum = 0;
+for (int i = 1; i <= n; i++) {
+    sum += a[i - 1];
+    maxSum = max(maxSum, sum);
+    best[i] = max(best[i - 1] + a[i - 1], maxSum);
+}
+return best;
+```
+
+再正着算一遍，反着算一遍，试每个分界的地方：
+
+```cpp
+vector<int> lft = oneScroll(a);
+reverse(a.begin(), a.end());
+vector<int> rgt = oneScroll(a);
+int ans = INT_MIN;
+for (int i = 0; i <= n; i++) ans = max(ans, lft[i] + rgt[n - i]);
+```
+
+### 为什么是对的
+
+两张卷轴如果盖到了一起，去掉重叠的部分，效果是一样的，所以只看不重叠的就行。不重叠，中间就一定能找到一个分界的地方，左边只有一张，右边也只有一张。每个分界都试过了，所以不会漏。
 
 ### 换个角度
 
@@ -671,8 +776,6 @@ best[i] = max(best[i - 1] + a[i - 1], maxSum);
 - **不选**：还是原来的 `dp[r]`
 - **选**：原来余 r 的，加上 x，变成余 `(r + x) % 7`，和是 `dp[r] + x`
 
-每一种余数，都只留最大的，够吗？够。后面再加什么，余数怎么变，只和现在的余数有关。余数一样的，当然是大的那个好。
-
 ### 走一遍
 
 | 看完 | 余 0 | 余 1 | 余 2 | 余 3 | 余 4 | 余 5 | 余 6 |
@@ -696,6 +799,10 @@ dp = nxt;
 
 - 做不到的，必须写成 -1，不能写 0。写成 0，就是说"余 3，和是 0"，这是不可能的，后面会越加越错
 - 必须另外开一个 `nxt`。余数会转圈，不管按什么顺序，都可能用到刚改过的，把 x 加两次。上一章马的那道题，也是这个原因
+
+### 为什么是对的
+
+后面再加什么数，余数怎么变，只和现在的余数有关，和原来的和是多少没有关系。所以余数一样的两种选法，后面加一样的数，结果的余数也一样，当然是大的那个好。每种余数只留最大的，不会丢掉最好的答案。
 
 **复杂度**：时间 O(7n)，空间 O(7)。
 
@@ -750,6 +857,10 @@ for (int i = 0; i < n; i++) {
 
 窗口是 i - k 到 i，正好 k + 1 个。算完以后，最左边的 i - k 要离开：从和里减掉；如果它就是最小的，也要从队列里拿走。
 
+### 为什么是对的
+
+反过来也做得到：从任何连续的 k + 1 个里删掉一个，剩下的 k 个就连在一起了，正好是一段。所以"连续的 k + 1 个，去掉一个"和题目问的，是完全一样的一堆东西，取最大的就是答案。
+
 **复杂度**：时间 O(n)，空间 O(k)。
 
 **现在去写**：这道题没有地方提交，用对数器检查。对照 [12_delete_one_length_k.cpp](12_delete_one_length_k.cpp)。
@@ -793,39 +904,41 @@ for (int i = 0; i < n; i++) {
 
 ## 十五、练习路线
 
+第一列是**学完第几次以后做**。
+
 **必做**
 
-| 题目 | 练什么 |
-|---|---|
-| [力扣 53 最大子数组和](https://leetcode.cn/problems/maximum-subarray/) | 必须以第 i 个结尾 |
-| [力扣 198 打家劫舍](https://leetcode.cn/problems/house-robber/) | 前 i 个里随便选 |
-| [力扣 918 环形子数组的最大和](https://leetcode.cn/problems/maximum-sum-circular-subarray/) | 总和减去最小的 |
-| [力扣 213 打家劫舍 II](https://leetcode.cn/problems/house-robber-ii/) | 断开，分情况 |
-| [力扣 152 乘积最大子数组](https://leetcode.cn/problems/maximum-product-subarray/) | 最大的、最小的都要留 |
-| [力扣 689 三个无重叠子数组的最大和](https://leetcode.cn/problems/maximum-sum-of-3-non-overlapping-subarrays/) | 定中间，看两边 |
+| 第几次 | 题目 | 练什么 |
+|---|---|---|
+| 1 | [力扣 53 最大子数组和](https://leetcode.cn/problems/maximum-subarray/) | 必须以第 i 个结尾 |
+| 1 | [力扣 918 环形子数组的最大和](https://leetcode.cn/problems/maximum-sum-circular-subarray/) | 总和减去最小的 |
+| 1 | [力扣 152 乘积最大子数组](https://leetcode.cn/problems/maximum-product-subarray/) | 最大的、最小的都要留 |
+| 2 | [力扣 198 打家劫舍](https://leetcode.cn/problems/house-robber/) | 前 i 个里随便选 |
+| 2 | [力扣 213 打家劫舍 II](https://leetcode.cn/problems/house-robber-ii/) | 断开，分情况 |
+| 3 | [力扣 689 三个无重叠子数组的最大和](https://leetcode.cn/problems/maximum-sum-of-3-non-overlapping-subarrays/) | 定中间，看两边 |
 
 **巩固**
 
-| 题目 | 练什么 |
-|---|---|
-| [洛谷 P1115 最大子段和](https://www.luogu.com.cn/problem/P1115) | 自己处理输入输出 |
-| [力扣 1749 任意子数组和的绝对值的最大值](https://leetcode.cn/problems/maximum-absolute-sum-of-any-subarray/) | 最大的和最小的 |
-| [力扣 1567 乘积为正数的最长子数组长度](https://leetcode.cn/problems/maximum-length-of-subarray-with-positive-product/) | 正的、负的都要留 |
-| [力扣 740 删除并获得点数](https://leetcode.cn/problems/delete-and-earn/) | 变成打家劫舍 |
-| [力扣 2560 打家劫舍 IV](https://leetcode.cn/problems/house-robber-iv/) | 二分答案 |
-| [力扣 1262 可被三整除的最大和](https://leetcode.cn/problems/greatest-sum-divisible-by-three/) | 每种余数记最大的 |
-| [力扣 1031 两个无重叠子数组的最大和](https://leetcode.cn/problems/maximum-sum-of-two-non-overlapping-subarrays/) | 左边最好的 + 右边 |
-| [力扣 面试题 17.24 最大子矩阵](https://leetcode.cn/problems/max-submatrix-lcci/) | 先定上下 |
-| [洛谷 P1719 最大加权矩形](https://www.luogu.com.cn/problem/P1719) | 一样，只要输出和 |
+| 第几次 | 题目 | 练什么 |
+|---|---|---|
+| 1 | [洛谷 P1115 最大子段和](https://www.luogu.com.cn/problem/P1115) | 自己处理输入输出 |
+| 1 | [力扣 1749 任意子数组和的绝对值的最大值](https://leetcode.cn/problems/maximum-absolute-sum-of-any-subarray/) | 最大的和最小的 |
+| 1 | [力扣 1567 乘积为正数的最长子数组长度](https://leetcode.cn/problems/maximum-length-of-subarray-with-positive-product/) | 正的、负的都要留 |
+| 1 | [力扣 面试题 17.24 最大子矩阵](https://leetcode.cn/problems/max-submatrix-lcci/) | 先定上下 |
+| 1 | [洛谷 P1719 最大加权矩形](https://www.luogu.com.cn/problem/P1719) | 一样，只要输出和 |
+| 2 | [力扣 740 删除并获得点数](https://leetcode.cn/problems/delete-and-earn/) | 变成打家劫舍 |
+| 2 | [力扣 2560 打家劫舍 IV](https://leetcode.cn/problems/house-robber-iv/) | 二分答案 |
+| 3 | [力扣 1031 两个无重叠子数组的最大和](https://leetcode.cn/problems/maximum-sum-of-two-non-overlapping-subarrays/) | 左边最好的 + 右边 |
+| 4 | [力扣 1262 可被三整除的最大和](https://leetcode.cn/problems/greatest-sum-divisible-by-three/) | 每种余数记最大的 |
 
 **挑战**
 
-| 题目 | 练什么 |
-|---|---|
-| [力扣 1186 删除一次得到子数组最大和](https://leetcode.cn/problems/maximum-subarray-sum-with-one-deletion/) | 删没删过，分开记 |
-| [力扣 1191 K 次串联后最大子数组之和](https://leetcode.cn/problems/k-concatenation-maximum-sum/) | 最多跨过几份 |
-| [洛谷 P2642 最大双子段和](https://www.luogu.com.cn/problem/P2642) | 两段中间至少隔一个 |
-| [洛谷 P1121 环状最大两段子段和](https://www.luogu.com.cn/problem/P1121) | 围成一圈，选两段 |
+| 第几次 | 题目 | 练什么 |
+|---|---|---|
+| 1 | [力扣 1191 K 次串联后最大子数组之和](https://leetcode.cn/problems/k-concatenation-maximum-sum/) | 最多跨过几份 |
+| 3 | [力扣 1186 删除一次得到子数组最大和](https://leetcode.cn/problems/maximum-subarray-sum-with-one-deletion/) | 删没删过，分开记 |
+| 3 | [洛谷 P2642 最大双子段和](https://www.luogu.com.cn/problem/P2642) | 两段中间至少隔一个 |
+| 3 | [洛谷 P1121 环状最大两段子段和](https://www.luogu.com.cn/problem/P1121) | 围成一圈，选两段 |
 
 <details>
 <summary>1749 和 1567 的提示</summary>
