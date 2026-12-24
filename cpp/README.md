@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 43 个知识点，对应 `class001` ~ `class062`。**
+**目前完成了前 46 个知识点，对应 `class001` ~ `class065`。**
 
 ## 目录
 
@@ -54,6 +54,9 @@
 | 41 | [建图和拓扑排序](41_topological_sort/README.md) | class059、class060 | ★★★ |
 | 42 | [最小生成树](42_minimum_spanning_tree/README.md) | class061 | ★★ |
 | 43 | [宽度优先搜索](43_bfs/README.md) | class062 | ★★★ |
+| 44 | [双向广搜和折半搜索](44_meet_in_the_middle/README.md) | class063 | ★★★ |
+| 45 | [Dijkstra 和分层图](45_dijkstra/README.md) | class064 | ★★★ |
+| 46 | [Floyd、Bellman-Ford、SPFA 和 A\*](46_other_shortest_paths/README.md) | class065 | ★★★ |
 
 ## 怎么学
 
@@ -67,7 +70,7 @@
 6. **做练习**：每章最后的"练习路线"，先做"必做"，有余力再做"巩固"和"挑战"。提示是折叠的，想过之后再点开。
 7. **隔几天再写一次**：不看任何资料，能写出来才是真的会了。
 
-一章不用一天学完。第 04、11、12、13、23、24、30、31、34、35、36、37、39、41、43 章比较重要，值得多花时间。第 23 章有 16 道题，开头写了怎么分成四次学。
+一章不用一天学完。第 04、11、12、13、23、24、30、31、34、35、36、37、39、41、43、45 章比较重要，值得多花时间。第 23 章有 16 道题，开头写了怎么分成四次学。
 
 ## 怎么运行
 
@@ -321,5 +324,21 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class062/Code04_MinimumCostToMakeAtLeastOneValidPath | 43_bfs/04_valid_path.cpp |
 | class062/Code05_TrappingRainWaterII | 43_bfs/05_trap_rain_2.cpp |
 | class062/Code06_WordLadderII | 43_bfs/06_word_ladder_2.cpp |
+| class063/Code01_WordLadder | 44_meet_in_the_middle/01_word_ladder.cpp |
+| class063/Code02_SnacksWaysBuyTickets | 44_meet_in_the_middle/02_ticket_plans.cpp |
+| class063/Code03_ClosestSubsequenceSum | 44_meet_in_the_middle/03_closest_sum.cpp |
+| class063/Code04_PartitionMinimizeDifference | 44_meet_in_the_middle/04_split_array.cpp |
+| class064/Code01_DijkstraLeetcode | 45_dijkstra/01_dijkstra.cpp、45_dijkstra/02_dijkstra_indexed_heap.cpp、45_dijkstra/03_network_delay.cpp |
+| class064/Code01_DijkstraLuogu | 45_dijkstra/02_dijkstra_indexed_heap.cpp |
+| class064/Code02_PathWithMinimumEffort | 45_dijkstra/04_min_effort.cpp |
+| class064/Code03_SwimInRisingWater | 45_dijkstra/05_swim.cpp |
+| class064/Code04_ShortestPathToGetAllKeys | 45_dijkstra/06_all_keys.cpp |
+| class064/Code05_VisitCityMinCost | 45_dijkstra/07_electric_car.cpp |
+| class064/Code06_FlightPath1 | 45_dijkstra/08_flight_path.cpp |
+| class064/Code06_FlightPath2 | 45_dijkstra/08_flight_path.cpp |
+| class065/Code01_AStarAlgorithm | 46_other_shortest_paths/04_a_star.cpp |
+| class065/Code02_Floyd | 46_other_shortest_paths/01_floyd.cpp |
+| class065/Code03_BellmanFord | 46_other_shortest_paths/02_cheapest_flights.cpp |
+| class065/Code04_SPFA | 46_other_shortest_paths/03_negative_cycle.cpp |
 
 </details>
