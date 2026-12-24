@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 62 个知识点，对应 `class001` ~ `class096`。**
+**目前完成了前 61 个知识点，对应 `class001` ~ `class096`。**
 
 ## 目录
 
@@ -58,8 +58,7 @@
 | 45 | [Dijkstra 和分层图](45_dijkstra/README.md) | class064 | ★★★ |
 | 46 | [Floyd、Bellman-Ford、SPFA 和 A\*](46_other_shortest_paths/README.md) | class065 | ★★★ |
 | 47 | [从递归到动态规划](47_dp_1d/README.md) | class066 | ★★★ 动态规划从这里开始 |
-| 48 | [二维动态规划](48_dp_2d/README.md) | class067 | ★★★ |
-| 49 | [更多二维动态规划题](49_dp_2d_more/README.md) | class068 | ★★★ |
+| 48 | [二维动态规划](48_dp_2d/README.md) | class067、068 | ★★★ 有 11 道题，分五次学。最长公共子序列、编辑距离是面试常考题 |
 | 50 | [三维动态规划](50_dp_3d/README.md) | class069 | ★★★ |
 | 51 | [子数组最大累加和](51_max_subarray/README.md) | class070 ~ 071 | ★★★ 有 12 道题，分四次学 |
 | 52 | [最长递增子序列](52_lis/README.md) | class072 | ★★ |
@@ -370,12 +369,12 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class067/Code04_LongestPalindromicSubsequence | 48_dp_2d/04_longest_palindrome_subsequence.cpp |
 | class067/Code05_NodenHeightNotLargerThanm | 48_dp_2d/05_count_trees.cpp |
 | class067/Code06_LongestIncreasingPath | 48_dp_2d/06_longest_increasing_path.cpp |
-| class068/Code01_DistinctSubsequences | 49_dp_2d_more/01_distinct_subsequences.cpp |
-| class068/Code02_EditDistance | 49_dp_2d_more/02_edit_distance.cpp |
-| class068/Code03_InterleavingString | 49_dp_2d_more/03_interleaving_string.cpp |
-| class068/Code04_FillCellsUseAllColorsWays | 49_dp_2d_more/04_use_all_colors.cpp |
-| class068/Code04_OnlineJudge | 49_dp_2d_more/04_use_all_colors.cpp |
-| class068/Code05_MinimumDeleteBecomeSubstring | 49_dp_2d_more/05_delete_to_substring.cpp |
+| class068/Code01_DistinctSubsequences | 48_dp_2d/07_distinct_subsequences.cpp |
+| class068/Code02_EditDistance | 48_dp_2d/08_edit_distance.cpp |
+| class068/Code03_InterleavingString | 48_dp_2d/09_interleaving_string.cpp |
+| class068/Code04_FillCellsUseAllColorsWays | 48_dp_2d/10_use_all_colors.cpp |
+| class068/Code04_OnlineJudge | 48_dp_2d/10_use_all_colors.cpp |
+| class068/Code05_MinimumDeleteBecomeSubstring | 48_dp_2d/11_delete_to_substring.cpp |
 | class069/Code01_OnesAndZeroes | 50_dp_3d/01_ones_and_zeroes.cpp |
 | class069/Code02_ProfitableSchemes | 50_dp_3d/02_profitable_schemes.cpp |
 | class069/Code03_KnightProbabilityInChessboard | 50_dp_3d/03_knight_probability.cpp |
