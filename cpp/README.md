@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 65 个知识点，对应 `class001` ~ `class094`。**
+**目前完成了前 66 个知识点，对应 `class001` ~ `class096`。**
 
 ## 目录
 
@@ -75,7 +75,8 @@
 | 62 | [动态规划：看数据量选写法](62_dp_by_data_size/README.md) | class087（088 只有讲义） | ★★ 数太大不能当下标怎么办；最后有整个动态规划的总结 |
 | 63 | [贪心（一）：排序、会议、堆、数学](63_greedy_1/README.md) | class089 ~ 090 | ★★★ 怎么确认贪心是对的；三种会议题；先选上再反悔 |
 | 64 | [贪心（二）：扫一遍、配对、反悔、最窄的区间](64_greedy_2/README.md) | class091 ~ 092 | ★★★ 自己推出按什么排序；不够了再反悔；每次只动最小的 |
-| 65 | [贪心（三）：最远能到哪、过河、先排序再选](65_greedy_3/README.md) | class093 ~ 094 | ★★★ 几步以内最远能到哪；找最堵的地方；先推出顺序再背包 |
+| 65 | [贪心（三）：最远能到哪、过河、先排序再选](65_greedy_3/README.md) | class093 ~ 094 | ★★ 几步以内最远能到哪；找最堵的地方；先推出顺序再背包 |
+| 66 | [博弈：必胜必败、Nim、SG 值](66_game_theory/README.md) | class095 ~ 096 | ★★ 两个人轮流玩，谁会赢；先打表找规律；把大游戏拆成小游戏 |
 
 ## 怎么学
 
@@ -525,5 +526,18 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class094/Code04_MinimumCostToHireWorkers | 65_greedy_3/09_hire_workers.cpp |
 | class094/Code05_CuttingTree | 65_greedy_3/10_cutting_trees.cpp |
 | class094/Code06_CookingPlan | 65_greedy_3/11_cooking_plan.cpp |
+| class095/Code01_BashGame | 66_game_theory/01_bash_game.cpp |
+| class095/Code02_PrimePowerStones | 66_game_theory/02_prime_power_stones.cpp |
+| class095/Code03_NimGame | 66_game_theory/03_nim.cpp |
+| class095/Code04_AntiNimGame | 66_game_theory/04_anti_nim.cpp |
+| class095/Code05_FibonacciGame | 66_game_theory/09_fibonacci_game.cpp |
+| class095/Code06_WythoffGame | 66_game_theory/10_wythoff_game.cpp |
+| class096/Code01_BashGameSG | 66_game_theory/05_two_piles.cpp |
+| class096/Code02_NimGameSG | 66_game_theory/05_two_piles.cpp |
+| class096/Code03_TwoStonesBashGame | 66_game_theory/05_two_piles.cpp |
+| class096/Code04_ThreeStonesPickFibonacci | 66_game_theory/06_three_piles_fibonacci.cpp |
+| class096/Code05_EDGame1 | 66_game_theory/07_ed_game.cpp |
+| class096/Code05_EDGame2 | 66_game_theory/07_ed_game.cpp |
+| class096/Code06_SplitGame | 66_game_theory/08_split_game.cpp |
 
 </details>
