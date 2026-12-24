@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 57 个知识点，对应 `class001` ~ `class079`。**
+**目前完成了前 58 个知识点，对应 `class001` ~ `class081`。**
 
 ## 目录
 
@@ -68,6 +68,7 @@
 | 55 | [多重背包、混合背包](55_knapsack_bounded/README.md) | class075 | ★★★ |
 | 56 | [区间动态规划](56_interval_dp/README.md) | class076 ~ 077 | ★★★ 有 12 道题，分四次学 |
 | 57 | [树形动态规划](57_tree_dp/README.md) | class078 ~ 079 | ★★★ 站在一个节点上，向子树要信息；dfn 序；树上的背包 |
+| 58 | [状态压缩动态规划](58_bitmask_dp/README.md) | class080 ~ 081 | ★★★ 用一个整数表示哪些用过了；n 不超过 20 就想到它 |
 
 ## 怎么学
 
@@ -81,7 +82,7 @@
 6. **做练习**：每章最后的"练习路线"，先做"必做"，有余力再做"巩固"和"挑战"。提示是折叠的，想过之后再点开。
 7. **隔几天再写一次**：不看任何资料，能写出来才是真的会了。
 
-一章不用一天学完。第 04、11、12、13、23、24、30、31、34、35、36、37、39、41、43、45、47、48、51、52、53、54、55、56、57 章比较重要，值得多花时间。第 23 章有 16 道题，开头写了怎么分成四次学。
+一章不用一天学完。第 04、11、12、13、23、24、30、31、34、35、36、37、39、41、43、45、47、48、51、52、53、54、55、56、57、58 章比较重要，值得多花时间。第 23 章有 16 道题，开头写了怎么分成四次学。
 
 ## 怎么运行
 
@@ -437,5 +438,14 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class079/Code04_MinimumScoreAfterRemovals | 57_tree_dp/11_three_components.cpp |
 | class079/Code05_CourseSelection1 | 57_tree_dp/12_course_selection.cpp |
 | class079/Code05_CourseSelection2 | 57_tree_dp/13_course_selection_dfn.cpp |
+| class080/Code01_CanIWin | 58_bitmask_dp/01_can_i_win.cpp |
+| class080/Code02_MatchsticksToSquare | 58_bitmask_dp/02_matchsticks.cpp |
+| class080/Code03_PartitionToKEqualSumSubsets | 58_bitmask_dp/03_partition_k.cpp |
+| class080/Code04_TSP1 | 58_bitmask_dp/04_tsp.cpp |
+| class080/Code04_TSP2 | 58_bitmask_dp/05_tsp_half_memory.cpp |
+| class081/Code01_NumberOfWaysWearDifferentHats | 58_bitmask_dp/06_hats.cpp |
+| class081/Code02_OptimalAccountBalancing | 58_bitmask_dp/07_account_balancing.cpp |
+| class081/Code03_TheNumberOfGoodSubsets | 58_bitmask_dp/08_good_subsets.cpp |
+| class081/Code04_DistributeRepeatingIntegers | 58_bitmask_dp/09_distribute_integers.cpp |
 
 </details>
