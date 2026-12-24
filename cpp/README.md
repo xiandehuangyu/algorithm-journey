@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 62 个知识点，对应 `class001` ~ `class098`。**
+**目前完成了前 63 个知识点，对应 `class001` ~ `class099`。**
 
 ## 目录
 
@@ -73,6 +73,7 @@
 | 60 | [博弈：必胜必败、Nim、SG 值](60_game_theory/README.md) | class095 ~ 096 | ★★ 两个人轮流玩，谁会赢；先打表找规律；把大游戏拆成小游戏 |
 | 61 | [质数](61_primes/README.md) | class097 | ★★★ 试到根号 n；分解质因数；一次筛出几百万个质数；很大的数用 Miller-Rabin |
 | 62 | [快速幂和矩阵快速幂](62_matrix_power/README.md) | class098 | ★★★ n 有 10¹⁸ 也能马上算出第 n 项；把"走一步"写成一张表 |
+| 63 | [逆元、组合数、容斥](63_inverse_and_inclusion_exclusion/README.md) | class099 | ★★★ 要取余的时候怎么做除法；直接数很难，就用总数减 |
 
 ## 怎么学
 
@@ -554,5 +555,11 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class098/Code05_DominoTromino | 62_matrix_power/05_domino_tromino.cpp |
 | class098/Code06_CountVowelsPermutation | 62_matrix_power/06_count_vowels.cpp |
 | class098/Code07_StudentAttendanceRecordII | 62_matrix_power/07_attendance_record.cpp |
+| class099/Code01_InverseSingle | 63_inverse_and_inclusion_exclusion/01_inverse.cpp |
+| class099/Code02_InverseSerial | 63_inverse_and_inclusion_exclusion/02_inverse_1_to_n.cpp |
+| class099/Code03_InverseFactorial | 63_inverse_and_inclusion_exclusion/03_combination.cpp |
+| class099/Code04_NumberOfSubsetGcdK | 63_inverse_and_inclusion_exclusion/06_coprime_subsequences.cpp |
+| class099/Code05_NumberOfBuyWay | 63_inverse_and_inclusion_exclusion/04_coin_shopping.cpp |
+| class099/Code06_NumberOfMusicPlaylists | 63_inverse_and_inclusion_exclusion/05_music_playlists.cpp |
 
 </details>
