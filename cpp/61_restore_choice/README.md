@@ -305,7 +305,7 @@ m = 100，v = 100：
 
 | 题目 | 练什么 |
 |---|---|
-| [洛谷 T386911 最长递增子序列](https://www.luogu.com.cn/problem/T386911) | 字典序最小 |
+| [洛谷 T386911 最长上升子序列输出解](https://www.luogu.com.cn/problem/T386911) | 字典序最小 |
 | [洛谷 P2196 挖地雷](https://www.luogu.com.cn/problem/P2196) | 从后往前填，从前往后走 |
 | [洛谷 P1854 花店橱窗布置](https://www.luogu.com.cn/problem/P1854) | 二维的表，走回去 |
 | [力扣 2901 最长相邻不相等子序列 II](https://leetcode.cn/problems/longest-unequal-adjacent-groups-subsequence-ii/) | 记下前一个是谁 |
