@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 51 个知识点，对应 `class001` ~ `class071`。**
+**目前完成了前 53 个知识点，对应 `class001` ~ `class073`。**
 
 ## 目录
 
@@ -62,6 +62,8 @@
 | 49 | [更多二维动态规划题](49_dp_2d_more/README.md) | class068 | ★★★ |
 | 50 | [三维动态规划](50_dp_3d/README.md) | class069 | ★★★ |
 | 51 | [子数组最大累加和](51_max_subarray/README.md) | class070 ~ 071 | ★★★ 有 12 道题，分四次学 |
+| 52 | [最长递增子序列](52_lis/README.md) | class072 | ★★ |
+| 53 | [01 背包、有依赖的背包](53_knapsack_01/README.md) | class073 | ★★★ 有 7 道题，分三次学 |
 
 ## 怎么学
 
@@ -75,7 +77,7 @@
 6. **做练习**：每章最后的"练习路线"，先做"必做"，有余力再做"巩固"和"挑战"。提示是折叠的，想过之后再点开。
 7. **隔几天再写一次**：不看任何资料，能写出来才是真的会了。
 
-一章不用一天学完。第 04、11、12、13、23、24、30、31、34、35、36、37、39、41、43、45、47、48、51 章比较重要，值得多花时间。第 23 章有 16 道题，开头写了怎么分成四次学。
+一章不用一天学完。第 04、11、12、13、23、24、30、31、34、35、36、37、39、41、43、45、47、48、51、52、53 章比较重要，值得多花时间。第 23 章有 16 道题，开头写了怎么分成四次学。
 
 ## 怎么运行
 
@@ -382,5 +384,17 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class071/Code04_MaximumSum3UnoverlappingSubarrays | 51_max_subarray/08_three_subarrays.cpp |
 | class071/Code05_ReverseArraySubarrayMaxSum | 51_max_subarray/09_reverse_once.cpp |
 | class071/Code06_DeleteOneNumberLengthKMaxSum | 51_max_subarray/12_delete_one_length_k.cpp |
+| class072/Code01_LongestIncreasingSubsequence | 52_lis/01_lis.cpp |
+| class072/Code02_RussianDollEnvelopes | 52_lis/02_russian_dolls.cpp |
+| class072/Code03_MinimumOperationsToMakeArraykIncreasing | 52_lis/03_k_increasing.cpp |
+| class072/Code04_MaximumLengthOfPairChain | 52_lis/04_pair_chain.cpp |
+| class072/Code05_LongestNoDecreaseModifyKSubarray | 52_lis/05_modify_k.cpp |
+| class073/Code01_01Knapsack | 53_knapsack_01/01_knapsack.cpp |
+| class073/Code02_BuyGoodsHaveDiscount | 53_knapsack_01/02_discount_games.cpp |
+| class073/Code03_TargetSum | 53_knapsack_01/03_target_sum.cpp |
+| class073/Code04_LastStoneWeightII | 53_knapsack_01/04_last_stone.cpp |
+| class073/Code05_DependentKnapsack | 53_knapsack_01/05_dependent_knapsack.cpp |
+| class073/Code06_TopKMinimumSubsequenceSum | 53_knapsack_01/06_smallest_k_sums.cpp |
+| class073/Code07_FindKthSum | 53_knapsack_01/07_kth_largest_sum.cpp |
 
 </details>
