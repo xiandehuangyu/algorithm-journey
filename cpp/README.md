@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 55 个知识点，对应 `class001` ~ `class075`。**
+**目前完成了前 56 个知识点，对应 `class001` ~ `class077`。**
 
 ## 目录
 
@@ -66,6 +66,7 @@
 | 53 | [01 背包、有依赖的背包](53_knapsack_01/README.md) | class073 | ★★★ 有 7 道题，分三次学 |
 | 54 | [分组背包、完全背包](54_knapsack_group_unbounded/README.md) | class074 | ★★★ |
 | 55 | [多重背包、混合背包](55_knapsack_bounded/README.md) | class075 | ★★★ |
+| 56 | [区间动态规划](56_interval_dp/README.md) | class076 ~ 077 | ★★★ 有 12 道题，分四次学 |
 
 ## 怎么学
 
@@ -79,7 +80,7 @@
 6. **做练习**：每章最后的"练习路线"，先做"必做"，有余力再做"巩固"和"挑战"。提示是折叠的，想过之后再点开。
 7. **隔几天再写一次**：不看任何资料，能写出来才是真的会了。
 
-一章不用一天学完。第 04、11、12、13、23、24、30、31、34、35、36、37、39、41、43、45、47、48、51、52、53、54、55 章比较重要，值得多花时间。第 23 章有 16 道题，开头写了怎么分成四次学。
+一章不用一天学完。第 04、11、12、13、23、24、30、31、34、35、36、37、39、41、43、45、47、48、51、52、53、54、55、56 章比较重要，值得多花时间。第 23 章有 16 道题，开头写了怎么分成四次学。
 
 ## 怎么运行
 
@@ -409,5 +410,17 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class075/Code03_CherryBlossomViewing | 55_knapsack_bounded/03_cherry_blossom.cpp |
 | class075/Code04_BoundedKnapsackWithMonotonicQueue | 55_knapsack_bounded/04_monotonic_queue.cpp |
 | class075/Code05_MixedKnapsack | 55_knapsack_bounded/05_coins.cpp |
+| class076/Code01_MinimumInsertionToPalindrome | 56_interval_dp/01_palindrome_insert.cpp |
+| class076/Code02_PredictTheWinner | 56_interval_dp/02_predict_winner.cpp |
+| class076/Code03_MinimumScoreTriangulationOfPolygon | 56_interval_dp/04_triangulation.cpp |
+| class076/Code04_MinimumCostToCutAStick | 56_interval_dp/05_cut_stick.cpp |
+| class076/Code05_BurstBalloons | 56_interval_dp/06_burst_balloons.cpp |
+| class076/Code06_BooleanEvaluation | 56_interval_dp/07_boolean_evaluation.cpp |
+| class077/Code01_MinimumInsertionsToMatch | 56_interval_dp/08_brackets.cpp |
+| class077/Code02_Coloring | 56_interval_dp/09_strange_printer.cpp |
+| class077/Code03_HeightAndChoir | 56_interval_dp/03_choir.cpp |
+| class077/Code04_RemoveBoxes | 56_interval_dp/11_remove_boxes.cpp |
+| class077/Code05_MinimumCostToMergeStones | 56_interval_dp/10_merge_stones.cpp |
+| class077/Code06_CountDifferentPalindromicSubsequences | 56_interval_dp/12_distinct_palindromes.cpp |
 
 </details>
