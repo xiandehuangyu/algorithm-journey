@@ -147,7 +147,10 @@ c.size = c.bst ? a.size + b.size + 1 : max(a.size, b.size);
 
 ### 核心代码
 
+最小值、最大值、是不是搜索二叉树，和上一题一样算。不一样的只有两行：
+
 ```cpp
+c.sum = a.sum + b.sum + u->val;
 if (c.bst) ans = max(ans, c.sum);
 ```
 

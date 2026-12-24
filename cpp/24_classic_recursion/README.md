@@ -338,6 +338,10 @@ do {
 
 竞赛里只是想把所有排列都试一遍时，这样写最快。它还会自动跳过重复的排列。
 
+### 为什么是对的
+
+每个位置，都把没有用过的数全部试了一遍，所以每一种排列都会走到。两条不同的路，一定在某个位置放了不同的数，所以不会重复。
+
 **复杂度**：n! 个排列，每个 O(n) 收集，O(n! × n)。
 
 **现在去写**：[力扣 46](https://leetcode.cn/problems/permutations/)、[洛谷 P1706](https://www.luogu.com.cn/problem/P1706)（按字典序，用写法 2），对照 [03_permutations.cpp](03_permutations.cpp)。

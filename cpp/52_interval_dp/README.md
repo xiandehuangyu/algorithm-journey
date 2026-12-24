@@ -139,8 +139,12 @@ else dp[l][r] = min(dp[l + 1][r], dp[l][r - 1]) + 1;
 
 ### 核心代码
 
+只剩一个数的时候，拿走它，就多 `nums[l]` 分：
+
 ```cpp
-dp[l][r] = max(nums[l] - dp[l + 1][r], nums[r] - dp[l][r - 1]);
+dp[l][l] = nums[l];
+for (int r = l + 1; r < n; r++)
+    dp[l][r] = max(nums[l] - dp[l + 1][r], nums[r] - dp[l][r - 1]);
 ```
 
 ### 为什么是对的

@@ -409,7 +409,19 @@ return b;
 
 ### 核心代码
 
-把上一题改成只看 l 到 r 这一段：
+把上一题的循环，改成只从 l 走到 r，写成一个函数 `best(nums, l, r)`：
+
+```cpp
+int a = 0, b = 0;
+for (int i = l; i <= r; i++) {
+    int c = max(b, a + nums[i]);
+    a = b;
+    b = c;
+}
+return b;
+```
+
+然后两种情况，选大的：
 
 ```cpp
 return max(best(nums, 1, n - 1), nums[0] + best(nums, 2, n - 2));
