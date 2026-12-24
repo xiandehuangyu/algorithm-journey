@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 69 个知识点，对应 `class001` ~ `class109`。**
+**目前完成了前 70 个知识点，对应 `class001` ~ `class115`。**
 
 ## 目录
 
@@ -80,6 +80,7 @@
 | 67 | [哈希](67_hash/README.md) | class105 ~ 106 | ★★★ 有 10 道题，分三次学。把一段字符变成一个数，马上看出两段一不一样；哈希表、布隆过滤器、一致性哈希 |
 | 68 | [面试里常聊的题](68_interview_puzzles/README.md) | class107 | ★ 等概率地选；内存放不下怎么办；囚徒问题 |
 | 69 | [树状数组](69_binary_indexed_tree/README.md) | class108 ~ 109 | ★★★ 有 10 道题，分三次学。一边改一边求和；数逆序对 |
+| 70 | [线段树](70_segment_tree/README.md) | class110 ~ 115 | ★★★ 有 31 道题，分九次学。一段一起改，一段一起问；懒更新；扫描线 |
 
 ## 怎么学
 
@@ -93,7 +94,7 @@
 6. **做练习**：每章最后的"练习路线"，先做"必做"，有余力再做"巩固"和"挑战"。提示是折叠的，想过之后再点开。
 7. **隔几天再写一次**：不看任何资料，能写出来才是真的会了。
 
-一章不用一天学完。第 04、11、12、13、23、24、30、31、34、35、36、37、39、41、43、45、46、47、49、50、51、52、53、54、55、56、59、61、62、63、64、67、69 章比较重要，值得多花时间。
+一章不用一天学完。第 04、11、12、13、23、24、30、31、34、35、36、37、39、41、43、45、46、47、49、50、51、52、53、54、55、56、59、61、62、63、64、67、69、70 章比较重要，值得多花时间。
 
 **同一章里的题，也按类型分好了。** 有 5 道题或者更多的章，开头都有一张表，写着分哪几类、每一类有哪几道题，点一下就能跳过去。比如第 51 章背包，分成 01 背包、分组背包、完全背包、多重背包……
 
@@ -616,5 +617,47 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class109/Code03_NumberOfLIS | 69_binary_indexed_tree/08_number_of_lis.cpp |
 | class109/Code04_DifferentColors | 69_binary_indexed_tree/09_different_colors.cpp |
 | class109/Code05_MinimumNumberOfMovesToMakePalindrome | 69_binary_indexed_tree/10_palindrome_moves.cpp |
+| class110/Code01_SegmentTreeAddQuerySum | 70_segment_tree/02_range_add_range_sum.cpp |
+| class110/Code02_SegmentTreeUpdateQuerySum | 70_segment_tree/03_range_set_range_sum.cpp |
+| class110/Code03_SegmentTreeAddQueryMax | 70_segment_tree/04_range_add_range_max.cpp |
+| class110/Code04_SegmentTreeUpdateQueryMax | 70_segment_tree/05_range_set_range_max.cpp |
+| class110/Code05_SegmentTreeUpdateAddQuerySum | 70_segment_tree/06_range_set_add_range_sum.cpp |
+| class110/Code06_SegmentTreeUpdateAddQueryMax | 70_segment_tree/07_range_set_add_range_max.cpp |
+| class110/HowManySpace | 70_segment_tree/32_how_many_space.cpp |
+| class110 的讲义 | 70_segment_tree/01_point_set_range_max.cpp |
+| class111/Code01_FallingSquares | 70_segment_tree/13_falling_squares.cpp |
+| class111/Code02_VasesAndFlowers | 70_segment_tree/20_vases_and_flowers.cpp |
+| class111/Code03_SquareRoot | 70_segment_tree/26_range_square_root.cpp |
+| class111/Code04_QueryModUpdate | 70_segment_tree/27_range_mod.cpp |
+| class111/Code05_Posters1 | 70_segment_tree/14_posters.cpp |
+| class111/Code05_Posters2 | 70_segment_tree/14_posters.cpp |
+| class112/Code01_Switch | 70_segment_tree/08_switch_lights.cpp |
+| class112/Code02_Bombs | 70_segment_tree/09_count_mines.cpp |
+| class112/Code03_BoringSequence | 70_segment_tree/10_add_arithmetic_sequence.cpp |
+| class112/Code04_DoubleString | 70_segment_tree/11_mean_and_variance.cpp |
+| class112/Code04_MeanVariance1 | 70_segment_tree/11_mean_and_variance.cpp |
+| class112/Code04_MeanVariance2 | 70_segment_tree/11_mean_and_variance.cpp |
+| class112/ExtraQuestion | 70_segment_tree/12_color_board.cpp |
+| class113/Code01_SequenceOperation | 70_segment_tree/17_sequence_operations.cpp |
+| class113/Code02_LongestAlternateSubstring | 70_segment_tree/18_alternating_lr.cpp |
+| class113/Code03_TunnelWarfare | 70_segment_tree/19_tunnel_houses.cpp |
+| class113/Code04_Hotel | 70_segment_tree/21_hotel.cpp |
+| class114/Code01_DynamicSegmentTree | 70_segment_tree/15_dynamic_nodes.cpp |
+| class114/Code02_CountIntervals | 70_segment_tree/16_count_intervals.cpp |
+| class114/Code03_SegmentTreeSetminQueryMaxSum1 | 70_segment_tree/28_range_chmin.cpp |
+| class114/Code03_SegmentTreeSetminQueryMaxSum2 | 70_segment_tree/28_range_chmin.cpp |
+| class114/Code04_SegmentTreeAddSetminQueryMaxSum | 70_segment_tree/29_range_add_chmin.cpp |
+| class114/Code05_MaximumMinimumHistory1 | 70_segment_tree/30_history_max.cpp |
+| class114/Code05_MaximumMinimumHistory2 | 70_segment_tree/30_history_max.cpp |
+| class114/Code06_FakestPlayer1 | 70_segment_tree/31_range_chmin_chmax.cpp |
+| class114/Code06_FakestPlayer2 | 70_segment_tree/31_range_chmin_chmax.cpp |
+| class115/Code01_MinimumIntervalQuery1 | 70_segment_tree/22_minimum_interval.cpp |
+| class115/Code01_MinimumIntervalQuery2 | 70_segment_tree/22_minimum_interval.cpp |
+| class115/Code02_SkylineLeetcode1 | 70_segment_tree/23_skyline.cpp |
+| class115/Code02_SkylineLeetcode2 | 70_segment_tree/23_skyline.cpp |
+| class115/Code02_SkylineLuogu | 70_segment_tree/23_skyline.cpp |
+| class115/Code03_AreaSum | 70_segment_tree/24_rectangle_area.cpp |
+| class115/Code04_PerimeterSum1 | 70_segment_tree/25_rectangle_perimeter.cpp |
+| class115/Code04_PerimeterSum2 | 70_segment_tree/25_rectangle_perimeter.cpp |
 
 </details>
