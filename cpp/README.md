@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 64 个知识点，对应 `class001` ~ `class092`。**
+**目前完成了前 65 个知识点，对应 `class001` ~ `class094`。**
 
 ## 目录
 
@@ -75,6 +75,7 @@
 | 62 | [动态规划：看数据量选写法](62_dp_by_data_size/README.md) | class087（088 只有讲义） | ★★ 数太大不能当下标怎么办；最后有整个动态规划的总结 |
 | 63 | [贪心（一）：排序、会议、堆、数学](63_greedy_1/README.md) | class089 ~ 090 | ★★★ 怎么确认贪心是对的；三种会议题；先选上再反悔 |
 | 64 | [贪心（二）：扫一遍、配对、反悔、最窄的区间](64_greedy_2/README.md) | class091 ~ 092 | ★★★ 自己推出按什么排序；不够了再反悔；每次只动最小的 |
+| 65 | [贪心（三）：最远能到哪、过河、先排序再选](65_greedy_3/README.md) | class093 ~ 094 | ★★★ 几步以内最远能到哪；找最堵的地方；先推出顺序再背包 |
 
 ## 怎么学
 
@@ -513,5 +514,16 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class092/Code04_Quiz | 64_greedy_2/08_quiz.cpp |
 | class092/Code05_DivideArrayIncreasingSequences | 64_greedy_2/03_increasing_sequences.cpp |
 | class092/Code06_MinimumNumberRefuelingStops | 64_greedy_2/09_refueling.cpp |
+| class093/Code01_JumpGameII | 65_greedy_3/04_jump_game.cpp |
+| class093/Code02_MinimumTaps | 65_greedy_3/05_water_garden.cpp |
+| class093/Code03_StringTransforms | 65_greedy_3/08_string_transform.cpp |
+| class093/Code04_CrossRiver | 65_greedy_3/06_cross_river.cpp |
+| class093/Code05_SuperWashingMachines | 65_greedy_3/07_washing_machines.cpp |
+| class094/Code01_EliminateMaximumMonsters | 65_greedy_3/01_monsters.cpp |
+| class094/Code02_LargestPalindromicNumber | 65_greedy_3/02_largest_palindrome.cpp |
+| class094/Code03_MaximumAveragePassRatio | 65_greedy_3/03_pass_ratio.cpp |
+| class094/Code04_MinimumCostToHireWorkers | 65_greedy_3/09_hire_workers.cpp |
+| class094/Code05_CuttingTree | 65_greedy_3/10_cutting_trees.cpp |
+| class094/Code06_CookingPlan | 65_greedy_3/11_cooking_plan.cpp |
 
 </details>
