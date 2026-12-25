@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 85 个知识点，对应 `class001` ~ `class135`。**
+**目前完成了前 86 个知识点，对应 `class001` ~ `class137`。**
 
 ## 目录
 
@@ -96,6 +96,7 @@
 | 83 | [动态规划：树状数组和线段树](83_dp_tree_structures/README.md) | class131 | ★★ 比赛会考。只能接在不比它大的数后面，用树状数组；前面每个的值还会变，用线段树 |
 | 84 | [动态规划：先算好再用](84_dp_precompute/README.md) | class132 | ★★ 笔试、比赛会考。最里面那一层循环，问的是一段的和、最大、最小，就先算好，少一层循环 |
 | 85 | [高斯消元](85_gaussian_elimination/README.md) | class133 ~ 135 | ★★ 比赛会考，笔试少见。很多个数不知道，只知道它们怎么加起来，就列成方程组来解。开关、星期几，也是一样的做法 |
+| 86 | [线性基](86_linear_basis/README.md) | class136 ~ 137 | ★★ 比赛会考，笔试少见。随便选几个数，异或起来：一大堆数换成几十个，就能马上说出最大是多少、能得到几种、第 k 小是几 |
 
 ## 怎么学
 
@@ -808,5 +809,17 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class135/Code01_GamblerBo | 85_gaussian_elimination/08_clear_grid.cpp |
 | class135/Code02_WidgetFactory | 85_gaussian_elimination/07_widget_factory.cpp |
 | class135/ShowDetails | 85_gaussian_elimination/07_widget_factory.cpp |
+| class136/Code01_MaximumXor | 86_linear_basis/01_max_xor.cpp |
+| class136/Code02_KthXor | 86_linear_basis/03_kth_xor.cpp |
+| class136/Code02_XOR | 86_linear_basis/03_kth_xor.cpp |
+| class136/Code03_Elements | 86_linear_basis/04_ores.cpp |
+| class136/Code04_Lanterns | 86_linear_basis/02_lanterns.cpp |
+| class136/ShowDetails | 86_linear_basis/01_max_xor.cpp |
+| class137/Code01_BuyEquipment | 86_linear_basis/05_equipment.cpp |
+| class137/Code02_BucketMaximumXor | 86_linear_basis/07_buckets.cpp |
+| class137/Code03_LuckyNumber1 | 86_linear_basis/08_tree_path.cpp |
+| class137/Code03_LuckyNumber2 | 86_linear_basis/08_tree_path.cpp |
+| class137/Code04_MaximumXorOfPath1 | 86_linear_basis/06_max_xor_walk.cpp |
+| class137/Code04_MaximumXorOfPath2 | 86_linear_basis/06_max_xor_walk.cpp |
 
 </details>
