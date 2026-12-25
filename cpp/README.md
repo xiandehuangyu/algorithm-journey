@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 82 个知识点，对应 `class001` ~ `class130`。**
+**目前完成了前 83 个知识点，对应 `class001` ~ `class131`。**
 
 ## 目录
 
@@ -93,6 +93,7 @@
 | 80 | [动态规划：状态怎么定](80_dp_better_state/README.md) | class127 ~ 128 | ★★★ 有 12 道题，分三次学。只记会影响后面的；来回走两趟，看成两个人一起走；下标太大，就压短，或者和答案换过来 |
 | 81 | [动态规划：倍增](81_doubling_dp/README.md) | class129 | ★★★★ |
 | 82 | [动态规划：单调队列和单调栈](82_dp_monotonic/README.md) | class130 | ★★ 笔试、比赛会考。从前面固定的一段里挑最好的，用单调队列；式子里有 i 又有 j，先拆开再用 |
+| 83 | [动态规划：树状数组和线段树](83_dp_tree_structures/README.md) | class131 | ★★ 比赛会考。只能接在不比它大的数后面，用树状数组；前面每个的值还会变，用线段树 |
 
 ## 怎么学
 
@@ -777,5 +778,12 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class130/Code06_SumOfTotalStrength | 82_dp_monotonic/07_wizard_strength.cpp |
 | class130/Code07_MaximumOrderSum | 82_dp_monotonic/08_increasing_sum.cpp |
 | class130/Code08_DeliveringBoxes | 82_dp_monotonic/06_deliver_boxes.cpp |
+| class131/Code01_CountOfRangeSum1 | 83_dp_tree_structures/01_count_range_sum.cpp |
+| class131/Code01_CountOfRangeSum2 | 83_dp_tree_structures/01_count_range_sum.cpp |
+| class131/Code02_MaximumBalancedSubsequence | 83_dp_tree_structures/02_balanced_subsequence.cpp |
+| class131/Code03_CornField | 83_dp_tree_structures/03_corn_field.cpp |
+| class131/Code04_LongestIdealString | 83_dp_tree_structures/04_ideal_subsequence.cpp |
+| class131/Code05_TheBakery | 83_dp_tree_structures/05_bakery.cpp |
+| class131/Code06_StationLocation | 83_dp_tree_structures/06_base_station.cpp |
 
 </details>
