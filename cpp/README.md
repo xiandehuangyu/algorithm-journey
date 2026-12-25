@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 77 个知识点，对应 `class001` ~ `class123`。**
+**目前完成了前 78 个知识点，对应 `class001` ~ `class124`。**
 
 ## 目录
 
@@ -88,6 +88,7 @@
 | 75 | [树的直径](75_tree_diameter/README.md) | class121 | ★★★ 树上最远的两个点，走两遍就能找到；加一条边，让它变长或者变短；在直径上选一段 |
 | 76 | [树上差分](76_tree_difference/README.md) | class122 | ★★★ 很多条路，每个点、每条边被走过几次；每条路只改 4 个地方，最后从下往上加一遍；和树形 dp、二分答案合在一起 |
 | 77 | [换根 dp](77_rerooting/README.md) | class123 | ★★★ 每个点都当一次根，只把树走两遍；答案只差一点、减掉自己这一边、要记第二大 |
+| 78 | [Morris 遍历](78_morris_traversal/README.md) | class124 | ★★ 面试可以聊。不用递归，也不用栈，走完一棵二叉树：借用空着的指针，走完左边就能回来 |
 
 ## 怎么学
 
@@ -726,5 +727,10 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class123/Code05_SumOfNearby2 | 77_rerooting/05_nearby_cows.cpp |
 | class123/Code06_Centroids | 77_rerooting/06_centroids.cpp |
 | class123/Code07_Kamp | 77_rerooting/07_kamp.cpp |
+| class124/Code01_MorrisPreorderInorder | 78_morris_traversal/01_preorder_inorder.cpp |
+| class124/Code02_MorrisPostorder | 78_morris_traversal/02_postorder.cpp |
+| class124/Code03_MorrisCheckBST | 78_morris_traversal/03_validate_bst.cpp |
+| class124/Code04_MorrisMinimumDepth | 78_morris_traversal/04_min_depth.cpp |
+| class124/Code05_MorrisLCS | 78_morris_traversal/05_lowest_common_ancestor.cpp |
 
 </details>

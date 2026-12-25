@@ -321,7 +321,7 @@ while (!st.empty() || cur) {
 
 **`last` 一开始为什么是 root，不是空？** 如果是空的，遇到一个没有右孩子的节点（`cur->right` 也是空），`last == cur->right` 就成立了，程序会误以为"右边处理完了"，跳过左子树。root 不是任何节点的孩子，用它不会误判。
 
-**空间**：O(树的高度)。
+**空间**：O(树的高度)。还有一种走法，连栈也不用，以后在[第 78 章](../78_morris_traversal/README.md)会学到。
 
 **现在去写**：先写先序和中序，再写后序。提交到力扣 [144](https://leetcode.cn/problems/binary-tree-preorder-traversal/)、[94](https://leetcode.cn/problems/binary-tree-inorder-traversal/)、[145](https://leetcode.cn/problems/binary-tree-postorder-traversal/)，对照 [02_traversal_iteration.cpp](02_traversal_iteration.cpp)。
 
