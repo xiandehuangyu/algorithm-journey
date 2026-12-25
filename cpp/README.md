@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 74 个知识点，对应 `class001` ~ `class120`。**
+**目前完成了前 75 个知识点，对应 `class001` ~ `class121`。**
 
 ## 目录
 
@@ -85,6 +85,7 @@
 | 72 | [倍增和 ST 表](72_doubling_and_sparse_table/README.md) | class117 | ★★★ 走 10 亿步，变成走 30 次；数组不会变的时候，看两个数就知道一段里最大的是几 |
 | 73 | [树上倍增和最近公共祖先](73_lowest_common_ancestor/README.md) | class118 ~ 119 | ★★★ 有 8 道题，分三次学。往上跳很多步；两个点往上走，在哪里碰头；从 a 到 b 的一段路，有多长、最小的是几 |
 | 74 | [树的重心](74_tree_centroid/README.md) | class120 | ★★ 拿掉它，剩下的每一块都不超过一半；大家都去那里集合，走的路加起来最少 |
+| 75 | [树的直径](75_tree_diameter/README.md) | class121 | ★★★ 树上最远的两个点，走两遍就能找到；加一条边，让它变长或者变短；在直径上选一段 |
 
 ## 怎么学
 
@@ -98,7 +99,7 @@
 6. **做练习**：每章最后的"练习路线"，先做"必做"，有余力再做"巩固"和"挑战"。提示是折叠的，想过之后再点开。
 7. **隔几天再写一次**：不看任何资料，能写出来才是真的会了。
 
-一章不用一天学完。第 04、11、12、13、23、24、30、31、34、35、36、37、39、41、43、45、46、47、49、50、51、52、53、54、55、56、59、61、62、63、64、67、69、70、72、73 章比较重要，值得多花时间。
+一章不用一天学完。第 04、11、12、13、23、24、30、31、34、35、36、37、39、41、43、45、46、47、49、50、51、52、53、54、55、56、59、61、62、63、64、67、69、70、72、73、75 章比较重要，值得多花时间。
 
 **同一章里的题，也按类型分好了。** 有 5 道题或者更多的章，开头都有一张表，写着分哪几类、每一类有哪几道题，点一下就能跳过去。比如第 51 章背包，分成 01 背包、分组背包、完全背包、多重背包……
 
@@ -694,5 +695,14 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class120/Code03_GreatCowGathering2 | 74_tree_centroid/03_cow_gathering.cpp |
 | class120/Code03_GreatCowGathering2 | 74_tree_centroid/04_cow_gathering_short.cpp |
 | class120/Code04_LinkCutCentroids | 74_tree_centroid/05_only_one_centroid.cpp |
+| class121/Code01_Diameter1 | 75_tree_diameter/01_two_walks.cpp |
+| class121/Code01_Diameter2 | 75_tree_diameter/02_negative_edges.cpp |
+| class121/Code01_Diameter3 | 75_tree_diameter/02_negative_edges.cpp |
+| class121/Code02_DiameterAndCommonEdges1 | 75_tree_diameter/05_common_part.cpp |
+| class121/Code02_DiameterAndCommonEdges2 | 75_tree_diameter/05_common_part.cpp |
+| class121/Code03_BuildPark | 75_tree_diameter/04_build_park.cpp |
+| class121/Code04_Patrol | 75_tree_diameter/03_patrol.cpp |
+| class121/Code05_FireFighting1 | 75_tree_diameter/06_fire_station.cpp |
+| class121/Code05_FireFighting2 | 75_tree_diameter/06_fire_station.cpp |
 
 </details>

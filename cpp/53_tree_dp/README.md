@@ -218,6 +218,8 @@ return max(a, b) + 1;
 
 **现在去写**：[力扣 543](https://leetcode.cn/problems/diameter-of-binary-tree/)，对照 [03_diameter.cpp](03_diameter.cpp)。
 
+孩子不止两个、边有长度的树，也有直径，看[第 75 章](../75_tree_diameter/README.md)。
+
 ---
 
 ## 五、题目 4：分配硬币
