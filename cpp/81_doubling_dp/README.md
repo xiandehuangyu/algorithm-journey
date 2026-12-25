@@ -1,7 +1,7 @@
 # 81 动态规划：倍增
 
 > **对应原库**：`class129`
-> **需要先会**：[72 倍增和 ST 表](../72_doubling_and_sparse_table/README.md)、[55 优化枚举](../55_dp_optimize_enumeration/README.md)（题目 1）、[45 最短路](../45_shortest_path/README.md)（题目 2 的 Floyd）
+> **需要先会**：[72 倍增和 ST 表](../72_doubling_and_sparse_table/README.md)、[55 少试一些](../55_dp_optimize_enumeration/README.md)（题目 1）、[45 最短路](../45_shortest_path/README.md)（题目 2 的 Floyd）
 
 **学完这一章，你应该能：**
 
