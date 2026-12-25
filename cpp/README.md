@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 70 个知识点，对应 `class001` ~ `class115`。**
+**目前完成了前 72 个知识点，对应 `class001` ~ `class117`。**
 
 ## 目录
 
@@ -81,6 +81,8 @@
 | 68 | [面试里常聊的题](68_interview_puzzles/README.md) | class107 | ★ 等概率地选；内存放不下怎么办；囚徒问题 |
 | 69 | [树状数组](69_binary_indexed_tree/README.md) | class108 ~ 109 | ★★★ 有 10 道题，分三次学。一边改一边求和；数逆序对 |
 | 70 | [线段树](70_segment_tree/README.md) | class110 ~ 115 | ★★★ 有 31 道题，分九次学。一段一起改，一段一起问；懒更新；扫描线 |
+| 71 | [摩尔投票](71_moore_voting/README.md) | class116 | ★★ 面试常考。只用两个变量，找出超过一半的数；切成几段分开做，再合起来 |
+| 72 | [倍增和 ST 表](72_doubling_and_sparse_table/README.md) | class117 | ★★★ 走 10 亿步，变成走 30 次；数组不会变的时候，看两个数就知道一段里最大的是几 |
 
 ## 怎么学
 
@@ -94,7 +96,7 @@
 6. **做练习**：每章最后的"练习路线"，先做"必做"，有余力再做"巩固"和"挑战"。提示是折叠的，想过之后再点开。
 7. **隔几天再写一次**：不看任何资料，能写出来才是真的会了。
 
-一章不用一天学完。第 04、11、12、13、23、24、30、31、34、35、36、37、39、41、43、45、46、47、49、50、51、52、53、54、55、56、59、61、62、63、64、67、69、70 章比较重要，值得多花时间。
+一章不用一天学完。第 04、11、12、13、23、24、30、31、34、35、36、37、39、41、43、45、46、47、49、50、51、52、53、54、55、56、59、61、62、63、64、67、69、70、72 章比较重要，值得多花时间。
 
 **同一章里的题，也按类型分好了。** 有 5 道题或者更多的章，开头都有一张表，写着分哪几类、每一类有哪几道题，点一下就能跳过去。比如第 51 章背包，分成 01 背包、分组背包、完全背包、多重背包……
 
@@ -659,5 +661,18 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class115/Code03_AreaSum | 70_segment_tree/24_rectangle_area.cpp |
 | class115/Code04_PerimeterSum1 | 70_segment_tree/25_rectangle_perimeter.cpp |
 | class115/Code04_PerimeterSum2 | 70_segment_tree/25_rectangle_perimeter.cpp |
+| class116/Code01_WaterKing | 71_moore_voting/01_majority_element.cpp |
+| class116/Code04_SplitSameWaterKing | 71_moore_voting/03_split_same_majority.cpp |
+| class116/Code05_MoreThanNK | 71_moore_voting/04_more_than_n_over_k.cpp |
+| class116/Code06_FindSeaKing | 71_moore_voting/06_majority_in_range.cpp |
+| class116 的讲义 | 71_moore_voting/02_face_down_ballots.cpp |
+| class116 的讲义 | 71_moore_voting/05_vote_in_parts.cpp |
+| class117/Code01_FlagPlan | 72_doubling_and_sparse_table/02_flag_plan.cpp |
+| class117/Code02_SparseTableMaximumMinimum | 72_doubling_and_sparse_table/03_range_max_minus_min.cpp |
+| class117/Code03_SparseTableGCD | 72_doubling_and_sparse_table/04_range_gcd.cpp |
+| class117/Code04_FrequentValues1 | 72_doubling_and_sparse_table/05_most_frequent_count.cpp |
+| class117/Code04_FrequentValues2 | 72_doubling_and_sparse_table/05_most_frequent_count.cpp |
+| class117/TwoSmallQuestions | 72_doubling_and_sparse_table/06_two_small_questions.cpp |
+| class117 的讲义 | 72_doubling_and_sparse_table/01_fewest_segments.cpp |
 
 </details>
