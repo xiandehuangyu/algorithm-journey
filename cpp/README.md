@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 79 个知识点，对应 `class001` ~ `class126`。**
+**目前完成了前 80 个知识点，对应 `class001` ~ `class128`。**
 
 ## 目录
 
@@ -90,6 +90,7 @@
 | 77 | [换根 dp](77_rerooting/README.md) | class123 | ★★★ 每个点都当一次根，只把树走两遍；答案只差一点、减掉自己这一边、要记第二大 |
 | 78 | [Morris 遍历](78_morris_traversal/README.md) | class124 | ★★ 面试可以聊。不用递归，也不用栈，走完一棵二叉树：借用空着的指针，走完左边就能回来 |
 | 79 | [轮廓线 dp 和三进制状压](79_broken_profile_dp/README.md) | class125 ~ 126 | ★★ 笔试、比赛会考。表格的列很少，一格一格地填，只记住每一列最近的一格；一格有三四种情况，就用三进制 |
+| 80 | [动态规划：状态怎么定](80_dp_better_state/README.md) | class127 ~ 128 | ★★★ 有 12 道题，分三次学。只记会影响后面的；来回走两趟，看成两个人一起走；下标太大，就压短，或者和答案换过来 |
 
 ## 怎么学
 
@@ -745,5 +746,21 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class126/Code01_GridHappiness | 79_broken_profile_dp/07_grid_happiness.cpp |
 | class126/Code02_GridPainting | 79_broken_profile_dp/05_three_colors.cpp |
 | class126/Code03_TspTwice | 79_broken_profile_dp/08_visit_twice.cpp |
+| class127/Code01_CherryPickup | 80_dp_better_state/08_cherry_pickup.cpp |
+| class127/Code02_FrogToSchool | 80_dp_better_state/09_frog_to_school.cpp |
+| class127/Code03_MultiplyPositiveNegative1 | 80_dp_better_state/01_product_signs.cpp |
+| class127/Code03_MultiplyPositiveNegative2 | 80_dp_better_state/01_product_signs.cpp |
+| class127/Code04_LongestAddNotZero | 80_dp_better_state/02_and_not_zero.cpp |
+| class127/Code05_WaysOfArrangePlates | 80_dp_better_state/03_arrange_plates.cpp |
+| class127/Code06_FrogCrossRiver | 80_dp_better_state/10_cross_river.cpp |
+| class128/Code01_ApplesPlates | 80_dp_better_state/06_apples_and_plates.cpp |
+| class128/Code01_SplitNumber | 80_dp_better_state/07_split_number.cpp |
+| class128/Code02_BestDeploy1 | 80_dp_better_state/04_deploy_machines.cpp |
+| class128/Code02_BestDeploy2 | 80_dp_better_state/04_deploy_machines.cpp |
+| class128/Code03_AddLimitLcs | 80_dp_better_state/11_long_and_short_lcs.cpp |
+| class128/Code04_EggDrop | 80_dp_better_state/12_egg_drop.cpp |
+| class128/Code05_MaximizeMedian1 | 80_dp_better_state/13_average_and_median.cpp |
+| class128/Code05_MaximizeMedian2 | 80_dp_better_state/13_average_and_median.cpp |
+| class128/Code06_MarblesInBags | 80_dp_better_state/05_marbles_in_bags.cpp |
 
 </details>
