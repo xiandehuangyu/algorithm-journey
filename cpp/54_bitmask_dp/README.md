@@ -579,6 +579,7 @@ for (auto& [x, c] : cnt)
 | 两种东西配对，一种很少 | 少的当集合，一个一个看多的 |
 | 数很小，和质因数有关 | 用过的质因数 |
 | 一次可以处理好几个 | 枚举子集，3ⁿ，n 不超过 15 左右 |
+| 一张表格，列很少，每格只和挨着的格子有关 | 把一行当成一个集合，以后在[第 79 章](../79_broken_profile_dp/README.md)学 |
 
 复杂度先算好：2²⁰ × 20 约 2000 万，2²⁰ × 20 × 20 约 4 亿，3¹⁵ 约 1400 万，3²⁰ 约 35 亿。
 
@@ -633,8 +634,6 @@ for (auto& [x, c] : cnt)
 | 1 | [洛谷 P2622 关灯问题 II](https://www.luogu.com.cn/problem/P2622) | 状压 + 广搜 |
 | 1 | [洛谷 P3694 邦邦的大合唱站队](https://www.luogu.com.cn/problem/P3694) | 乐队当集合 |
 | 3 | [力扣 1494 并行课程 II](https://leetcode.cn/problems/parallel-courses-ii/) | 枚举子集 |
-| 3 | [洛谷 P1879 Corn Fields](https://www.luogu.com.cn/problem/P1879) | 一行当一个集合 |
-| 3 | [洛谷 P1896 互不侵犯](https://www.luogu.com.cn/problem/P1896) | 一行当一个集合 |
 
 <details>
 <summary>526、1879 和 1799 的提示</summary>
@@ -682,17 +681,6 @@ P3694：乐队最多 20 个，从左到右，一个乐队一个乐队地排。<c
 <code>dp[s]</code>：学完 s 里的课，最少几个学期。现在能学的，是先修课都在 s 里、自己不在 s 里的课，合起来是 can。
 
 can 不超过 k 门，就全学；超过了，枚举 can 的子集，只看正好 k 门的。只学不到 k 门，不会更好。
-
-</details>
-
-<details>
-<summary>P1879 和 P1896 的提示</summary>
-
-n 看起来是整个棋盘，但是可以<b>一行一行</b>地放，这一行怎么放，只要不和<b>上一行</b>冲突。所以把一行当成一个集合：<code>dp[s]</code> 是这一行放成 s，有几种。
-
-P1879：同一行不能相邻，就是 <code>s & (s << 1)</code> 是 0。不能种的地方不种。和上一行 t 不能上下挨着，就是 <code>s & t</code> 是 0。
-
-P1896：斜着也不行，所以还要 <code>s & (t << 1)</code> 和 <code>s & (t >> 1)</code> 都是 0。多一个参数：一共放了几个。答案用 <code>long long</code>。
 
 </details>
 

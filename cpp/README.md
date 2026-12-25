@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 78 个知识点，对应 `class001` ~ `class124`。**
+**目前完成了前 79 个知识点，对应 `class001` ~ `class126`。**
 
 ## 目录
 
@@ -89,6 +89,7 @@
 | 76 | [树上差分](76_tree_difference/README.md) | class122 | ★★★ 很多条路，每个点、每条边被走过几次；每条路只改 4 个地方，最后从下往上加一遍；和树形 dp、二分答案合在一起 |
 | 77 | [换根 dp](77_rerooting/README.md) | class123 | ★★★ 每个点都当一次根，只把树走两遍；答案只差一点、减掉自己这一边、要记第二大 |
 | 78 | [Morris 遍历](78_morris_traversal/README.md) | class124 | ★★ 面试可以聊。不用递归，也不用栈，走完一棵二叉树：借用空着的指针，走完左边就能回来 |
+| 79 | [轮廓线 dp 和三进制状压](79_broken_profile_dp/README.md) | class125 ~ 126 | ★★ 笔试、比赛会考。表格的列很少，一格一格地填，只记住每一列最近的一格；一格有三四种情况，就用三进制 |
 
 ## 怎么学
 
@@ -732,5 +733,17 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class124/Code03_MorrisCheckBST | 78_morris_traversal/03_validate_bst.cpp |
 | class124/Code04_MorrisMinimumDepth | 78_morris_traversal/04_min_depth.cpp |
 | class124/Code05_MorrisLCS | 78_morris_traversal/05_lowest_common_ancestor.cpp |
+| class125/Code01_CornFields1 | 79_broken_profile_dp/01_corn_fields_by_row.cpp |
+| class125/Code01_CornFields2 | 79_broken_profile_dp/02_corn_fields.cpp |
+| class125/Code01_CornFields3 | 79_broken_profile_dp/02_corn_fields.cpp |
+| class125/Code02_PavingTile1 | 79_broken_profile_dp/03_tiling.cpp |
+| class125/Code02_PavingTile2 | 79_broken_profile_dp/03_tiling.cpp |
+| class125/Code03_AdjacentDifferent1 | 79_broken_profile_dp/06_four_colors.cpp |
+| class125/Code03_AdjacentDifferent2 | 79_broken_profile_dp/06_four_colors.cpp |
+| class125/Code04_KingsFighting1 | 79_broken_profile_dp/04_kings.cpp |
+| class125/Code04_KingsFighting2 | 79_broken_profile_dp/04_kings.cpp |
+| class126/Code01_GridHappiness | 79_broken_profile_dp/07_grid_happiness.cpp |
+| class126/Code02_GridPainting | 79_broken_profile_dp/05_three_colors.cpp |
+| class126/Code03_TspTwice | 79_broken_profile_dp/08_visit_twice.cpp |
 
 </details>
