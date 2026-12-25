@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 90 个知识点，对应 `class001` ~ `class142`。**
+**目前完成了前 91 个知识点，对应 `class001` ~ `class143`。**
 
 ## 目录
 
@@ -101,6 +101,7 @@
 | 88 | [裴蜀定理和扩展欧几里得](88_exgcd/README.md) | class139 ~ 140 | ★★ 比赛会考，笔试少见。几种步子可以往前往后，能走到哪里；ax + by = c 怎么求整数答案，怎么推出所有的；模数不是质数，也能求逆元 |
 | 89 | [中国剩余定理](89_crt/README.md) | class141 | ★★ 比赛会考，笔试少见。一个数除以几个数，分别余几，把这个数求出来。除数互质，一个条件凑一块；不互质，一个一个地合并。要先会第 88 章 |
 | 90 | [差分约束](90_difference_constraints/README.md) | class142 | ★★ 比赛会考，笔试少见。一堆"谁最多比谁大几"，每一句是一条边：有没有矛盾，看负环；最多能差多少，求最短路。要先会第 45 章 |
+| 91 | [同余最短路](91_congruence_shortest_path/README.md) | class143 | ★★ 比赛会考，笔试少见。几种数，每种随便用几个，在 10¹² 以内能凑出几个，最大的凑不出来的是几：按余数分组，每组只记最小的。要先会第 45 章 |
 
 ## 怎么学
 
@@ -858,5 +859,12 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class142/Code04_Measurer1 | 90_difference_constraints/05_measurer.cpp |
 | class142/Code04_Measurer2 | 90_difference_constraints/05_measurer.cpp |
 | class142/Code05_Balance | 90_difference_constraints/04_balance.cpp |
+| class143/Code01_Elevator | 91_congruence_shortest_path/01_elevator.cpp |
+| class143/Code02_CattleFence | 91_congruence_shortest_path/03_cattle_fence.cpp |
+| class143/Code03_SmallMultiple | 91_congruence_shortest_path/04_small_multiple.cpp |
+| class143/Code04_MomoEquation1 | 91_congruence_shortest_path/02_count_sums.cpp |
+| class143/Code04_MomoEquation2 | 91_congruence_shortest_path/02_count_sums.cpp |
+| class143/Code04_MomoEquation3 | 91_congruence_shortest_path/02_count_sums.cpp |
+| class143/Code05_Knapsack | 91_congruence_shortest_path/05_exact_knapsack.cpp |
 
 </details>
