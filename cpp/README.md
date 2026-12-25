@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 83 个知识点，对应 `class001` ~ `class131`。**
+**目前完成了前 84 个知识点，对应 `class001` ~ `class132`。**
 
 ## 目录
 
@@ -94,6 +94,7 @@
 | 81 | [动态规划：倍增](81_doubling_dp/README.md) | class129 | ★★★★ |
 | 82 | [动态规划：单调队列和单调栈](82_dp_monotonic/README.md) | class130 | ★★ 笔试、比赛会考。从前面固定的一段里挑最好的，用单调队列；式子里有 i 又有 j，先拆开再用 |
 | 83 | [动态规划：树状数组和线段树](83_dp_tree_structures/README.md) | class131 | ★★ 比赛会考。只能接在不比它大的数后面，用树状数组；前面每个的值还会变，用线段树 |
+| 84 | [动态规划：先算好再用](84_dp_precompute/README.md) | class132 | ★★ 笔试、比赛会考。最里面那一层循环，问的是一段的和、最大、最小，就先算好，少一层循环 |
 
 ## 怎么学
 
@@ -785,5 +786,13 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class131/Code04_LongestIdealString | 83_dp_tree_structures/04_ideal_subsequence.cpp |
 | class131/Code05_TheBakery | 83_dp_tree_structures/05_bakery.cpp |
 | class131/Code06_StationLocation | 83_dp_tree_structures/06_base_station.cpp |
+| class132/Code01_MeetingRestK | 84_dp_precompute/01_meeting_rest.cpp |
+| class132/Code02_SoldierPosition1 | 84_dp_precompute/02_artillery.cpp |
+| class132/Code02_SoldierPosition2 | 84_dp_precompute/02_artillery.cpp |
+| class132/Code03_WaysOfRevert1 | 84_dp_precompute/03_restore_array.cpp |
+| class132/Code03_WaysOfRevert2 | 84_dp_precompute/03_restore_array.cpp |
+| class132/Code04_PaintHouseIII | 84_dp_precompute/04_paint_house.cpp |
+| class132/Code05_DiggingBricks1 | 84_dp_precompute/05_knock_bricks.cpp |
+| class132/Code05_DiggingBricks2 | 84_dp_precompute/05_knock_bricks.cpp |
 
 </details>

@@ -596,6 +596,7 @@ X Y ? .
 |---|---|
 | 一张表格，有一边很短，每格只和挨着的格子有关 | 轮廓线，短的一边当列 |
 | 还要看左上角 | 多记一个数 |
+| 能打到上面两行 | 一行一行地填，记两行。在[第 84 章](../84_dp_precompute/README.md) |
 | 一共能放几个，有限制 | 多一个参数 |
 | 每格有三种、四种情况 | 三进制、两位二进制 |
 | 每个东西能用两次 | 三进制状压 |
@@ -649,7 +650,6 @@ X Y ? .
 | [力扣 1349 参加考试的最大学生数](https://leetcode.cn/problems/maximum-students-taking-exam/) | 看左上角和右上角，求最多 |
 | [力扣 1659 最大化网格幸福感](https://leetcode.cn/problems/maximize-grid-happiness/) | 挨着的两个人一起算 |
 | [ABC379G Count Grid 3-coloring](https://atcoder.jp/contests/abc379/tasks/abc379_g) | 只存会出现的轮廓线 |
-| [洛谷 P2704 炮兵阵地](https://www.luogu.com.cn/problem/P2704) | 三进制，记最近的两格 |
 | [力扣 2172 数组的最大与和](https://leetcode.cn/problems/maximum-and-sum-of-array/) | 每个篮子最多放两个 |
 
 **挑战**
@@ -676,19 +676,6 @@ X Y ? .
 有的格子已经涂好了，就只能涂那一种。
 
 H × W 不超过 200，短的一边最多 14 列。3 的 14 次方有 478 万，每填一格都从头看一遍，有点慢。可是左右挨着的不能一样，<b>真正会出现的不到 4 万种</b>。用 <code>unordered_map</code>，只存会出现的。
-
-</details>
-
-<details>
-<summary>P2704 的提示</summary>
-
-炮兵能打到左边两格、上面两格，所以每一列要记住最近填的<b>两格</b>。用三进制：
-
-- 最近填的那一格有炮兵，是 2
-- 再上面一格有炮兵，是 1
-- 都没有，是 0
-
-要放炮兵，第 j 位得是 0，第 j - 1 位和第 j - 2 位都不能是 2。放了，第 j 位变成 2；不放，第 j 位减 1，已经是 0 的还是 0。求最多，取最大。
 
 </details>
 

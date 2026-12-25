@@ -665,6 +665,7 @@ ans = max(ans, r - l);
 | 在固定长度的一段里，选最好的 | [单调队列](../38_monotonic_queue/README.md)，在[第 82 章](../82_dp_monotonic/README.md) |
 | 找第一个满足的，而且是从小到大的 | 二分。最多选 k 个的，在[第 81 章](../81_doubling_dp/README.md) |
 | 不是从小到大的 | 看看能不能造一个从小到大的 |
+| 除了自己以外，选最好的 | 从左走一遍，再从右走一遍。在[第 84 章](../84_dp_precompute/README.md) |
 | 有些一定不会比另一些好 | 不试它们 |
 
 ---
