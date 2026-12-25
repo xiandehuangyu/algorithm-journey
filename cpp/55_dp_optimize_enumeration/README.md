@@ -663,7 +663,7 @@ ans = max(ans, r - l);
 | 把连续的一段加起来 | 前缀和 |
 | 把固定长度的一段加起来 | 滑动窗口 |
 | 在固定长度的一段里，选最好的 | [单调队列](../38_monotonic_queue/README.md) |
-| 找第一个满足的，而且是从小到大的 | 二分 |
+| 找第一个满足的，而且是从小到大的 | 二分。最多选 k 个的，在[第 81 章](../81_doubling_dp/README.md) |
 | 不是从小到大的 | 看看能不能造一个从小到大的 |
 | 有些一定不会比另一些好 | 不试它们 |
 
@@ -721,7 +721,6 @@ ans = max(ans, r - l);
 | 1 | [力扣 1937 扣分后的最大得分](https://leetcode.cn/problems/maximum-number-of-points-with-cost/) | 分成左右两边 |
 | 2 | [洛谷 P5662 纪念品](https://www.luogu.com.cn/problem/P5662) | 股票 + 完全背包 |
 | 3 | [力扣 1425 带限制的子序列和](https://leetcode.cn/problems/constrained-subsequence-sum/) | 单调队列 |
-| 3 | [力扣 1751 最多可以参加的会议数目 II](https://leetcode.cn/problems/maximum-number-of-events-that-can-be-attended-ii/) | 二分，最多 k 个 |
 | 3 | [洛谷 P4933 大师](https://www.luogu.com.cn/problem/P4933) | 公差当下标 |
 | 3 | [洛谷 P2511 木棍分割](https://www.luogu.com.cn/problem/P2511) | 二分答案 + 窗口 |
 
@@ -737,13 +736,11 @@ ans = max(ans, r - l);
 </details>
 
 <details>
-<summary>2008、2054 和 1751 的提示</summary>
+<summary>2008 和 2054 的提示</summary>
 
 2008：每个乘客是一份工作，报酬是 <code>end - start + tip</code>，和兼职工作一样。答案用 <code>long long</code>。
 
 2054：按结束时间排好，<code>best[i]</code> 是前 i 个活动里价值最大的一个。对每个活动，二分找在它开始<b>之前</b>就结束的有几个。注意这题刚结束不能马上开始，要找结束时间 < 开始时间的。
-
-1751：和兼职工作一样，多一个参数：最多选几个。<code>dp[i][c]</code> 是前 i 个会议里，最多选 c 个。也是要结束时间 < 开始时间。
 
 </details>
 

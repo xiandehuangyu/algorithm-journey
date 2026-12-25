@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 80 个知识点，对应 `class001` ~ `class128`。**
+**目前完成了前 81 个知识点，对应 `class001` ~ `class129`。**
 
 ## 目录
 
@@ -91,6 +91,7 @@
 | 78 | [Morris 遍历](78_morris_traversal/README.md) | class124 | ★★ 面试可以聊。不用递归，也不用栈，走完一棵二叉树：借用空着的指针，走完左边就能回来 |
 | 79 | [轮廓线 dp 和三进制状压](79_broken_profile_dp/README.md) | class125 ~ 126 | ★★ 笔试、比赛会考。表格的列很少，一格一格地填，只记住每一列最近的一格；一格有三四种情况，就用三进制 |
 | 80 | [动态规划：状态怎么定](80_dp_better_state/README.md) | class127 ~ 128 | ★★★ 有 12 道题，分三次学。只记会影响后面的；来回走两趟，看成两个人一起走；下标太大，就压短，或者和答案换过来 |
+| 81 | [动态规划：倍增](81_doubling_dp/README.md) | class129 | ★★★★ |
 
 ## 怎么学
 
@@ -762,5 +763,10 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class128/Code05_MaximizeMedian1 | 80_dp_better_state/13_average_and_median.cpp |
 | class128/Code05_MaximizeMedian2 | 80_dp_better_state/13_average_and_median.cpp |
 | class128/Code06_MarblesInBags | 80_dp_better_state/05_marbles_in_bags.cpp |
+| class129/Code01_MaximumNumberOfEvents | 81_doubling_dp/01_attend_k_events.cpp |
+| class129/Code02_RanAway | 81_doubling_dp/02_run_to_work.cpp |
+| class129/Code03_CountRepetitions | 81_doubling_dp/03_count_repetitions.cpp |
+| class129/Code04_FindNear | 81_doubling_dp/04_nearest_two.cpp |
+| class129/Code05_RoadTrip | 81_doubling_dp/05_road_trip.cpp |
 
 </details>
