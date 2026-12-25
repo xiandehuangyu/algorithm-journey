@@ -958,6 +958,7 @@ S # . # T
 | 限制最多走几条边 | Bellman-Ford，限制几条就做几轮 | [9](#十一题目-9k-站中转内最便宜的航班bellman-ford) |
 | 有负数的边，或者问有没有负环 | SPFA | [10](#十二题目-10负环spfa) |
 | 走一个圈，边上的平均数最小 | 二分平均数，再看有没有负环 | [87 章](../87_fractional_programming/README.md) |
+| 很多句"谁最多比谁大几"，问有没有矛盾 | 每一句是一条边，看有没有负环 | [90 章](../90_difference_constraints/README.md) |
 
 用分层图之前，先算一下点有多少个。几十万个没问题，几千万个就要想别的办法。
 
@@ -1037,7 +1038,6 @@ S # . # T
 | 4 | [力扣 2642 设计可以求最短路径的图类](https://leetcode.cn/problems/design-graph-with-shortest-path-calculator/) | 加一条边，怎么更新 |
 | 4 | [洛谷 P6175 无向图的最小环问题](https://www.luogu.com.cn/problem/P6175) | 在 Floyd 的过程中找环 |
 | 4 | [力扣 399 除法求值](https://leetcode.cn/problems/evaluate-division/) | 加改成乘 |
-| 5 | [洛谷 P5960 差分约束](https://www.luogu.com.cn/problem/P5960) | 把不等式变成边 |
 
 提示按"第几次"排列，想过之后再点开：
 
@@ -1191,13 +1191,6 @@ Floyd 做完第 k 轮，就是"只在前 k 个点转"的最短路。村庄正好
 <summary>第 5 次：P2850 的提示</summary>
 
 普通的路是双向的，虫洞是单向的，长度是负数。能回到过去，就是有负环。可以从任何一块田出发，所以一开始要把所有的点都放进队列，<code>dist</code> 都是 0。
-
-</details>
-
-<details>
-<summary>第 5 次：P5960 的提示</summary>
-
-不等式是 x<sub>c</sub> - x<sub>c'</sub> ≤ y，移一下，x<sub>c</sub> ≤ x<sub>c'</sub> + y。最短路做完之后，每条从 u 到 v、长 w 的边，都满足 <code>dist[v] &lt;= dist[u] + w</code>，样子一模一样！所以，从 c' 到 c 连一条长 y 的边，求出来的 <code>dist</code> 就是一组答案。有负环，就是没有答案，输出 NO。图可能不连通，所以一开始把所有的点都放进队列，<code>dist</code> 都是 0。
 
 </details>
 
