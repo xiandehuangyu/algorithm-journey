@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 72 个知识点，对应 `class001` ~ `class117`。**
+**目前完成了前 74 个知识点，对应 `class001` ~ `class120`。**
 
 ## 目录
 
@@ -83,6 +83,8 @@
 | 70 | [线段树](70_segment_tree/README.md) | class110 ~ 115 | ★★★ 有 31 道题，分九次学。一段一起改，一段一起问；懒更新；扫描线 |
 | 71 | [摩尔投票](71_moore_voting/README.md) | class116 | ★★ 面试常考。只用两个变量，找出超过一半的数；切成几段分开做，再合起来 |
 | 72 | [倍增和 ST 表](72_doubling_and_sparse_table/README.md) | class117 | ★★★ 走 10 亿步，变成走 30 次；数组不会变的时候，看两个数就知道一段里最大的是几 |
+| 73 | [树上倍增和最近公共祖先](73_lowest_common_ancestor/README.md) | class118 ~ 119 | ★★★ 有 8 道题，分三次学。往上跳很多步；两个点往上走，在哪里碰头；从 a 到 b 的一段路，有多长、最小的是几 |
+| 74 | [树的重心](74_tree_centroid/README.md) | class120 | ★★ 拿掉它，剩下的每一块都不超过一半；大家都去那里集合，走的路加起来最少 |
 
 ## 怎么学
 
@@ -96,7 +98,7 @@
 6. **做练习**：每章最后的"练习路线"，先做"必做"，有余力再做"巩固"和"挑战"。提示是折叠的，想过之后再点开。
 7. **隔几天再写一次**：不看任何资料，能写出来才是真的会了。
 
-一章不用一天学完。第 04、11、12、13、23、24、30、31、34、35、36、37、39、41、43、45、46、47、49、50、51、52、53、54、55、56、59、61、62、63、64、67、69、70、72 章比较重要，值得多花时间。
+一章不用一天学完。第 04、11、12、13、23、24、30、31、34、35、36、37、39、41、43、45、46、47、49、50、51、52、53、54、55、56、59、61、62、63、64、67、69、70、72、73 章比较重要，值得多花时间。
 
 **同一章里的题，也按类型分好了。** 有 5 道题或者更多的章，开头都有一张表，写着分哪几类、每一类有哪几道题，点一下就能跳过去。比如第 51 章背包，分成 01 背包、分组背包、完全背包、多重背包……
 
@@ -674,5 +676,23 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class117/Code04_FrequentValues2 | 72_doubling_and_sparse_table/05_most_frequent_count.cpp |
 | class117/TwoSmallQuestions | 72_doubling_and_sparse_table/06_two_small_questions.cpp |
 | class117 的讲义 | 72_doubling_and_sparse_table/01_fewest_segments.cpp |
+| class118/Code01_KthAncestor | 73_lowest_common_ancestor/01_kth_ancestor.cpp |
+| class118/Code02_Multiply1 | 73_lowest_common_ancestor/03_lca_doubling.cpp |
+| class118/Code02_Multiply2 | 73_lowest_common_ancestor/03_lca_doubling.cpp |
+| class118/Code03_Tarjan1 | 73_lowest_common_ancestor/04_lca_offline.cpp |
+| class118/Code03_Tarjan2 | 73_lowest_common_ancestor/04_lca_offline.cpp |
+| class119/Code01_EmergencyAssembly1 | 73_lowest_common_ancestor/05_three_people.cpp |
+| class119/Code01_EmergencyAssembly2 | 73_lowest_common_ancestor/05_three_people.cpp |
+| class119/Code02_Trucking | 73_lowest_common_ancestor/07_trucking.cpp |
+| class119/Code03_QueryPathMinimumChangesToSame | 73_lowest_common_ancestor/06_same_weight.cpp |
+| class119/Code04_PassingBallMaximizeValue | 73_lowest_common_ancestor/02_pass_ball.cpp |
+| class119/Code05_PathPalindrome | 73_lowest_common_ancestor/08_path_palindrome.cpp |
+| class120/Code01_BalancingAct | 74_tree_centroid/01_balancing_act.cpp |
+| class120/Code02_Godfather | 74_tree_centroid/02_godfather.cpp |
+| class120/Code03_GreatCowGathering1 | 74_tree_centroid/03_cow_gathering.cpp |
+| class120/Code03_GreatCowGathering1 | 74_tree_centroid/04_cow_gathering_short.cpp |
+| class120/Code03_GreatCowGathering2 | 74_tree_centroid/03_cow_gathering.cpp |
+| class120/Code03_GreatCowGathering2 | 74_tree_centroid/04_cow_gathering_short.cpp |
+| class120/Code04_LinkCutCentroids | 74_tree_centroid/05_only_one_centroid.cpp |
 
 </details>
