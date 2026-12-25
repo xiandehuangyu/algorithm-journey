@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 86 个知识点，对应 `class001` ~ `class137`。**
+**目前完成了前 87 个知识点，对应 `class001` ~ `class138`。**
 
 ## 目录
 
@@ -97,6 +97,7 @@
 | 84 | [动态规划：先算好再用](84_dp_precompute/README.md) | class132 | ★★ 笔试、比赛会考。最里面那一层循环，问的是一段的和、最大、最小，就先算好，少一层循环 |
 | 85 | [高斯消元](85_gaussian_elimination/README.md) | class133 ~ 135 | ★★ 比赛会考，笔试少见。很多个数不知道，只知道它们怎么加起来，就列成方程组来解。开关、星期几，也是一样的做法 |
 | 86 | [线性基](86_linear_basis/README.md) | class136 ~ 137 | ★★ 比赛会考，笔试少见。随便选几个数，异或起来：一大堆数换成几十个，就能马上说出最大是多少、能得到几种、第 k 小是几 |
+| 87 | [01 分数规划](87_fractional_programming/README.md) | class138 | ★★ 比赛会考，笔试少见。几个数的和 ÷ 几个数的和，要最大：先猜一个答案，除法就变成了加减，再和背包、最小生成树、负环合在一起 |
 
 ## 怎么学
 
@@ -821,5 +822,15 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class137/Code03_LuckyNumber2 | 86_linear_basis/08_tree_path.cpp |
 | class137/Code04_MaximumXorOfPath1 | 86_linear_basis/06_max_xor_walk.cpp |
 | class137/Code04_MaximumXorOfPath2 | 86_linear_basis/06_max_xor_walk.cpp |
+| class138/Code01_DroppingTests | 87_fractional_programming/01_dropping_tests.cpp |
+| class138/Code02_TalentShow | 87_fractional_programming/02_talent_show.cpp |
+| class138/Code03_DesertKing | 87_fractional_programming/03_desert_king.cpp |
+| class138/Code04_MinimumAverageCircle | 87_fractional_programming/04_min_mean_cycle.cpp |
+| class138/Code05_BestTeam | 87_fractional_programming/05_best_team.cpp |
+| class138/Other1 | 87_fractional_programming/01_dropping_tests.cpp |
+| class138/Other2 | 87_fractional_programming/02_talent_show.cpp |
+| class138/Other3 | 87_fractional_programming/03_desert_king.cpp |
+| class138/Other4 | 87_fractional_programming/04_min_mean_cycle.cpp |
+| class138/Other5 | 87_fractional_programming/05_best_team.cpp |
 
 </details>
