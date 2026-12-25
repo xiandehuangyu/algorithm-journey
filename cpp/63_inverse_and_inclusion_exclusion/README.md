@@ -562,6 +562,7 @@ for (int d = V; d >= 1; d--) {
 |---|---|
 | 答案要取余，式子里有除法 | 乘上逆元 |
 | 选哪几个，不管先后 | 组合数，先算好阶乘和阶乘的逆元 |
+| 组合数，可是模数不是质数 | 杨辉三角，一边加一边取余（[92 章](../92_binomial_theorem/README.md)） |
 | 一样的东西，分给几个人 | 插板法 |
 | 每一个都**至少**出现一次 | 容斥，选几个不许出现 |
 | 每一个都**不能超过**几个 | 容斥，选几个，先拿掉"上限加 1"个 |
@@ -605,7 +606,6 @@ for (int d = V; d >= 1; d--) {
 |---|---|
 | [力扣 62 不同路径](https://leetcode.cn/problems/unique-paths/) | 选哪几步往下走 |
 | [力扣 2514 统计同位异构字符串数目](https://leetcode.cn/problems/count-anagrams/) | 阶乘的逆元 |
-| [洛谷 P2822 组合数问题](https://www.luogu.com.cn/problem/P2822) | 杨辉三角，加二维前缀和 |
 | [洛谷 P5431 【模板】模意义下的乘法逆元 2](https://www.luogu.com.cn/problem/P5431) | 只求一次逆元 |
 | [力扣 2929 给小朋友们分糖果 II](https://leetcode.cn/problems/distribute-candies-among-children-ii/) | 插板法加容斥 |
 | [洛谷 P1287 盒子与球](https://www.luogu.com.cn/problem/P1287) | 不能有空盒子 |
@@ -629,15 +629,6 @@ for (int d = V; d >= 1; d--) {
 62：一共要走 m + n - 2 步，选哪 m - 1 步往下走，就是 C(m + n - 2, m - 1)。这道题不用取余，用杨辉三角就行。
 
 2514：每个单词分开算，再乘起来。一个单词有 L 个字母，有 L! 种排法；如果一个字母出现了 c 次，这 c 个换来换去都一样，要除以 c!，也就是乘上 c! 的逆元。
-
-</details>
-
-<details>
-<summary>P2822 的提示</summary>
-
-k 可能不是质数，n 只有 2000，所以用杨辉三角，每个数都对 k 取余。余数是 0，就是 k 的倍数，记成 1，不是记成 0。
-
-有 1 万次询问，要用<a href="../33_2d_prefix_and_diff/README.md">二维前缀和</a>。
 
 </details>
 
