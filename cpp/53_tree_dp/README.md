@@ -871,6 +871,7 @@ for (int i = cnt; i >= 2; i--)
 | 从上往下的一段路，和是多少 | 带着前缀和往下走，离开时擦掉 |
 | 去掉一棵子树，问剩下的 | dfn 序，去掉一段 |
 | 选了父亲才能选孩子，选 m 个 | 树上的背包 |
+| 每个点都当一次根，每个的答案都要 | 换根，看[第 77 章](../77_rerooting/README.md) |
 
 ---
 
@@ -929,8 +930,6 @@ for (int i = cnt; i >= 2; i--)
 | 第几次 | 题目 | 练什么 |
 |---|---|---|
 | 2 | [洛谷 P2458 保安站岗](https://www.luogu.com.cn/problem/P2458) | 摄像头，花的钱不一样 |
-| 3 | [力扣 834 树中距离之和](https://leetcode.cn/problems/sum-of-distances-in-tree/) | 换一个头 |
-| 3 | [洛谷 P3478 Station](https://www.luogu.com.cn/problem/P3478) | 换一个头 |
 | 3 | [力扣 2440 创建价值相同的连通块](https://leetcode.cn/problems/create-components-with-same-value/) | 试每一种块数 |
 | 4 | [洛谷 P2015 二叉苹果树](https://www.luogu.com.cn/problem/P2015) | 背包，数在边上 |
 | 4 | [力扣 2458 移除子树后的二叉树高度](https://leetcode.cn/problems/height-of-binary-tree-after-subtree-removal-queries/) | dfn 序 |
@@ -962,17 +961,6 @@ P2458：每个<b>点</b>要被看到，花的钱不一样，不能贪心。三�
 P2015：把每条树枝上的苹果，记在它<b>下面</b>的节点上。留 Q 条树枝，就是留 Q + 1 个节点（多出来的是根）。然后和选课一样。
 
 P1273：<code>dp[u][j]</code> 是 u 的子树里，给 j 个用户看，最多赚多少（可能是负的）。合并孩子时，j 不为 0，就要减去这条线的费用。做不到的开始时是很小的负数。最后找最大的 j，让 dp[1][j] 不是负的。
-
-</details>
-
-<details>
-<summary>834 和 P3478 的提示</summary>
-
-先以 0 为头，算出每棵子树有几个节点 <code>sz</code>，和 0 到所有节点的距离之和 <code>ans[0]</code>。
-
-然后把头从 u 换到它的孩子 v：v 的子树里，sz[v] 个节点，都近了 1；其他的 n - sz[v] 个，都远了 1。所以 <code>ans[v] = ans[u] - sz[v] + (n - sz[v])</code>。从上往下再走一遍，就全部算出来了。
-
-P3478 就是找 ans 最大的那个点，要用 <code>long long</code>，n 到 100 万，读入要快。
 
 </details>
 
