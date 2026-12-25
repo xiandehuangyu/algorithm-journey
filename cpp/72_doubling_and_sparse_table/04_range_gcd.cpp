@@ -28,7 +28,8 @@ int main() {
     cin >> n >> m;
     for (int i = 1; i <= n; i++) cin >> g[0][i];
     for (int p = 1; p < H; p++)
-        for (int i = 1; i + (1 << p) - 1 <= n; i++) g[p][i] = gcd(g[p - 1][i], g[p - 1][i + (1 << (p - 1))]);
+        for (int i = 1; i + (1 << p) - 1 <= n; i++)
+            g[p][i] = gcd(g[p - 1][i], g[p - 1][i + (1 << (p - 1))]);
     while (m--) {
         int l, r;
         cin >> l >> r;

@@ -626,8 +626,8 @@ int find(int x) {
 
 ```cpp
         int a = ab[0], b = ab[1], x = lca(a, b), most = 0;
-        for (int w = 1; w <= W; w++)
-            most = max(most, cnt[a][w] + cnt[b][w] - 2 * cnt[x][w]);  // 从根到 x 的一段，两边都算进来了，减 2 次
+        // 从根到 x 的一段，两边都算进来了，减 2 次
+        for (int w = 1; w <= W; w++) most = max(most, cnt[a][w] + cnt[b][w] - 2 * cnt[x][w]);
         // 路上一共有几条边，留下最多的那一种，剩下的都要改
         ans.push_back(dep[a] + dep[b] - 2 * dep[x] - most);
 ```
@@ -854,8 +854,10 @@ int ask(int a, int b) {
 // 从 a 走到 b，读出来的一串的哈希值，后面多补了 dep[f] 个 0。x 是最近公共祖先
 ull go(int a, int b, int x) {
     int f = to[x][0], k = dep[b] - dep[x];
-    ull p1 = (up[a] + P - up[f]) % P;                  // 从 a 往上读到 x。f 再往上的字母都减成了 0，所以后面有 dep[f] 个 0
-    ull p2 = (down[b] + P - mul(down[x], pw[k])) % P;  // 从 x 的下面，往下读到 b，一共 k 个字母
+    // 从 a 往上读到 x。f 再往上的字母都减成了 0，所以后面有 dep[f] 个 0
+    ull p1 = (up[a] + P - up[f]) % P;
+    // 从 x 的下面，往下读到 b，一共 k 个字母
+    ull p2 = (down[b] + P - mul(down[x], pw[k])) % P;
     return (mul(p1, pw[k]) + mul(p2, pw[dep[f]])) % P;
 }
 ```

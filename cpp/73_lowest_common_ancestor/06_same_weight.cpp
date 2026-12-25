@@ -64,8 +64,8 @@ vector<int> minOperationsQueries(int n, vector<vector<int>>& edges, vector<vecto
     vector<int> ans;
     for (auto& ab : queries) {
         int a = ab[0], b = ab[1], x = lca(a, b), most = 0;
-        for (int w = 1; w <= W; w++)
-            most = max(most, cnt[a][w] + cnt[b][w] - 2 * cnt[x][w]);  // 从根到 x 的一段，两边都算进来了，减 2 次
+        // 从根到 x 的一段，两边都算进来了，减 2 次
+        for (int w = 1; w <= W; w++) most = max(most, cnt[a][w] + cnt[b][w] - 2 * cnt[x][w]);
         // 路上一共有几条边，留下最多的那一种，剩下的都要改
         ans.push_back(dep[a] + dep[b] - 2 * dep[x] - most);
     }

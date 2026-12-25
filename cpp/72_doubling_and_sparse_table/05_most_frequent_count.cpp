@@ -35,7 +35,8 @@ int main() {
         }
         for (int i = n; i >= 1; i--) last[i] = i < n && a[i] == a[i + 1] ? last[i + 1] : i;
         for (int p = 1; p < H; p++)
-            for (int i = 1; i + (1 << p) - 1 <= n; i++) mx[p][i] = max(mx[p - 1][i], mx[p - 1][i + (1 << (p - 1))]);
+            for (int i = 1; i + (1 << p) - 1 <= n; i++)
+                mx[p][i] = max(mx[p - 1][i], mx[p - 1][i + (1 << (p - 1))]);
         while (m--) {
             int l, r;
             cin >> l >> r;

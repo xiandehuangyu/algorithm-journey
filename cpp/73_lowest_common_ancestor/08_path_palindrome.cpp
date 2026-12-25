@@ -74,8 +74,10 @@ int lca(int a, int b) {
 // 从 a 走到 b，读出来的一串的哈希值，后面多补了 dep[f] 个 0。x 是最近公共祖先
 ull go(int a, int b, int x) {
     int f = to[x][0], k = dep[b] - dep[x];
-    ull p1 = (up[a] + P - up[f]) % P;                  // 从 a 往上读到 x。f 再往上的字母都减成了 0，所以后面有 dep[f] 个 0
-    ull p2 = (down[b] + P - mul(down[x], pw[k])) % P;  // 从 x 的下面，往下读到 b，一共 k 个字母
+    // 从 a 往上读到 x。f 再往上的字母都减成了 0，所以后面有 dep[f] 个 0
+    ull p1 = (up[a] + P - up[f]) % P;
+    // 从 x 的下面，往下读到 b，一共 k 个字母
+    ull p2 = (down[b] + P - mul(down[x], pw[k])) % P;
     return (mul(p1, pw[k]) + mul(p2, pw[dep[f]])) % P;
 }
 
