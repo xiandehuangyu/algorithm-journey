@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 87 个知识点，对应 `class001` ~ `class138`。**
+**目前完成了前 88 个知识点，对应 `class001` ~ `class140`。**
 
 ## 目录
 
@@ -98,6 +98,7 @@
 | 85 | [高斯消元](85_gaussian_elimination/README.md) | class133 ~ 135 | ★★ 比赛会考，笔试少见。很多个数不知道，只知道它们怎么加起来，就列成方程组来解。开关、星期几，也是一样的做法 |
 | 86 | [线性基](86_linear_basis/README.md) | class136 ~ 137 | ★★ 比赛会考，笔试少见。随便选几个数，异或起来：一大堆数换成几十个，就能马上说出最大是多少、能得到几种、第 k 小是几 |
 | 87 | [01 分数规划](87_fractional_programming/README.md) | class138 | ★★ 比赛会考，笔试少见。几个数的和 ÷ 几个数的和，要最大：先猜一个答案，除法就变成了加减，再和背包、最小生成树、负环合在一起 |
+| 88 | [裴蜀定理和扩展欧几里得](88_exgcd/README.md) | class139 ~ 140 | ★★ 比赛会考，笔试少见。几种步子可以往前往后，能走到哪里；ax + by = c 怎么求整数答案，怎么推出所有的；模数不是质数，也能求逆元 |
 
 ## 怎么学
 
@@ -832,5 +833,17 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class138/Other3 | 87_fractional_programming/03_desert_king.cpp |
 | class138/Other4 | 87_fractional_programming/04_min_mean_cycle.cpp |
 | class138/Other5 | 87_fractional_programming/05_best_team.cpp |
+| class139/Code01_BezoutLemma | 88_exgcd/01_bezout.cpp |
+| class139/Code02_Pagodas | 88_exgcd/02_pagodas.cpp |
+| class139/Code03_UniformGenerator | 88_exgcd/03_uniform_generator.cpp |
+| class139/Code04_CongruenceEquation | 88_exgcd/06_congruence.cpp |
+| class139/Code05_ShuffleCards | 88_exgcd/07_shuffle_cards.cpp |
+| class139/Exgcd | 88_exgcd/06_congruence.cpp |
+| class140/Code01_DiophantineEquation1 | 88_exgcd/08_diophantine.cpp |
+| class140/Code01_DiophantineEquation2 | 88_exgcd/08_diophantine.cpp |
+| class140/Code02_FrogsMeeting | 88_exgcd/09_frogs_meeting.cpp |
+| class140/Code03_HowManyPoints | 88_exgcd/04_lattice_points.cpp |
+| class140/Code04_Area | 88_exgcd/05_area.cpp |
+| class140/Code05_LargestUnattainable | 88_exgcd/10_largest_unattainable.cpp |
 
 </details>
