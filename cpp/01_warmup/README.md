@@ -104,7 +104,7 @@ mt19937 rng(chrono::steady_clock::now().time_since_epoch().count());
 int x = rng() % 6 + 1;   // 1 到 6 的随机数，像掷骰子
 ```
 
-第一行造了一个随机数生成器，用当前时间当"种子"，所以每次运行结果都不同。`rng()` 每调用一次，给出一个很大的随机非负整数，`% 6` 变成 0~5，再加 1 变成 1~6。
+第一行造了一个随机数生成器，用当前时间当"种子"，所以每次运行结果都不同。`rng()` 每调用一次，给出一个很大的随机非负整数，`% 6` 变成 0～5，再加 1 变成 1～6。
 
 ### 位运算写的乘除
 
@@ -174,7 +174,7 @@ long long c = a * b;              // 错！a * b 先按 int 算，已经溢出�
 long long d = (long long)a * b;   // 对。先把一个变成 long long，乘法就按 long long 算
 ```
 
-代码文件：[01_language_conversion.cpp](01_language_conversion.cpp)，是同一套排序代码的 Java → C++ 翻译。**现在不需要看懂排序**，第 11~13 章会讲，只看看写法。
+代码文件：[01_language_conversion.cpp](01_language_conversion.cpp)，是同一套排序代码的 Java → C++ 翻译。**现在不需要看懂排序**，第 11～13 章会讲，只看看写法。
 
 ---
 
