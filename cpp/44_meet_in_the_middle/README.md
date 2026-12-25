@@ -461,6 +461,8 @@ n 最大 46，每半 2²³，大约 800 万。两半都排好序，左边的 s �
 
 前一半所有的按法，用哈希表记住：得到这种状态，最少按几次。后一半每得到一种状态 s，就去查 <code>全亮 ^ s</code>。二进制数超过 32 位，要用 <code>long long</code>。
 
+还有一种完全不同的做法，列成方程组来解，在<a href="../85_gaussian_elimination/README.md">第 85 章</a>题目 6。
+
 </details>
 
 <details>

@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 84 个知识点，对应 `class001` ~ `class132`。**
+**目前完成了前 85 个知识点，对应 `class001` ~ `class135`。**
 
 ## 目录
 
@@ -95,6 +95,7 @@
 | 82 | [动态规划：单调队列和单调栈](82_dp_monotonic/README.md) | class130 | ★★ 笔试、比赛会考。从前面固定的一段里挑最好的，用单调队列；式子里有 i 又有 j，先拆开再用 |
 | 83 | [动态规划：树状数组和线段树](83_dp_tree_structures/README.md) | class131 | ★★ 比赛会考。只能接在不比它大的数后面，用树状数组；前面每个的值还会变，用线段树 |
 | 84 | [动态规划：先算好再用](84_dp_precompute/README.md) | class132 | ★★ 笔试、比赛会考。最里面那一层循环，问的是一段的和、最大、最小，就先算好，少一层循环 |
+| 85 | [高斯消元](85_gaussian_elimination/README.md) | class133 ~ 135 | ★★ 比赛会考，笔试少见。很多个数不知道，只知道它们怎么加起来，就列成方程组来解。开关、星期几，也是一样的做法 |
 
 ## 怎么学
 
@@ -794,5 +795,18 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class132/Code04_PaintHouseIII | 84_dp_precompute/04_paint_house.cpp |
 | class132/Code05_DiggingBricks1 | 84_dp_precompute/05_knock_bricks.cpp |
 | class132/Code05_DiggingBricks2 | 84_dp_precompute/05_knock_bricks.cpp |
+| class133/Code01_GaussAdd | 85_gaussian_elimination/01_gauss.cpp |
+| class133/Code02_GaussAdd | 85_gaussian_elimination/02_no_or_many.cpp |
+| class133/Code03_SphereCenter | 85_gaussian_elimination/03_sphere_center.cpp |
+| class133/Code04_FindMaxWeighing | 85_gaussian_elimination/09_one_wrong_weighing.cpp |
+| class133/Code04_FindMaxWeighing2 | 85_gaussian_elimination/09_one_wrong_weighing.cpp |
+| class133/ShowDetails | 85_gaussian_elimination/02_no_or_many.cpp |
+| class134/Code01_GaussEor | 85_gaussian_elimination/05_square_product.cpp |
+| class134/Code02_MinimumOperations | 85_gaussian_elimination/06_light_all.cpp |
+| class134/Code03_AlienInsectLegs | 85_gaussian_elimination/04_alien_insects.cpp |
+| class134/ShowDetails | 85_gaussian_elimination/05_square_product.cpp |
+| class135/Code01_GamblerBo | 85_gaussian_elimination/08_clear_grid.cpp |
+| class135/Code02_WidgetFactory | 85_gaussian_elimination/07_widget_factory.cpp |
+| class135/ShowDetails | 85_gaussian_elimination/07_widget_factory.cpp |
 
 </details>
