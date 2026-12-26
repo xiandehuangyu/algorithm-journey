@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 93 个知识点，对应 `class001` ~ `class145`。**
+**目前完成了前 94 个知识点，对应 `class001` ~ `class146`。**
 
 ## 目录
 
@@ -104,6 +104,7 @@
 | 91 | [同余最短路](91_congruence_shortest_path/README.md) | class143 | ★★ 比赛会考，笔试少见。几种数，每种随便用几个，在 10¹² 以内能凑出几个，最大的凑不出来的是几：按余数分组，每组只记最小的。要先会第 45 章 |
 | 92 | [二项式定理和杨辉三角](92_binomial_theorem/README.md) | class144 | ★★ 比赛会考，笔试少见。(a + b) 的 n 次方展开以后，前面的数就是组合数。模数不是质数，就用杨辉三角；数组不能变小，就变成分糖。要先会第 63 章 |
 | 93 | [二项式反演](93_binomial_inversion/README.md) | class145 | ★★ 比赛会考，笔试少见。问"正好 k 个"，就先挑 k 个一定满足、别的不管，再用一个公式变回来。要先会第 63、92 章 |
+| 94 | [康托展开、约瑟夫环、完美洗牌](94_cantor_josephus_shuffle/README.md) | class146 | ★★ 比赛会考，笔试少见。排列是第几个，每一位看后面有几个比它小；约瑟夫环从只剩 1 个人倒着推；左右交叉不用另外的数组 |
 
 ## 怎么学
 
@@ -879,5 +880,11 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class145/Code04_NothingFear | 93_binomial_inversion/04_candies_and_pills.cpp |
 | class145/Code05_Game1 | 93_binomial_inversion/05_tree_game.cpp |
 | class145/Code05_Game2 | 93_binomial_inversion/05_tree_game.cpp |
+| class146/Code01_CantorExpansion | 94_cantor_josephus_shuffle/01_permutation_rank.cpp |
+| class146/Code02_InverseCantorExpansion | 94_cantor_josephus_shuffle/02_permutation_add.cpp |
+| class146/Code03_Joseph | 94_cantor_josephus_shuffle/03_josephus.cpp |
+| class146/Code04_JosephFollowUp | 94_cantor_josephus_shuffle/04_josephus_changing.cpp |
+| class146/Code05_PerfectShuffle | 94_cantor_josephus_shuffle/05_perfect_shuffle.cpp |
+| class146/Code06_WiggleSortII | 94_cantor_josephus_shuffle/06_wiggle_sort.cpp |
 
 </details>
