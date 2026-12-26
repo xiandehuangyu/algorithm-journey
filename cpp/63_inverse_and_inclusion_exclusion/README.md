@@ -568,6 +568,7 @@ for (int d = V; d >= 1; d--) {
 | 每一个都**不能超过**几个 | 容斥，选几个，先拿掉"上限加 1"个 |
 | **正好**是 d，而"是 d 的倍数"很容易数 | 从大到小，减掉 2d、3d…… |
 | 要求只有十几条，违反哪几条都容易数 | 容斥，用一个整数表示违反了哪几条 |
+| 正好 k 个满足 | 先挑 k 个一定满足，别的不管，再变回来（[93 章](../93_binomial_inversion/README.md)） |
 
 ---
 
@@ -610,13 +611,11 @@ for (int d = V; d >= 1; d--) {
 | [力扣 2929 给小朋友们分糖果 II](https://leetcode.cn/problems/distribute-candies-among-children-ii/) | 插板法加容斥 |
 | [洛谷 P1287 盒子与球](https://www.luogu.com.cn/problem/P1287) | 不能有空盒子 |
 | [力扣 2930 重新排列后包含指定子字符串的字符串数目](https://leetcode.cn/problems/number-of-strings-which-can-be-rearranged-to-contain-substring/) | 三条要求的容斥 |
-| [洛谷 P4071 排列计数](https://www.luogu.com.cn/problem/P4071) | 组合数加错排 |
 
 **挑战**
 
 | 题目 | 练什么 |
 |---|---|
-| [洛谷 P5505 分特产](https://www.luogu.com.cn/problem/P5505) | 每个人都要有 |
 | [力扣 2954 统计感冒序列的数目](https://leetcode.cn/problems/count-the-number-of-infection-sequences/) | 几段合在一起排顺序 |
 | [力扣 1569 将子数组重新排列得到同一个二叉搜索树的方案数](https://leetcode.cn/problems/number-of-ways-to-reorder-array-to-get-same-bst/) | 左右两边合在一起排顺序 |
 | [力扣 2338 统计理想数组的数目](https://leetcode.cn/problems/count-the-number-of-ideal-arrays/) | 每个质因数分开看 |
@@ -658,24 +657,6 @@ P1287：不管空不空，每个球有 r 种放法，一共 r 的 n 次方。故
 要有至少 1 个 l、1 个 t、2 个 e。三条要求，违反的样子是：没有 l；没有 t；e 只有 0 个或者 1 个。
 
 一共 8 种情况。比如故意违反"没有 l"，每个位置有 25 种字母，就是 25ⁿ。故意违反"e 不够"，是 25ⁿ + n × 25ⁿ⁻¹（没有 e，或者选一个位置放 e）。两条、三条一起违反的，也这样数。
-
-</details>
-
-<details>
-<summary>P4071 的提示</summary>
-
-先选哪 m 个位置是对的，C(n, m) 种。剩下的 n - m 个，全都不能在自己的位置上，这叫错排，记作 D[n - m]。
-
-D[0] = 1，D[1] = 0，D[i] = (i - 1) × (D[i - 1] + D[i - 2])。因为第 i 个数，可以放到前面 i - 1 个位置里的一个，比如 j。如果 j 也正好放到 i，剩下 i - 2 个；如果 j 不放到 i，就相当于 i - 1 个数的错排。
-
-</details>
-
-<details>
-<summary>P5505 的提示</summary>
-
-故意让 i 个人没有拿到，选法是 C(n, i)。剩下 n - i 个人，每一种特产分开分，用插板法，再乘起来。
-
-组合数里最大会用到将近 2000，数组要开够。
 
 </details>
 

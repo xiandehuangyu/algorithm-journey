@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 92 个知识点，对应 `class001` ~ `class144`。**
+**目前完成了前 93 个知识点，对应 `class001` ~ `class145`。**
 
 ## 目录
 
@@ -103,6 +103,7 @@
 | 90 | [差分约束](90_difference_constraints/README.md) | class142 | ★★ 比赛会考，笔试少见。一堆"谁最多比谁大几"，每一句是一条边：有没有矛盾，看负环；最多能差多少，求最短路。要先会第 45 章 |
 | 91 | [同余最短路](91_congruence_shortest_path/README.md) | class143 | ★★ 比赛会考，笔试少见。几种数，每种随便用几个，在 10¹² 以内能凑出几个，最大的凑不出来的是几：按余数分组，每组只记最小的。要先会第 45 章 |
 | 92 | [二项式定理和杨辉三角](92_binomial_theorem/README.md) | class144 | ★★ 比赛会考，笔试少见。(a + b) 的 n 次方展开以后，前面的数就是组合数。模数不是质数，就用杨辉三角；数组不能变小，就变成分糖。要先会第 63 章 |
+| 93 | [二项式反演](93_binomial_inversion/README.md) | class145 | ★★ 比赛会考，笔试少见。问"正好 k 个"，就先挑 k 个一定满足、别的不管，再用一个公式变回来。要先会第 63、92 章 |
 
 ## 怎么学
 
@@ -872,5 +873,11 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class144/Code03_CombinationNumber | 92_binomial_theorem/03_count_multiples.cpp |
 | class144/Code04_SplitWays1 | 92_binomial_theorem/04_monotonic_pairs.cpp |
 | class144/Code04_SplitWays2 | 92_binomial_theorem/04_monotonic_pairs.cpp |
+| class145/Code01_Derangement | 93_binomial_inversion/01_derangement.cpp |
+| class145/Code02_SetCounting | 93_binomial_inversion/03_common_exactly_k.cpp |
+| class145/Code03_DistributeSpecialties | 93_binomial_inversion/02_everyone_gets_one.cpp |
+| class145/Code04_NothingFear | 93_binomial_inversion/04_candies_and_pills.cpp |
+| class145/Code05_Game1 | 93_binomial_inversion/05_tree_game.cpp |
+| class145/Code05_Game2 | 93_binomial_inversion/05_tree_game.cpp |
 
 </details>
