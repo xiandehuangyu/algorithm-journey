@@ -2252,6 +2252,7 @@ for (auto& x : f)
 | 两个和里取小的，让它最大 | 按两个数的差排序，就知道哪个小 | [20](#二十一题目-20知识竞赛) |
 | 一组里，由最大的那个说了算 | 排好序，让每一个轮流当最大的 | [33](#三十四题目-33雇佣-k-名工人) |
 | 又要选，又要定顺序 | 先推出顺序，排好序，再用 01 背包 | [34](#三十五题目-34砍树)、[35](#三十六题目-35烹调方案) |
+| 排队，每个人都知道前面有几个不比自己矮的 | 高的先来，按个数插进去 | [第 96 章题目 3](../96_balanced_tree/README.md#四题目-3按身高排队) |
 
 **要用堆的**
 
@@ -2366,7 +2367,6 @@ for (auto& x : f)
 | 5 | [力扣 846 一手顺子](https://leetcode.cn/problems/hand-of-straights/) | 从最小的开始凑 |
 | 6 | [力扣 462 最小操作次数使数组元素相等 II](https://leetcode.cn/problems/minimum-moves-to-equal-array-elements-ii/) | 都变成中间那个 |
 | 6 | [力扣 870 优势洗牌](https://leetcode.cn/problems/advantage-shuffle/) | 赢不了，就用最差的去换 |
-| 7 | [力扣 406 根据身高重建队列](https://leetcode.cn/problems/queue-reconstruction-by-height/) | 先排高的 |
 | 8 | [洛谷 P12331 最大开支](https://www.luogu.com.cn/problem/P12331) | 多花的越来越少 |
 | 8 | [力扣 2333 最小差值平方和](https://leetcode.cn/problems/minimum-sum-of-squared-difference/) | 每次减最大的 |
 | 9 | [力扣 1792 最大平均通过率](https://leetcode.cn/problems/maximum-average-pass-ratio/) | 提高得越来越少 |
@@ -2485,13 +2485,6 @@ n 有 1000 万，用堆太慢。数的大小不超过 10 万，先用计数排�
 870：nums1 从小到大排好。nums2 从最大的开始看：nums1 里最大的能赢它，就用最大的去赢；赢不了，谁去都是输，就用<b>最小的</b>去输。
 
 P1650：两边都从小到大排好。先看最慢的：田忌最慢的，能赢齐王最慢的，就赢。不能，再看最快的：田忌最快的，能赢齐王最快的，就赢。都不能，就用田忌<b>最慢的</b>，去对齐王<b>最快的</b>（也可能正好打平）。
-
-</details>
-
-<details>
-<summary>第 7 次：406 的提示</summary>
-
-按身高从高到低排，一样高的，k 小的在前面。然后一个一个地插到第 k 个位置。因为后面来的都不比前面的高，插进去也不影响前面的人。
 
 </details>
 
