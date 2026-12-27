@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 96 个知识点，对应 `class001` ~ `class150`。**
+**目前完成了前 96 个知识点，对应 `class001` ~ `class151`。**
 
 ## 目录
 
@@ -106,7 +106,7 @@
 | 93 | [二项式反演](93_binomial_inversion/README.md) | class145 | ★★ 比赛会考，笔试少见。问"正好 k 个"，就先挑 k 个一定满足、别的不管，再用一个公式变回来。要先会第 63、92 章 |
 | 94 | [康托展开、约瑟夫环、完美洗牌](94_cantor_josephus_shuffle/README.md) | class146 | ★★ 比赛会考，笔试少见。排列是第几个，每一位看后面有几个比它小；约瑟夫环从只剩 1 个人倒着推；左右交叉不用另外的数组 |
 | 95 | [卡特兰数](95_catalan/README.md) | class147 | ★★ 比赛会考，笔试少见。数到哪里都不能少、分成左右两边各做各的，答案都是 1、1、2、5、14、42……；看 n 有多大、除以几，选一种算法 |
-| 96 | [平衡树（有序表）](96_balanced_tree/README.md) | class148 ~ 150 | ★★ 比赛会考，笔试少见。一堆数一边加一边删，随时问排第几、第几个是谁；三种不让它变慢的办法：AVL 树转一下，跳表扔硬币定层数，替罪羊树太歪了就重建 |
+| 96 | [平衡树（有序表）](96_balanced_tree/README.md) | class148 ~ 151 | ★★ 比赛会考，笔试少见。一堆数一边加一边删，随时问排第几、第几个是谁；四种不让它变慢的办法：AVL 树、跳表、替罪羊树、Treap；还有笛卡尔树：一排数变成一棵树 |
 
 ## 怎么学
 
@@ -909,5 +909,15 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class150/Code01_ShowDetails | 96_balanced_tree/06_scapegoat_alpha.cpp |
 | class150/Code02_ScapeGoat1 | 96_balanced_tree/05_scapegoat.cpp |
 | class150/Code02_ScapeGoat2 | 96_balanced_tree/05_scapegoat.cpp |
+| class151/Code01_DescartesTree1 | 96_balanced_tree/08_cartesian_tree.cpp |
+| class151/Code01_DescartesTree2 | 96_balanced_tree/08_cartesian_tree.cpp |
+| class151/Code02_Treap1 | 96_balanced_tree/13_treap.cpp |
+| class151/Code02_Treap2 | 96_balanced_tree/13_treap.cpp |
+| class151/Code03_TreeOrder | 96_balanced_tree/09_tree_order.cpp |
+| class151/Code04_CountingProblem | 96_balanced_tree/10_same_max_position.cpp |
+| class151/Code05_Periodni | 96_balanced_tree/12_put_numbers.cpp |
+| class151/Code06_RemovingBlocks | 96_balanced_tree/11_removing_blocks.cpp |
+| class151/FollowUp1 | 96_balanced_tree/14_treap_online.cpp |
+| class151/FollowUp2 | 96_balanced_tree/14_treap_online.cpp |
 
 </details>
