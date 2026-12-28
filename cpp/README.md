@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 101 个知识点，对应 `class001` ~ `class160`。**
+**目前完成了前 102 个知识点，对应 `class001` ~ `class162`。**
 
 ## 目录
 
@@ -112,6 +112,7 @@
 | 99 | [可持久化线段树](99_persistent_segment_tree/README.md) | class157、158 | ★★ 比赛会考，笔试少见。也叫主席树。每改一次，旧的样子都还留着，随时能回去看、接着改；两个版本相减，问一段里第几小、树上一条路的第几小。有 10 道题，分四次学。要先会第 70 章 |
 | 100 | [可持久化前缀树](100_persistent_trie/README.md) | class159 | ★★ 比赛会考，笔试少见。每放一个数，旧的前缀树都还留着；在第 l～r 个数里、树上一条路上、一棵子树里，选一个和 x 异或最大的；还能问第 k 大、前 k 大的和。有 7 道题，分三类。要先会第 30、99 章 |
 | 101 | [树套树](101_tree_in_tree/README.md) | class160 | ★★ 比赛会考，笔试少见。外面一棵树，每一格里再放一棵树，同时管两个条件；数随时会改，也能问第 l～r 个数里第 k 小的；还有带修改的逆序对、树上路径第 k 大。有 7 道题，分四类。要先会第 69、99 章 |
+| 102 | [树链剖分](102_heavy_light/README.md) | class161、162 | ★★ 比赛会考，笔试少见。把一棵树切成很多条链，一条路只剩下很少几段，一边改一边问路上的和、最大的、几段颜色；数写在边上也能做；还有另外两种切法，用来找第 k 个祖先、数每一层有几个点。有 14 道题，分五次学。要先会第 53、70、73 章 |
 
 ## 怎么学
 
@@ -1035,5 +1036,33 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class160/Code06_LineUp2 | 101_tree_in_tree/05_line_up.cpp |
 | class160/Code07_NetworkManagement1 | 101_tree_in_tree/06_network.cpp |
 | class160/Code07_NetworkManagement2 | 101_tree_in_tree/06_network.cpp |
+| class161/Code01_HLD1 | 102_heavy_light/01_path_and_subtree.cpp |
+| class161/Code01_HLD2 | 102_heavy_light/01_path_and_subtree.cpp |
+| class161/Code02_LCA1 | 102_heavy_light/02_lca_by_chains.cpp |
+| class161/Code02_LCA2 | 102_heavy_light/02_lca_by_chains.cpp |
+| class161/Code03_PathMaxAndSum1 | 102_heavy_light/03_tree_statistics.cpp |
+| class161/Code03_PathMaxAndSum2 | 102_heavy_light/03_tree_statistics.cpp |
+| class161/Code04_PackageManager1 | 102_heavy_light/04_package_manager.cpp |
+| class161/Code04_PackageManager2 | 102_heavy_light/04_package_manager.cpp |
+| class161/Code05_Coloring1 | 102_heavy_light/05_coloring.cpp |
+| class161/Code05_Coloring2 | 102_heavy_light/05_coloring.cpp |
+| class161/Code06_Tourism1 | 102_heavy_light/06_gem_trip.cpp |
+| class161/Code06_Tourism2 | 102_heavy_light/06_gem_trip.cpp |
+| class161/Code07_FarAway1 | 102_heavy_light/07_far_away_kingdom.cpp |
+| class161/Code07_FarAway2 | 102_heavy_light/07_far_away_kingdom.cpp |
+| class162/Code01_GrassPlanting1 | 102_heavy_light/08_grass_planting.cpp |
+| class162/Code01_GrassPlanting2 | 102_heavy_light/08_grass_planting.cpp |
+| class162/Code02_NationalTour1 | 102_heavy_light/09_bridges.cpp |
+| class162/Code02_NationalTour2 | 102_heavy_light/09_bridges.cpp |
+| class162/Code03_UnderMoon1 | 102_heavy_light/10_fruit_tree.cpp |
+| class162/Code03_UnderMoon2 | 102_heavy_light/10_fruit_tree.cpp |
+| class162/Code04_TreeKthAncestor1 | 102_heavy_light/11_kth_ancestor.cpp |
+| class162/Code04_TreeKthAncestor2 | 102_heavy_light/11_kth_ancestor.cpp |
+| class162/Code05_Walkthrough1 | 102_heavy_light/12_walkthrough.cpp |
+| class162/Code05_Walkthrough2 | 102_heavy_light/12_walkthrough.cpp |
+| class162/Code06_DominantIndices1 | 102_heavy_light/13_dominant_indices.cpp |
+| class162/Code06_DominantIndices2 | 102_heavy_light/13_dominant_indices.cpp |
+| class162/Code07_HotHotels1 | 102_heavy_light/14_hot_hotels.cpp |
+| class162/Code07_HotHotels2 | 102_heavy_light/14_hot_hotels.cpp |
 
 </details>
