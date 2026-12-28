@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 97 个知识点，对应 `class001` ~ `class155`。**
+**目前完成了前 98 个知识点，对应 `class001` ~ `class156`。**
 
 ## 目录
 
@@ -108,6 +108,7 @@
 | 95 | [卡特兰数](95_catalan/README.md) | class147 | ★★ 比赛会考，笔试少见。数到哪里都不能少、分成左右两边各做各的，答案都是 1、1、2、5、14、42……；看 n 有多大、除以几，选一种算法 |
 | 96 | [平衡树（有序表）](96_balanced_tree/README.md) | class148 ~ 153 | ★★ 比赛会考，笔试少见。一堆数一边加一边删，随时问排第几、第几个是谁；六种不让它变慢的办法，最常用的是 FHQ Treap 和 Splay：还能把一排数插、删、倒过来，问一段的和 |
 | 97 | [左偏树](97_leftist_tree/README.md) | class154、155 | ★★ 比赛会考，笔试少见。两堆合成一堆，只走二三十步；中间的数也能删，一整堆能一起乘，旧的堆还能留着，用来求最小的 k 个和、第 k 短的路。要先会第 13、39 章 |
+| 98 | [带权并查集](98_weighted_union_find/README.md) | class156 | ★★ 比赛会考，面试偶尔也考。不光知道两个在不在一起，还知道差多少：差几米、隔几艘、是几倍、谁吃谁；还能找出哪一句是假话。有 9 道题，分四次学。要先会第 39 章 |
 
 ## 怎么学
 
@@ -972,5 +973,14 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class155/Code04_Blocks2 | 97_leftist_tree/11_blocks.cpp |
 | class155/Code05_KShortestPath1 | 97_leftist_tree/12_k_shortest_path.cpp |
 | class155/Code05_KShortestPath2 | 97_leftist_tree/12_k_shortest_path.cpp |
+| class156/Code01_DerivePartialSums | 98_weighted_union_find/01_partial_sums.cpp |
+| class156/Code02_CunningMerchant | 98_weighted_union_find/02_cunning_merchant.cpp |
+| class156/Code03_WrongAnswers | 98_weighted_union_find/03_wrong_answers.cpp |
+| class156/Code04_LegendOfHeroes | 98_weighted_union_find/04_galaxy_heroes.cpp |
+| class156/Code05_EvaluateDivision | 98_weighted_union_find/05_evaluate_division.cpp |
+| class156/Code06_JudgeFoodChain | 98_weighted_union_find/06_food_chain.cpp |
+| class156/Code07_DetainCriminals | 98_weighted_union_find/07_prisoners.cpp |
+| class156/Code08_Gangster | 98_weighted_union_find/08_gangs.cpp |
+| class156/Code09_ExclusiveOR | 98_weighted_union_find/09_exclusive_or.cpp |
 
 </details>

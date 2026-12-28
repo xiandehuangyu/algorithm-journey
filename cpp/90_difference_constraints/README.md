@@ -593,6 +593,8 @@ s[i] 表示前 i 个月一共赚了多少。从第 s 个月到第 t 个月是 v�
 
 有矛盾，账本就是假的。
 
+这道题里每一句都是"正好"，没有"最多"，用并查集更快，也更好写，在<a href="../98_weighted_union_find/README.md">第 98 章</a>细讲。
+
 </details>
 
 <details>
