@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 98 个知识点，对应 `class001` ~ `class156`。**
+**目前完成了前 99 个知识点，对应 `class001` ~ `class158`。**
 
 ## 目录
 
@@ -109,6 +109,7 @@
 | 96 | [平衡树（有序表）](96_balanced_tree/README.md) | class148 ~ 153 | ★★ 比赛会考，笔试少见。一堆数一边加一边删，随时问排第几、第几个是谁；六种不让它变慢的办法，最常用的是 FHQ Treap 和 Splay：还能把一排数插、删、倒过来，问一段的和 |
 | 97 | [左偏树](97_leftist_tree/README.md) | class154、155 | ★★ 比赛会考，笔试少见。两堆合成一堆，只走二三十步；中间的数也能删，一整堆能一起乘，旧的堆还能留着，用来求最小的 k 个和、第 k 短的路。要先会第 13、39 章 |
 | 98 | [带权并查集](98_weighted_union_find/README.md) | class156 | ★★ 比赛会考，面试偶尔也考。不光知道两个在不在一起，还知道差多少：差几米、隔几艘、是几倍、谁吃谁；还能找出哪一句是假话。有 9 道题，分四次学。要先会第 39 章 |
+| 99 | [可持久化线段树](99_persistent_segment_tree/README.md) | class157、158 | ★★ 比赛会考，笔试少见。也叫主席树。每改一次，旧的样子都还留着，随时能回去看、接着改；两个版本相减，问一段里第几小、树上一条路的第几小。有 10 道题，分四次学。要先会第 70 章 |
 
 ## 怎么学
 
@@ -982,5 +983,25 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class156/Code07_DetainCriminals | 98_weighted_union_find/07_prisoners.cpp |
 | class156/Code08_Gangster | 98_weighted_union_find/08_gangs.cpp |
 | class156/Code09_ExclusiveOR | 98_weighted_union_find/09_exclusive_or.cpp |
+| class157/Code01_PointPersistent1 | 99_persistent_segment_tree/01_persistent_array.cpp |
+| class157/Code01_PointPersistent2 | 99_persistent_segment_tree/01_persistent_array.cpp |
+| class157/Code02_PointPersistent1 | 99_persistent_segment_tree/02_range_kth.cpp |
+| class157/Code02_PointPersistent2 | 99_persistent_segment_tree/02_range_kth.cpp |
+| class157/Code03_RangePersistentClassic1 | 99_persistent_segment_tree/03_to_the_moon.cpp |
+| class157/Code03_RangePersistentClassic2 | 99_persistent_segment_tree/03_to_the_moon.cpp |
+| class157/Code04_TagPermanentization1 | 99_persistent_segment_tree/04_permanent_tag.cpp |
+| class157/Code04_TagPermanentization2 | 99_persistent_segment_tree/04_permanent_tag.cpp |
+| class157/Code05_RangePersistentLessSpace1 | 99_persistent_segment_tree/05_less_space.cpp |
+| class157/Code05_RangePersistentLessSpace2 | 99_persistent_segment_tree/05_less_space.cpp |
+| class158/Code01_FirstTimeSequence1 | 99_persistent_segment_tree/06_first_positions.cpp |
+| class158/Code01_FirstTimeSequence2 | 99_persistent_segment_tree/06_first_positions.cpp |
+| class158/Code02_MissingSmallest1 | 99_persistent_segment_tree/07_missing_smallest.cpp |
+| class158/Code02_MissingSmallest2 | 99_persistent_segment_tree/07_missing_smallest.cpp |
+| class158/Code03_LargestUpMedian1 | 99_persistent_segment_tree/08_largest_median.cpp |
+| class158/Code03_LargestUpMedian2 | 99_persistent_segment_tree/08_largest_median.cpp |
+| class158/Code04_CountOnTree1 | 99_persistent_segment_tree/09_kth_on_path.cpp |
+| class158/Code04_CountOnTree2 | 99_persistent_segment_tree/09_kth_on_path.cpp |
+| class158/Code05_MoreImpressive1 | 99_persistent_segment_tree/10_more_impressive.cpp |
+| class158/Code05_MoreImpressive2 | 99_persistent_segment_tree/10_more_impressive.cpp |
 
 </details>
