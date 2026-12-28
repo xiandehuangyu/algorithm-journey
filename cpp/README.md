@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 100 个知识点，对应 `class001` ~ `class159`。**
+**目前完成了前 101 个知识点，对应 `class001` ~ `class160`。**
 
 ## 目录
 
@@ -111,6 +111,7 @@
 | 98 | [带权并查集](98_weighted_union_find/README.md) | class156 | ★★ 比赛会考，面试偶尔也考。不光知道两个在不在一起，还知道差多少：差几米、隔几艘、是几倍、谁吃谁；还能找出哪一句是假话。有 9 道题，分四次学。要先会第 39 章 |
 | 99 | [可持久化线段树](99_persistent_segment_tree/README.md) | class157、158 | ★★ 比赛会考，笔试少见。也叫主席树。每改一次，旧的样子都还留着，随时能回去看、接着改；两个版本相减，问一段里第几小、树上一条路的第几小。有 10 道题，分四次学。要先会第 70 章 |
 | 100 | [可持久化前缀树](100_persistent_trie/README.md) | class159 | ★★ 比赛会考，笔试少见。每放一个数，旧的前缀树都还留着；在第 l～r 个数里、树上一条路上、一棵子树里，选一个和 x 异或最大的；还能问第 k 大、前 k 大的和。有 7 道题，分三类。要先会第 30、99 章 |
+| 101 | [树套树](101_tree_in_tree/README.md) | class160 | ★★ 比赛会考，笔试少见。外面一棵树，每一格里再放一棵树，同时管两个条件；数随时会改，也能问第 l～r 个数里第 k 小的；还有带修改的逆序对、树上路径第 k 大。有 7 道题，分四类。要先会第 69、99 章 |
 
 ## 怎么学
 
@@ -1020,5 +1021,19 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class159/Code06_XorOperation2 | 100_persistent_trie/06_kth_xor.cpp |
 | class159/Code07_Friends1 | 100_persistent_trie/07_top_xor_sum.cpp |
 | class159/Code07_Friends2 | 100_persistent_trie/07_top_xor_sum.cpp |
+| class160/Code01_SegmentWithSegment1 | 101_tree_in_tree/01_luck_and_love.cpp |
+| class160/Code01_SegmentWithSegment2 | 101_tree_in_tree/01_luck_and_love.cpp |
+| class160/Code02_QueryKthMaximum1 | 101_tree_in_tree/07_kth_largest.cpp |
+| class160/Code02_QueryKthMaximum2 | 101_tree_in_tree/07_kth_largest.cpp |
+| class160/Code03_SegmentWithBalanced1 | 101_tree_in_tree/04_inner_treap.cpp |
+| class160/Code03_SegmentWithBalanced2 | 101_tree_in_tree/04_inner_treap.cpp |
+| class160/Code04_IndexWithSegment1 | 101_tree_in_tree/03_five_operations.cpp |
+| class160/Code04_IndexWithSegment2 | 101_tree_in_tree/03_five_operations.cpp |
+| class160/Code05_DynamicRankings1 | 101_tree_in_tree/02_kth_with_changes.cpp |
+| class160/Code05_DynamicRankings2 | 101_tree_in_tree/02_kth_with_changes.cpp |
+| class160/Code06_LineUp1 | 101_tree_in_tree/05_line_up.cpp |
+| class160/Code06_LineUp2 | 101_tree_in_tree/05_line_up.cpp |
+| class160/Code07_NetworkManagement1 | 101_tree_in_tree/06_network.cpp |
+| class160/Code07_NetworkManagement2 | 101_tree_in_tree/06_network.cpp |
 
 </details>
