@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 99 个知识点，对应 `class001` ~ `class158`。**
+**目前完成了前 100 个知识点，对应 `class001` ~ `class159`。**
 
 ## 目录
 
@@ -110,10 +110,13 @@
 | 97 | [左偏树](97_leftist_tree/README.md) | class154、155 | ★★ 比赛会考，笔试少见。两堆合成一堆，只走二三十步；中间的数也能删，一整堆能一起乘，旧的堆还能留着，用来求最小的 k 个和、第 k 短的路。要先会第 13、39 章 |
 | 98 | [带权并查集](98_weighted_union_find/README.md) | class156 | ★★ 比赛会考，面试偶尔也考。不光知道两个在不在一起，还知道差多少：差几米、隔几艘、是几倍、谁吃谁；还能找出哪一句是假话。有 9 道题，分四次学。要先会第 39 章 |
 | 99 | [可持久化线段树](99_persistent_segment_tree/README.md) | class157、158 | ★★ 比赛会考，笔试少见。也叫主席树。每改一次，旧的样子都还留着，随时能回去看、接着改；两个版本相减，问一段里第几小、树上一条路的第几小。有 10 道题，分四次学。要先会第 70 章 |
+| 100 | [可持久化前缀树](100_persistent_trie/README.md) | class159 | ★★ 比赛会考，笔试少见。每放一个数，旧的前缀树都还留着；在第 l～r 个数里、树上一条路上、一棵子树里，选一个和 x 异或最大的；还能问第 k 大、前 k 大的和。有 7 道题，分三类。要先会第 30、99 章 |
 
 ## 怎么学
 
-按顺序学，后面的章节会用到前面的知识。每道题都这样做：
+按顺序学，后面的章节会用到前面的知识。顺序看上面这张表：文件列表是按文件名排的，第 100 章以后的文件夹，会排到第 10 章旁边。
+
+每道题都这样做：
 
 1. **看讲解**：读这道题的部分，拿纸跟着例子走一遍。
 2. **合上，说思路**：能说出"第一步做什么、第二步做什么、为什么是对的"，才算看懂。说不出来就再看一遍。
@@ -1003,5 +1006,19 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class158/Code04_CountOnTree2 | 99_persistent_segment_tree/09_kth_on_path.cpp |
 | class158/Code05_MoreImpressive1 | 99_persistent_segment_tree/10_more_impressive.cpp |
 | class158/Code05_MoreImpressive2 | 99_persistent_segment_tree/10_more_impressive.cpp |
+| class159/Code01_MaxXor1 | 100_persistent_trie/01_max_xor_sum.cpp |
+| class159/Code01_MaxXor2 | 100_persistent_trie/01_max_xor_sum.cpp |
+| class159/Code02_StringTree1 | 100_persistent_trie/04_string_tree.cpp |
+| class159/Code02_StringTree2 | 100_persistent_trie/04_string_tree.cpp |
+| class159/Code03_PathDfnXor1 | 100_persistent_trie/05_tree_xor.cpp |
+| class159/Code03_PathDfnXor2 | 100_persistent_trie/05_tree_xor.cpp |
+| class159/Code04_Yummy1 | 100_persistent_trie/02_tasty_dish.cpp |
+| class159/Code04_Yummy2 | 100_persistent_trie/02_tasty_dish.cpp |
+| class159/Code05_ALO1 | 100_persistent_trie/03_second_largest.cpp |
+| class159/Code05_ALO2 | 100_persistent_trie/03_second_largest.cpp |
+| class159/Code06_XorOperation1 | 100_persistent_trie/06_kth_xor.cpp |
+| class159/Code06_XorOperation2 | 100_persistent_trie/06_kth_xor.cpp |
+| class159/Code07_Friends1 | 100_persistent_trie/07_top_xor_sum.cpp |
+| class159/Code07_Friends2 | 100_persistent_trie/07_top_xor_sum.cpp |
 
 </details>
