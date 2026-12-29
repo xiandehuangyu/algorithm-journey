@@ -941,7 +941,7 @@ x 是根的时候，f 是 0，在树的外面。`up[0]` 和 `dep[0]` 都是 0，
 | 3 | [洛谷 P8805 [蓝桥杯 2022 国 B] 机房](https://www.luogu.com.cn/problem/P8805) | 数写在点上 |
 | 3 | [力扣 2846 边权重均等查询](https://leetcode.cn/problems/minimum-edge-weight-equilibrium-queries-in-a-tree/) | 26 种，各记一份 |
 | 3 | [牛客 78807 G](https://ac.nowcoder.com/acm/contest/78807/G) | 往上、往下，两种哈希 |
-| 3 | [洛谷 P2245 星际导航](https://www.luogu.com.cn/problem/P2245) | 货车运输反过来 |
+| 3 | [洛谷 AT_abc235_e [ABC235E] MST + 1](https://www.luogu.com.cn/problem/AT_abc235_e) | 最小生成树，路上最大的 |
 
 **挑战**
 
@@ -988,9 +988,13 @@ a 和 b 是同一台的时候，这个式子也对，不用单独判断。
 </details>
 
 <details>
-<summary>P2245 的提示</summary>
+<summary>AT_abc235_e 的提示</summary>
 
-和题目 7 正好反过来。要让最危险的边尽量不危险，所以边从小到大选，做最小生成树。表里记的是路上最大的。
+先不管新边，做一棵最小生成树。边从小到大选，所以和题目 7 反过来，表里记的是<b>路上最大的</b>。
+
+加一条 u 到 v 的新边，它就和树上 u 到 v 的那条路，围成了一个圈。圈上去掉随便哪一条，大家都还是连着的，当然去掉最大的。所以路上最大的要是比 w 还大，就会换成新边，是 Yes；不然就是 No。
+
+u 和 v 一样的时候，新边自己连着自己，没有用，是 No。
 
 </details>
 
