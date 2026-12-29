@@ -29,7 +29,7 @@ vector<vector<int>> getSkyline(vector<vector<int>>& a) {  // 每幢是 {l, r, h}
     size_t j = 0;
     for (int x : xs) {
         for (; j < a.size() && a[j][0] <= x; j++) h.push({a[j][2], a[j][1]});
-        while (!h.empty() && h.top().second <= x) h.pop();  // 问的是 x 右边一点点有多高。正好到 x 结束的，已经不算了
+        while (!h.empty() && h.top().second <= x) h.pop();  // 问的是 x 右边一点点有多高，正好到 x 结束的不算
         int now = h.empty() ? 0 : h.top().first;
         if (ans.empty() || ans.back()[1] != now) ans.push_back({x, now});  // 和刚才不一样高，才是变化
     }

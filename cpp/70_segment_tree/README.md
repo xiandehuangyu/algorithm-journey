@@ -955,7 +955,7 @@ void lazy(int i, int len, double v) {
 ```
 
 ```cpp
-            else cout << max(0.0, square / len - mean * mean) << "\n";  // 方差不会是负的。小数有误差，可能算出 -0.0000，所以和 0 比一下
+            else cout << max(0.0, square / len - mean * mean) << "\n";  // 小数有误差，可能比 0 小一点点
 ```
 
 ### 为什么是对的
@@ -1574,7 +1574,8 @@ n 和操作的次数，最大都是 5 万。
 int query(int i, int l, int r, int x) {
     if (l == r) return pre[i];
     int L = i << 1, R = i << 1 | 1, mid = (l + r) >> 1;
-    // x 在中间那一片里：左边的尾巴，接上右边的开头。左边的尾巴是 mid - suf[L] + 1 到 mid，右边的开头是 mid + 1 到 mid + pre[R]
+    // x 在中间那一片里：左边的尾巴，接上右边的开头
+    // 左边的尾巴是 mid - suf[L] + 1 到 mid，右边的开头是 mid + 1 到 mid + pre[R]
     if (mid - suf[L] < x && x <= mid + pre[R]) return suf[L] + pre[R];
     // 不在中间那一片里，就走不过中间，只在一边找
     if (x <= mid) return query(L, l, mid, x);
@@ -1857,7 +1858,7 @@ n 和 m 最大都是 10 万。
 ```cpp
     for (int x : xs) {
         for (; j < a.size() && a[j][0] <= x; j++) h.push({a[j][2], a[j][1]});
-        while (!h.empty() && h.top().second <= x) h.pop();  // 问的是 x 右边一点点有多高。正好到 x 结束的，已经不算了
+        while (!h.empty() && h.top().second <= x) h.pop();  // 问的是 x 右边一点点有多高，正好到 x 结束的不算
         int now = h.empty() ? 0 : h.top().first;
         if (ans.empty() || ans.back()[1] != now) ans.push_back({x, now});  // 和刚才不一样高，才是变化
     }
@@ -2043,7 +2044,8 @@ n 小于 5000，位置在 -10000 到 10000 之间。
 // 竖线从左走到右，所有竖着的边一共多长。加完一次又全部去掉，线段树最后变回空的，可以接着再用
 int scan(vector<Line>& e) {
     // 同一个位置，先盖上，再拿走。两个长方形正好挨着的时候，中间那条边不算；先拿走再盖上，就会多算两次
-    sort(e.begin(), e.end(), [](const Line& p, const Line& q) { return p.x != q.x ? p.x < q.x : p.v > q.v; });
+    sort(e.begin(), e.end(),
+         [](const Line& p, const Line& q) { return p.x != q.x ? p.x < q.x : p.v > q.v; });
     int ans = 0;
     for (auto& c : e) {
         int before = len[1];
@@ -2674,6 +2676,7 @@ void lazyMin(int i, ll v) {
 | **改和问穿插着来**，问最大的、最长的、有几种；或者一段都改成 v | 线段树 |
 | 很多区间、很多长方形叠在一起 | 扫描线，再配上堆或者线段树 |
 | 动态规划，要从前面挑最好的，每一个的值还会变 | 线段树里放 dp，在[第 83 章](../83_dp_tree_structures/README.md) |
+| 一会儿加、一会儿删，可是加进去容易，拿出来难，比如并查集、背包 | 让线段树来管时间，在[第 106 章](../106_segment_tree_divide_conquer/README.md) |
 
 要用线段树，动手之前先回答四个问题：
 

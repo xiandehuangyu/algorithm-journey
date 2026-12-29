@@ -40,7 +40,8 @@ void add(int i, int l, int r, int x, int y, int v) {
 // 竖线从左走到右，所有竖着的边一共多长。加完一次又全部去掉，线段树最后变回空的，可以接着再用
 int scan(vector<Line>& e) {
     // 同一个位置，先盖上，再拿走。两个长方形正好挨着的时候，中间那条边不算；先拿走再盖上，就会多算两次
-    sort(e.begin(), e.end(), [](const Line& p, const Line& q) { return p.x != q.x ? p.x < q.x : p.v > q.v; });
+    sort(e.begin(), e.end(),
+         [](const Line& p, const Line& q) { return p.x != q.x ? p.x < q.x : p.v > q.v; });
     int ans = 0;
     for (auto& c : e) {
         int before = len[1];

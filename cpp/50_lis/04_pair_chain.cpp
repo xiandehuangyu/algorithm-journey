@@ -34,7 +34,8 @@ int findLongestChain(vector<vector<int>>& pairs) {
 // ===== 提交区2开始 =====
 int findLongestChain2(vector<vector<int>>& pairs) {
     // 按右边从小到大，能接就接：右边越小，留给后面的地方越多
-    sort(pairs.begin(), pairs.end(), [](const vector<int>& a, const vector<int>& b) { return a[1] < b[1]; });
+    sort(pairs.begin(), pairs.end(),
+         [](const vector<int>& a, const vector<int>& b) { return a[1] < b[1]; });
     int last = INT_MIN, ans = 0;
     for (auto& e : pairs)
         if (last < e[0]) {

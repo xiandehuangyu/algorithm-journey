@@ -59,7 +59,8 @@ void change(int i, int l, int r, int x, int v) {
 int query(int i, int l, int r, int x) {
     if (l == r) return pre[i];
     int L = i << 1, R = i << 1 | 1, mid = (l + r) >> 1;
-    // x 在中间那一片里：左边的尾巴，接上右边的开头。左边的尾巴是 mid - suf[L] + 1 到 mid，右边的开头是 mid + 1 到 mid + pre[R]
+    // x 在中间那一片里：左边的尾巴，接上右边的开头
+    // 左边的尾巴是 mid - suf[L] + 1 到 mid，右边的开头是 mid + 1 到 mid + pre[R]
     if (mid - suf[L] < x && x <= mid + pre[R]) return suf[L] + pre[R];
     // 不在中间那一片里，就走不过中间，只在一边找
     if (x <= mid) return query(L, l, mid, x);

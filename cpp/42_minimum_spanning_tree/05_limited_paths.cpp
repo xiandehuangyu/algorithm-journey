@@ -36,7 +36,8 @@ vector<bool> distanceLimitedPathsExist(int n, vector<vector<int>>& edgeList, vec
     vector<bool> ans(k);
     int j = 0;  // 前 j 条边已经加进来了
     for (int i : id) {
-        for (; j < m && edgeList[j][2] < queries[i][2]; j++) fa[find(edgeList[j][0])] = find(edgeList[j][1]);
+        for (; j < m && edgeList[j][2] < queries[i][2]; j++)
+            fa[find(edgeList[j][0])] = find(edgeList[j][1]);
         ans[i] = find(queries[i][0]) == find(queries[i][1]);
     }
     return ans;

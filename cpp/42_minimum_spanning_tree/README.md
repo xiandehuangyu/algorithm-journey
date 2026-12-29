@@ -310,7 +310,8 @@ sort(id.begin(), id.end(), [&](int a, int b) { return queries[a][2] < queries[b]
 
 ```cpp
 for (int i : id) {
-    for (; j < m && edgeList[j][2] < queries[i][2]; j++) fa[find(edgeList[j][0])] = find(edgeList[j][1]);
+    for (; j < m && edgeList[j][2] < queries[i][2]; j++)
+        fa[find(edgeList[j][0])] = find(edgeList[j][1]);
     ans[i] = find(queries[i][0]) == find(queries[i][1]);
 }
 ```

@@ -99,7 +99,7 @@ int main() {
             int len = y - x + 1;
             double mean = sum / len;
             if (op == 2) cout << mean << "\n";
-            else cout << max(0.0, square / len - mean * mean) << "\n";  // 方差不会是负的。小数有误差，可能算出 -0.0000，所以和 0 比一下
+            else cout << max(0.0, square / len - mean * mean) << "\n";  // 小数有误差，可能比 0 小一点点
         }
     }
     return 0;

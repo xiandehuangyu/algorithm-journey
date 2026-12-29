@@ -299,7 +299,8 @@ else ends[p] = min(ends[p], e[1]);
 ### 核心代码：办法 2
 
 ```cpp
-sort(pairs.begin(), pairs.end(), [](const vector<int>& a, const vector<int>& b) { return a[1] < b[1]; });
+sort(pairs.begin(), pairs.end(),
+     [](const vector<int>& a, const vector<int>& b) { return a[1] < b[1]; });
 int last = INT_MIN, ans = 0;
 for (auto& e : pairs)
     if (last < e[0]) {
