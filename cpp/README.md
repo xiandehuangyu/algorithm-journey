@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 102 个知识点，对应 `class001` ~ `class162`。**
+**目前完成了前 103 个知识点，对应 `class001` ~ `class163`。**
 
 ## 目录
 
@@ -113,6 +113,7 @@
 | 100 | [可持久化前缀树](100_persistent_trie/README.md) | class159 | ★★ 比赛会考，笔试少见。每放一个数，旧的前缀树都还留着；在第 l～r 个数里、树上一条路上、一棵子树里，选一个和 x 异或最大的；还能问第 k 大、前 k 大的和。有 7 道题，分三类。要先会第 30、99 章 |
 | 101 | [树套树](101_tree_in_tree/README.md) | class160 | ★★ 比赛会考，笔试少见。外面一棵树，每一格里再放一棵树，同时管两个条件；数随时会改，也能问第 l～r 个数里第 k 小的；还有带修改的逆序对、树上路径第 k 大。有 7 道题，分四类。要先会第 69、99 章 |
 | 102 | [树链剖分](102_heavy_light/README.md) | class161、162 | ★★ 比赛会考，笔试少见。把一棵树切成很多条链，一条路只剩下很少几段，一边改一边问路上的和、最大的、几段颜色；数写在边上也能做；还有另外两种切法，用来找第 k 个祖先、数每一层有几个点。有 14 道题，分五次学。要先会第 53、70、73 章 |
+| 103 | [树上启发式合并](103_dsu_on_tree/README.md) | class163 | ★★ 比赛会考，笔试少见。每个点都要问自己的子树：有几种颜色，哪种最多，是不是一样多，某一层有几个。只用一个桶，从下往上，一条链一条链地做；还有子树里最长的路，和只连边、不断边的森林。有 7 道题，分四类。要先会第 102 章 |
 
 ## 怎么学
 
@@ -1064,5 +1065,21 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class162/Code06_DominantIndices2 | 102_heavy_light/13_dominant_indices.cpp |
 | class162/Code07_HotHotels1 | 102_heavy_light/14_hot_hotels.cpp |
 | class162/Code07_HotHotels2 | 102_heavy_light/14_hot_hotels.cpp |
+| class163/Code01_DsuOnTree1 | 103_dsu_on_tree/08_subtree_colors_recursive.cpp |
+| class163/Code01_DsuOnTree2 | 103_dsu_on_tree/01_subtree_colors.cpp |
+| class163/Code01_DsuOnTree3 | 103_dsu_on_tree/01_subtree_colors.cpp |
+| class163/Code02_ColorBanlance1 | 103_dsu_on_tree/02_balanced_colors.cpp |
+| class163/Code02_ColorBanlance2 | 103_dsu_on_tree/02_balanced_colors.cpp |
+| class163/Code02_ColorBanlance3 | 103_dsu_on_tree/02_balanced_colors.cpp |
+| class163/Code03_LomsatGelral1 | 103_dsu_on_tree/03_dominant_colors.cpp |
+| class163/Code03_LomsatGelral2 | 103_dsu_on_tree/03_dominant_colors.cpp |
+| class163/Code04_DifferntName1 | 103_dsu_on_tree/04_names_at_depth.cpp |
+| class163/Code04_DifferntName2 | 103_dsu_on_tree/04_names_at_depth.cpp |
+| class163/Code05_BloodCousins1 | 103_dsu_on_tree/05_cousins.cpp |
+| class163/Code05_BloodCousins2 | 103_dsu_on_tree/05_cousins.cpp |
+| class163/Code06_RearrangePalindrome1 | 103_dsu_on_tree/06_palindrome_paths.cpp |
+| class163/Code06_RearrangePalindrome2 | 103_dsu_on_tree/06_palindrome_paths.cpp |
+| class163/Code07_Forest1 | 103_dsu_on_tree/07_growing_forest.cpp |
+| class163/Code07_Forest2 | 103_dsu_on_tree/07_growing_forest.cpp |
 
 </details>
