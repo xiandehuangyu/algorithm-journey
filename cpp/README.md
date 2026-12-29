@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 104 个知识点，对应 `class001` ~ `class164`。**
+**目前完成了前 105 个知识点，对应 `class001` ~ `class165`。**
 
 ## 目录
 
@@ -115,6 +115,7 @@
 | 102 | [树链剖分](102_heavy_light/README.md) | class161、162 | ★★ 比赛会考，笔试少见。把一棵树切成很多条链，一条路只剩下很少几段，一边改一边问路上的和、最大的、几段颜色；数写在边上也能做；还有另外两种切法，用来找第 k 个祖先、数每一层有几个点。有 14 道题，分五次学。要先会第 53、70、73 章 |
 | 103 | [树上启发式合并](103_dsu_on_tree/README.md) | class163 | ★★ 比赛会考，笔试少见。每个点都要问自己的子树：有几种颜色，哪种最多，是不是一样多，某一层有几个。只用一个桶，从下往上，一条链一条链地做；还有子树里最长的路，和只连边、不断边的森林。有 7 道题，分四类。要先会第 102 章 |
 | 104 | [Kruskal 重构树](104_kruskal_tree/README.md) | class164 | ★★ 比赛会考，笔试少见。把一条一条加边的过程记成一棵树。问路上最大的边最小是几，就找最近公共祖先；只能走不超过 x 的边，就往上跳，找到一棵子树，再问有几个点、最近的有多远、第 k 大是几；还能一边删边一边问。有 7 道题，分三类。要先会第 42、73 章 |
+| 105 | [可撤销并查集、可持久化并查集](105_rollback_union_find/README.md) | class165 | ★★ 比赛会考，笔试少见。让并查集退回去：不压缩路径，只做小挂大，每合并一次记一笔，倒着退；每个旧的样子都要留着，就放进可持久化数组。有 4 道题，分两类。要先会第 39、42、99 章 |
 
 ## 怎么学
 
@@ -1096,5 +1097,14 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class164/Code06_GraphQueries2 | 104_kruskal_tree/06_graph_queries.cpp |
 | class164/Code07_Peaks1 | 104_kruskal_tree/07_peaks.cpp |
 | class164/Code07_Peaks2 | 104_kruskal_tree/07_peaks.cpp |
+| class165/Code01_PersistentUnionFind1 | 105_rollback_union_find/04_persistent_union_find.cpp |
+| class165/Code01_PersistentUnionFind1 | 105_rollback_union_find/05_version_tree.cpp |
+| class165/Code01_PersistentUnionFind2 | 105_rollback_union_find/04_persistent_union_find.cpp |
+| class165/Code02_UndoUnionFind1 | 105_rollback_union_find/01_ball_collector.cpp |
+| class165/Code02_UndoUnionFind2 | 105_rollback_union_find/01_ball_collector.cpp |
+| class165/Code03_Envy1 | 105_rollback_union_find/02_envy.cpp |
+| class165/Code03_Envy2 | 105_rollback_union_find/02_envy.cpp |
+| class165/Code04_TeamBuilding1 | 105_rollback_union_find/03_team_building.cpp |
+| class165/Code04_TeamBuilding2 | 105_rollback_union_find/03_team_building.cpp |
 
 </details>
