@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 105 个知识点，对应 `class001` ~ `class165`。**
+**目前完成了前 106 个知识点，对应 `class001` ~ `class167`。**
 
 ## 目录
 
@@ -116,6 +116,7 @@
 | 103 | [树上启发式合并](103_dsu_on_tree/README.md) | class163 | ★★ 比赛会考，笔试少见。每个点都要问自己的子树：有几种颜色，哪种最多，是不是一样多，某一层有几个。只用一个桶，从下往上，一条链一条链地做；还有子树里最长的路，和只连边、不断边的森林。有 7 道题，分四类。要先会第 102 章 |
 | 104 | [Kruskal 重构树](104_kruskal_tree/README.md) | class164 | ★★ 比赛会考，笔试少见。把一条一条加边的过程记成一棵树。问路上最大的边最小是几，就找最近公共祖先；只能走不超过 x 的边，就往上跳，找到一棵子树，再问有几个点、最近的有多远、第 k 大是几；还能一边删边一边问。有 7 道题，分三类。要先会第 42、73 章 |
 | 105 | [可撤销并查集、可持久化并查集](105_rollback_union_find/README.md) | class165 | ★★ 比赛会考，笔试少见。让并查集退回去：不压缩路径，只做小挂大，每合并一次记一笔，倒着退；每个旧的样子都要留着，就放进可持久化数组。有 4 道题，分两类。要先会第 39、42、99 章 |
+| 106 | [线段树分治](106_segment_tree_divide_conquer/README.md) | class166、167 | ★★ 比赛会考，笔试少见。一会儿加、一会儿删，可是删不掉，就先把操作全都读完：每件东西有一段在的时间，挂到线段树上，从上往下走，走进来就加，走出去就退。图上加边删边、问能不能分成两队、来了又走的背包、异或起来最小的路，都能做。有 14 道题，分六次学。要先会第 70、105 章 |
 
 ## 怎么学
 
@@ -1106,5 +1107,33 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class165/Code03_Envy2 | 105_rollback_union_find/02_envy.cpp |
 | class165/Code04_TeamBuilding1 | 105_rollback_union_find/03_team_building.cpp |
 | class165/Code04_TeamBuilding2 | 105_rollback_union_find/03_team_building.cpp |
+| class166/Code01_SegmentTreeDivideConquer1 | 106_segment_tree_divide_conquer/01_dynamic_connectivity.cpp |
+| class166/Code01_SegmentTreeDivideConquer2 | 106_segment_tree_divide_conquer/01_dynamic_connectivity.cpp |
+| class166/Code02_CheckBipartiteGraph1 | 106_segment_tree_divide_conquer/02_two_teams.cpp |
+| class166/Code02_CheckBipartiteGraph2 | 106_segment_tree_divide_conquer/02_two_teams.cpp |
+| class166/Code03_MinimumMexTree1 | 106_segment_tree_divide_conquer/06_min_mex_tree.cpp |
+| class166/Code03_MinimumMexTree2 | 106_segment_tree_divide_conquer/06_min_mex_tree.cpp |
+| class166/Code04_UniqueOccurrences1 | 106_segment_tree_divide_conquer/05_unique_colors.cpp |
+| class166/Code04_UniqueOccurrences2 | 106_segment_tree_divide_conquer/05_unique_colors.cpp |
+| class166/Code05_GreatIntegration1 | 106_segment_tree_divide_conquer/04_edge_load.cpp |
+| class166/Code05_GreatIntegration2 | 106_segment_tree_divide_conquer/04_edge_load.cpp |
+| class166/Code06_ConnectedGraph1 | 106_segment_tree_divide_conquer/03_remove_few_edges.cpp |
+| class166/Code06_ConnectedGraph2 | 106_segment_tree_divide_conquer/03_remove_few_edges.cpp |
+| class166/Code07_PaintingEdges1 | 106_segment_tree_divide_conquer/07_painting_edges.cpp |
+| class166/Code07_PaintingEdges2 | 106_segment_tree_divide_conquer/07_painting_edges.cpp |
+| class167/Code01_MuseumRobbery1 | 106_segment_tree_divide_conquer/08_museum_robbery.cpp |
+| class167/Code01_MuseumRobbery2 | 106_segment_tree_divide_conquer/08_museum_robbery.cpp |
+| class167/Code02_BlueMoon1 | 106_segment_tree_divide_conquer/09_deque_knapsack.cpp |
+| class167/Code02_BlueMoon2 | 106_segment_tree_divide_conquer/09_deque_knapsack.cpp |
+| class167/Code03_AdditionOnSegments1 | 106_segment_tree_divide_conquer/10_possible_maximums.cpp |
+| class167/Code03_AdditionOnSegments2 | 106_segment_tree_divide_conquer/10_possible_maximums.cpp |
+| class167/Code04_ShortestPathQueries1 | 106_segment_tree_divide_conquer/11_xor_shortest_path.cpp |
+| class167/Code04_ShortestPathQueries2 | 106_segment_tree_divide_conquer/11_xor_shortest_path.cpp |
+| class167/Code05_EightVerticalHorizontal1 | 106_segment_tree_divide_conquer/12_xor_round_trip.cpp |
+| class167/Code05_EightVerticalHorizontal2 | 106_segment_tree_divide_conquer/12_xor_round_trip.cpp |
+| class167/Code06_MarsStore1 | 106_segment_tree_divide_conquer/13_mars_store.cpp |
+| class167/Code06_MarsStore2 | 106_segment_tree_divide_conquer/13_mars_store.cpp |
+| class167/Code07_MinimumXor1 | 106_segment_tree_divide_conquer/14_min_xor_pair.cpp |
+| class167/Code07_MinimumXor2 | 106_segment_tree_divide_conquer/14_min_xor_pair.cpp |
 
 </details>
