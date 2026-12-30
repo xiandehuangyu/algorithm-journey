@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 106 个知识点，对应 `class001` ~ `class167`。**
+**目前完成了前 107 个知识点，对应 `class001` ~ `class169`。**
 
 ## 目录
 
@@ -117,6 +117,7 @@
 | 104 | [Kruskal 重构树](104_kruskal_tree/README.md) | class164 | ★★ 比赛会考，笔试少见。把一条一条加边的过程记成一棵树。问路上最大的边最小是几，就找最近公共祖先；只能走不超过 x 的边，就往上跳，找到一棵子树，再问有几个点、最近的有多远、第 k 大是几；还能一边删边一边问。有 7 道题，分三类。要先会第 42、73 章 |
 | 105 | [可撤销并查集、可持久化并查集](105_rollback_union_find/README.md) | class165 | ★★ 比赛会考，笔试少见。让并查集退回去：不压缩路径，只做小挂大，每合并一次记一笔，倒着退；每个旧的样子都要留着，就放进可持久化数组。有 4 道题，分两类。要先会第 39、42、99 章 |
 | 106 | [线段树分治](106_segment_tree_divide_conquer/README.md) | class166、167 | ★★ 比赛会考，笔试少见。一会儿加、一会儿删，可是删不掉，就先把操作全都读完：每件东西有一段在的时间，挂到线段树上，从上往下走，走进来就加，走出去就退。图上加边删边、问能不能分成两队、来了又走的背包、异或起来最小的路，都能做。有 14 道题，分六次学。要先会第 70、105 章 |
+| 107 | [整体二分](107_parallel_binary_search/README.md) | class168、169 | ★★ 比赛会考，笔试少见。要问很多次，每一问自己都能二分，就把所有的问放在一起二分，东西只放一遍：一段里、一个矩形里第 k 小，第几次才够，数会改也能问，还能用在树上；换成按位置分，左右两半合起来也行。有 9 道题，分四次学。要先会第 36、69 章 |
 
 ## 怎么学
 
@@ -1135,5 +1136,29 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class167/Code06_MarsStore2 | 106_segment_tree_divide_conquer/13_mars_store.cpp |
 | class167/Code07_MinimumXor1 | 106_segment_tree_divide_conquer/14_min_xor_pair.cpp |
 | class167/Code07_MinimumXor2 | 106_segment_tree_divide_conquer/14_min_xor_pair.cpp |
+| class168/Code01_RangeKth1 | 107_parallel_binary_search/01_range_kth.cpp |
+| class168/Code01_RangeKth2 | 107_parallel_binary_search/01_range_kth.cpp |
+| class168/Code01_RangeKth3 | 107_parallel_binary_search/01_range_kth.cpp |
+| class168/Code01_RangeKth4 | 107_parallel_binary_search/01_range_kth.cpp |
+| class168/Code02_MatrixKth1 | 107_parallel_binary_search/02_matrix_kth.cpp |
+| class168/Code02_MatrixKth2 | 107_parallel_binary_search/02_matrix_kth.cpp |
+| class168/Code02_MatrixKth3 | 107_parallel_binary_search/02_matrix_kth.cpp |
+| class168/Code02_MatrixKth4 | 107_parallel_binary_search/02_matrix_kth.cpp |
+| class168/Code03_Meteors1 | 107_parallel_binary_search/03_meteors.cpp |
+| class168/Code03_Meteors2 | 107_parallel_binary_search/03_meteors.cpp |
+| class168/Code03_Meteors3 | 107_parallel_binary_search/03_meteors.cpp |
+| class168/Code03_Meteors4 | 107_parallel_binary_search/03_meteors.cpp |
+| class169/Code01_Juice1 | 107_parallel_binary_search/04_mixed_juice.cpp |
+| class169/Code01_Juice2 | 107_parallel_binary_search/04_mixed_juice.cpp |
+| class169/Code02_DynamicRankings1 | 107_parallel_binary_search/05_kth_with_changes.cpp |
+| class169/Code02_DynamicRankings2 | 107_parallel_binary_search/05_kth_with_changes.cpp |
+| class169/Code03_Network1 | 107_parallel_binary_search/06_network.cpp |
+| class169/Code03_Network2 | 107_parallel_binary_search/06_network.cpp |
+| class169/Code04_Fruit1 | 107_parallel_binary_search/07_catch_fruit.cpp |
+| class169/Code04_Fruit2 | 107_parallel_binary_search/07_catch_fruit.cpp |
+| class169/Code05_PastoralOddities1 | 107_parallel_binary_search/08_odd_degrees.cpp |
+| class169/Code05_PastoralOddities2 | 107_parallel_binary_search/08_odd_degrees.cpp |
+| class169/Code06_IvanAndBurgers1 | 107_parallel_binary_search/09_range_max_xor.cpp |
+| class169/Code06_IvanAndBurgers2 | 107_parallel_binary_search/09_range_max_xor.cpp |
 
 </details>
