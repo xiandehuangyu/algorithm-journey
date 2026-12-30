@@ -1299,6 +1299,8 @@ void solve(int l, int r, const vector<int>& q) {
 | [可持久化线段树](../99_persistent_segment_tree/README.md#四题目-2区间第-k-小) | 问一个，答一个。同样的数据，实测 48 MB | 数会改就不行了 |
 | [树套树](../101_tree_in_tree/README.md#四题目-2动态第-k-小) | 数会改，也能问一个答一个 | 内存很大，实测 190 MB |
 
+要是一次给一整段都加上 w，再问第 k 小，这三种都不行，要用分块，在[第 109 章的题目 3](../109_sqrt_decomposition/README.md#四题目-3一段都加上问第-k-小)。
+
 ---
 
 ## 十二、出错了怎么查

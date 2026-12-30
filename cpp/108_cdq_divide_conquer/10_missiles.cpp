@@ -77,7 +77,8 @@ int main() {
     sort(vs.begin(), vs.end(), greater<int>());
     vs.erase(unique(vs.begin(), vs.end()), vs.end());
     s = vs.size();
-    for (int i = 1; i <= n; i++) v[i] = lower_bound(vs.begin(), vs.end(), v[i], greater<int>()) - vs.begin() + 1;
+    for (int i = 1; i <= n; i++)
+        v[i] = lower_bound(vs.begin(), vs.end(), v[i], greater<int>()) - vs.begin() + 1;
     fill(f + 1, f + n + 1, Best{1, 1});
     cdq(1, n);
     copy(f + 1, f + n + 1, g + 1);  // g[i]：第 i 枚是最后一枚

@@ -2,7 +2,8 @@
 // 对应原库：class170/Code02_DynamicInversion1.java、class170/Code02_DynamicInversion2.java
 // 测试链接：https://www.luogu.com.cn/problem/P3157
 //
-// 输入：第一行 n（最大 10 万）、m（最大 5 万）；后面 n 行，每行一个数，是 1 到 n 的一个排列；再后面 m 行，依次删掉哪个数
+// 输入：第一行 n（最大 10 万）、m（最大 5 万）；后面 n 行，每行一个数，是 1 到 n 的一个排列；
+//       再后面 m 行，依次删掉哪个数
 // 输出：m 行，每次删之前，有几对
 // 样例输入：
 // 5 4
