@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 108 个知识点，对应 `class001` ~ `class171`。**
+**目前完成了前 109 个知识点，对应 `class001` ~ `class173`。**
 
 ## 目录
 
@@ -119,6 +119,7 @@
 | 106 | [线段树分治](106_segment_tree_divide_conquer/README.md) | class166、167 | ★★ 比赛会考，笔试少见。一会儿加、一会儿删，可是删不掉，就先把操作全都读完：每件东西有一段在的时间，挂到线段树上，从上往下走，走进来就加，走出去就退。图上加边删边、问能不能分成两队、来了又走的背包、异或起来最小的路，都能做。有 14 道题，分六次学。要先会第 70、105 章 |
 | 107 | [整体二分](107_parallel_binary_search/README.md) | class168、169 | ★★ 比赛会考，笔试少见。要问很多次，每一问自己都能二分，就把所有的问放在一起二分，东西只放一遍：一段里、一个矩形里第 k 小，第几次才够，数会改也能问，还能用在树上；换成按位置分，左右两半合起来也行。有 9 道题，分四次学。要先会第 36、69 章 |
 | 108 | [CDQ 分治](108_cdq_divide_conquer/README.md) | class170、171 | ★★ 比赛会考，笔试少见。好几个条件要同时满足，问有几个、加起来是多少、最大是几：一个条件先排好，一个归并，一个交给树状数组，不用写树套树。一边改一边问，先后也当成一个条件；还能用来算 dp，四个条件就再套一层。有 12 道题，分五次学。要先会第 11、69 章 |
+| 109 | [分块](109_sqrt_decomposition/README.md) | class172、173 | ★★ 比赛会考，笔试少见。左右两半的答案合不起来，线段树做不了的时候用：切成一块一块的，整块的用准备好的答案，零散的一个一个看，问一次只要几百步。一段里第 k 小、哪种最多、有几对逆序对，都能做；还能给时间、重量分块，在树上分块。有 14 道题，分五次学。要先会第 04 章，第 5 次还要会第 73、102 章 |
 
 ## 怎么学
 
@@ -1185,5 +1186,33 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class171/Code05_Cute2 | 108_cdq_divide_conquer/11_4d_best_chain.cpp |
 | class171/Code06_Treasure1 | 108_cdq_divide_conquer/12_4d_treasure.cpp |
 | class171/Code06_Treasure2 | 108_cdq_divide_conquer/12_4d_treasure.cpp |
+| class172/Code01_GiveAway1 | 109_sqrt_decomposition/01_give_away.cpp |
+| class172/Code01_GiveAway2 | 109_sqrt_decomposition/01_give_away.cpp |
+| class172/Code02_Magic1 | 109_sqrt_decomposition/02_magic.cpp |
+| class172/Code02_Magic2 | 109_sqrt_decomposition/02_magic.cpp |
+| class172/Code03_Violet1 | 109_sqrt_decomposition/05_violet.cpp |
+| class172/Code03_Violet2 | 109_sqrt_decomposition/05_violet.cpp |
+| class172/Code04_ModeCnt1 | 109_sqrt_decomposition/06_mode_count.cpp |
+| class172/Code04_ModeCnt2 | 109_sqrt_decomposition/06_mode_count.cpp |
+| class172/Code05_Poem1 | 109_sqrt_decomposition/04_poem.cpp |
+| class172/Code05_Poem2 | 109_sqrt_decomposition/04_poem.cpp |
+| class172/Code06_TextEditor1 | 109_sqrt_decomposition/10_text_editor.cpp |
+| class172/Code06_TextEditor2 | 109_sqrt_decomposition/10_text_editor.cpp |
+| class173/Code01_Poker1 | 109_sqrt_decomposition/03_poker.cpp |
+| class173/Code01_Poker2 | 109_sqrt_decomposition/03_poker.cpp |
+| class173/Code02_Sequence1 | 109_sqrt_decomposition/08_seconds.cpp |
+| class173/Code02_Sequence2 | 109_sqrt_decomposition/08_seconds.cpp |
+| class173/Code03_Magnet1 | 109_sqrt_decomposition/09_magnets.cpp |
+| class173/Code03_Magnet2 | 109_sqrt_decomposition/09_magnets.cpp |
+| class173/Code04_Inversion1 | 109_sqrt_decomposition/07_range_inversions.cpp |
+| class173/Code04_Inversion2 | 109_sqrt_decomposition/07_range_inversions.cpp |
+| class173/Code05_HLD1 | 109_sqrt_decomposition/11_many_paths.cpp |
+| class173/Code05_HLD2 | 109_sqrt_decomposition/11_many_paths.cpp |
+| class173/Code06_Random1 | 109_sqrt_decomposition/12_marked_points.cpp |
+| class173/Code06_Random2 | 109_sqrt_decomposition/12_marked_points.cpp |
+| class173/Code07_Royal1 | 109_sqrt_decomposition/13_royal.cpp |
+| class173/Code07_Royal2 | 109_sqrt_decomposition/13_royal.cpp |
+| class173/Code08_FatherMinus1 | 109_sqrt_decomposition/14_moving_parents.cpp |
+| class173/Code08_FatherMinus2 | 109_sqrt_decomposition/14_moving_parents.cpp |
 
 </details>
