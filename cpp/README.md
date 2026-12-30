@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 107 个知识点，对应 `class001` ~ `class169`。**
+**目前完成了前 108 个知识点，对应 `class001` ~ `class171`。**
 
 ## 目录
 
@@ -118,6 +118,7 @@
 | 105 | [可撤销并查集、可持久化并查集](105_rollback_union_find/README.md) | class165 | ★★ 比赛会考，笔试少见。让并查集退回去：不压缩路径，只做小挂大，每合并一次记一笔，倒着退；每个旧的样子都要留着，就放进可持久化数组。有 4 道题，分两类。要先会第 39、42、99 章 |
 | 106 | [线段树分治](106_segment_tree_divide_conquer/README.md) | class166、167 | ★★ 比赛会考，笔试少见。一会儿加、一会儿删，可是删不掉，就先把操作全都读完：每件东西有一段在的时间，挂到线段树上，从上往下走，走进来就加，走出去就退。图上加边删边、问能不能分成两队、来了又走的背包、异或起来最小的路，都能做。有 14 道题，分六次学。要先会第 70、105 章 |
 | 107 | [整体二分](107_parallel_binary_search/README.md) | class168、169 | ★★ 比赛会考，笔试少见。要问很多次，每一问自己都能二分，就把所有的问放在一起二分，东西只放一遍：一段里、一个矩形里第 k 小，第几次才够，数会改也能问，还能用在树上；换成按位置分，左右两半合起来也行。有 9 道题，分四次学。要先会第 36、69 章 |
+| 108 | [CDQ 分治](108_cdq_divide_conquer/README.md) | class170、171 | ★★ 比赛会考，笔试少见。好几个条件要同时满足，问有几个、加起来是多少、最大是几：一个条件先排好，一个归并，一个交给树状数组，不用写树套树。一边改一边问，先后也当成一个条件；还能用来算 dp，四个条件就再套一层。有 12 道题，分五次学。要先会第 11、69 章 |
 
 ## 怎么学
 
@@ -1160,5 +1161,29 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class169/Code05_PastoralOddities2 | 107_parallel_binary_search/08_odd_degrees.cpp |
 | class169/Code06_IvanAndBurgers1 | 107_parallel_binary_search/09_range_max_xor.cpp |
 | class169/Code06_IvanAndBurgers2 | 107_parallel_binary_search/09_range_max_xor.cpp |
+| class170/Code01_3DPartialOrder1 | 108_cdq_divide_conquer/04_3d_partial_order.cpp |
+| class170/Code01_3DPartialOrder2 | 108_cdq_divide_conquer/04_3d_partial_order.cpp |
+| class170/Code02_DynamicInversion1 | 108_cdq_divide_conquer/06_dynamic_inversions.cpp |
+| class170/Code02_DynamicInversion2 | 108_cdq_divide_conquer/06_dynamic_inversions.cpp |
+| class170/Code03_GardenerTrouble1 | 108_cdq_divide_conquer/01_count_points.cpp |
+| class170/Code03_GardenerTrouble2 | 108_cdq_divide_conquer/01_count_points.cpp |
+| class170/Code04_TaskOfC1 | 108_cdq_divide_conquer/02_sum_points.cpp |
+| class170/Code04_TaskOfC2 | 108_cdq_divide_conquer/02_sum_points.cpp |
+| class170/Code05_Mokia1 | 108_cdq_divide_conquer/07_mokia.cpp |
+| class170/Code05_Mokia2 | 108_cdq_divide_conquer/07_mokia.cpp |
+| class170/Code06_AngelDoll1 | 108_cdq_divide_conquer/08_angel_doll.cpp |
+| class170/Code06_AngelDoll2 | 108_cdq_divide_conquer/08_angel_doll.cpp |
+| class171/Code01_MooFest1 | 108_cdq_divide_conquer/03_moofest.cpp |
+| class171/Code01_MooFest2 | 108_cdq_divide_conquer/03_moofest.cpp |
+| class171/Code02_AiRobots1 | 108_cdq_divide_conquer/05_ai_robots.cpp |
+| class171/Code02_AiRobots2 | 108_cdq_divide_conquer/05_ai_robots.cpp |
+| class171/Code03_Sequence1 | 108_cdq_divide_conquer/09_sequence.cpp |
+| class171/Code03_Sequence2 | 108_cdq_divide_conquer/09_sequence.cpp |
+| class171/Code04_Interceptor1 | 108_cdq_divide_conquer/10_missiles.cpp |
+| class171/Code04_Interceptor2 | 108_cdq_divide_conquer/10_missiles.cpp |
+| class171/Code05_Cute1 | 108_cdq_divide_conquer/11_4d_best_chain.cpp |
+| class171/Code05_Cute2 | 108_cdq_divide_conquer/11_4d_best_chain.cpp |
+| class171/Code06_Treasure1 | 108_cdq_divide_conquer/12_4d_treasure.cpp |
+| class171/Code06_Treasure2 | 108_cdq_divide_conquer/12_4d_treasure.cpp |
 
 </details>
