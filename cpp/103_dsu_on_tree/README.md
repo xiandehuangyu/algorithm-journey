@@ -891,6 +891,8 @@ for (int i = n; i > 1; i--) ans[fa[i]] = max(ans[fa[i]], ans[i]);
 
 **复杂度**：每个点最多放十几次，每放一次，要问 23 格。时间 O(n log n × 23)，空间 O(n)，再加上桶的 420 万格。50 万个点，实测最慢的一种树 0.7 秒。
 
+不是树，只是一排字符，问很多次"这一段里，有几段能排成回文"，也是这样记的，看[第 110 章的题目 21](../110_mo_algorithm/README.md#二十二题目-21有几段换换先后就是回文)。
+
 **现在去写**：[洛谷 CF741D](https://www.luogu.com.cn/problem/CF741D)，对照 [06_palindrome_paths.cpp](06_palindrome_paths.cpp)。
 
 ---

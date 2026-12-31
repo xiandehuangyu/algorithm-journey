@@ -501,6 +501,8 @@ for (int i = 1; i <= (int)s.size(); i++) {
 
 > **前缀信息不一定是"和"**，可以是余数、奇偶、异或……只要"两个前缀的信息，能推出中间这一段的信息"，就可以用这个套路。
 
+换一换先后，能不能变成回文串，也是看每种字母是奇数个还是偶数个，想法一样。要是问很多次，每次只问其中的一段，看[第 110 章的题目 21](../110_mo_algorithm/README.md#二十二题目-21有几段换换先后就是回文)。
+
 **现在去写**：[力扣 1371](https://leetcode.cn/problems/find-the-longest-substring-containing-vowels-in-even-counts/)，对照 [07_even_vowels.cpp](07_even_vowels.cpp)。
 
 ---

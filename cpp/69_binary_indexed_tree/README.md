@@ -608,6 +608,8 @@ for (int i = n; i >= 1; i--) {  // 从右往左，走到 i 的时候，在里面
 
 **复杂度**：排序 O(n log n)，每个数一次二分、一次 `sum`、一次 `add`。时间 O(n log n)，空间 O(n)。
 
+要是问很多很多次，每次问一段里有几对，就不能每次都重新数一遍了，看[第 110 章的题目 18](../110_mo_algorithm/README.md#十九题目-18逆序对这次能先看到所有的问)。
+
 **现在去写**：[洛谷 P1908](https://www.luogu.com.cn/problem/P1908)，对照 [06_inversions.cpp](06_inversions.cpp)。
 
 ---
