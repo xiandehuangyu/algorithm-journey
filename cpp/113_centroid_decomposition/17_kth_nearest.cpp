@@ -22,7 +22,6 @@ using namespace std;
 
 const int N = 15005, LOG = 15;
 
-int n, k, total;
 int siz[N], fa[N], q[N];
 bool del[N];
 vector<pair<int, int>> g[N];
@@ -88,6 +87,7 @@ int count(int x, int d) {
 int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
+    int n, k, total = 0;  // total：所有的边加起来，答案不会比它大
     cin >> n >> k;
     for (int i = 1; i < n; i++) {
         int x, y, w;
