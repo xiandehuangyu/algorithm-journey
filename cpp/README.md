@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 112 个知识点，对应 `class001` ~ `class182`。**
+**目前完成了前 113 个知识点，对应 `class001` ~ `class184`。**
 
 ## 目录
 
@@ -123,6 +123,7 @@
 | 110 | [莫队](110_mo_algorithm/README.md) | class176～179 | ★★ 比赛会考，笔试少见。问很多很多段，左右两半又合不起来：把所有的问先读进来，换一个先后，让窗口少走路，放一个、拿一个都只要一步。有几种数、最多的出现几次、有几对异或起来是 k，都能做；中间还能改数，拿不出去就退回去，放不进来就反过来，树上的一条路也行，放一个很慢的就先记账。有 28 道题，分十一次学。要先会第 34 章，第 6 次还要会第 73 章，第 10、11 次要会第 70 章和第 19 章 |
 | 111 | [虚树](111_virtual_tree/README.md) | class180 | ★★ 比赛会考，笔试少见。一棵树不变，问很多次，每次只给几个点，所有的 k 加起来不多：把这几个点，和路碰头的地方，变成一棵很小的树，只在小树上算。最少占领几个城市、两两修通道、炸桥、每个点归最近的管、病毒谁先到、走一圈拿宝物。要先会第 53 章和第 73 章 |
 | 112 | [线段树的合并与分裂](112_segment_tree_merge_split/README.md) | class181、182 | ★★ 比赛会考，笔试少见。树上每个点手里都有一份名单，要一路往上交：一份名单一棵线段树，两棵合成一棵，走一步就少一格，几十万次加起来也不慢。子树里比自己大的有几个、一群岛里第 k 小、左右可以换的时候逆序对最少几对、一条路上的点都多一样东西、树形 dp 的两张表合成一张，都能做；还能把一棵拆成两棵，拆了再合。有 10 道题，分四次学。要先会第 70 章的动态开点，第 2 次还要会第 76 章，第 3 次还要会第 53 章 |
+| 113 | [点分治](113_centroid_decomposition/README.md) | class183、184 | ★★ 比赛会考，笔试少见。树上有几条路满足条件，或者最好的路是哪一条：挑一个最中间的点当头，先只管经过它的路，路就变成了两半；算完把它拿掉，剩下的几块各做一遍，十几层就切完了。正好长 k、不超过 k、又管长度又管边数、中位数最大、路上的字母是重复的单词，都能做；选一个点让最远的最近、选一片连着的点、一段编号里最近的两个点，也能这样切。有 14 道题，分四次学。要先会第 74 章的重心，第 2 次还要会树状数组，第 3 次还要会线段树、二分答案、单调队列和哈希，第 4 次还要会树上的背包 |
 
 ## 怎么学
 
@@ -1331,5 +1332,33 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class182/Code04_SegmentTreeSplit2 | 112_segment_tree_merge_split/09_segment_tree_split.cpp |
 | class182/Code05_MassChangeQueries1 | 112_segment_tree_merge_split/10_mass_change_queries.cpp |
 | class182/Code05_MassChangeQueries2 | 112_segment_tree_merge_split/10_mass_change_queries.cpp |
+| class183/Code01_Ratio1 | 113_centroid_decomposition/01_multiple_of_three.cpp |
+| class183/Code01_Ratio2 | 113_centroid_decomposition/01_multiple_of_three.cpp |
+| class183/Code02_Exist1 | 113_centroid_decomposition/02_exact_distance.cpp |
+| class183/Code02_Exist2 | 113_centroid_decomposition/02_exact_distance.cpp |
+| class183/Code03_Race1 | 113_centroid_decomposition/03_race.cpp |
+| class183/Code03_Race2 | 113_centroid_decomposition/03_race.cpp |
+| class183/Code04_Tree1 | 113_centroid_decomposition/04_pairs_within_k.cpp |
+| class183/Code04_Tree2 | 113_centroid_decomposition/04_pairs_within_k.cpp |
+| class183/Code05_CloseVertices1 | 113_centroid_decomposition/05_two_limits.cpp |
+| class183/Code05_CloseVertices2 | 113_centroid_decomposition/05_two_limits.cpp |
+| class183/Code06_Maschera1 | 113_centroid_decomposition/06_sum_of_max.cpp |
+| class183/Code06_Maschera2 | 113_centroid_decomposition/06_sum_of_max.cpp |
+| class183/Code07_Message1 | 113_centroid_decomposition/07_messages.cpp |
+| class183/Code07_Message2 | 113_centroid_decomposition/07_messages.cpp |
+| class184/Code01_Capital1 | 113_centroid_decomposition/12_capital.cpp |
+| class184/Code01_Capital2 | 113_centroid_decomposition/12_capital.cpp |
+| class184/Code02_Difficult1 | 113_centroid_decomposition/08_colored_path.cpp |
+| class184/Code02_Difficult2 | 113_centroid_decomposition/08_colored_path.cpp |
+| class184/Code03_Courier1 | 113_centroid_decomposition/11_courier.cpp |
+| class184/Code03_Courier2 | 113_centroid_decomposition/11_courier.cpp |
+| class184/Code04_Shopping1 | 113_centroid_decomposition/13_shopping.cpp |
+| class184/Code04_Shopping2 | 113_centroid_decomposition/13_shopping.cpp |
+| class184/Code05_Freezing1 | 113_centroid_decomposition/09_best_median.cpp |
+| class184/Code05_Freezing2 | 113_centroid_decomposition/09_best_median.cpp |
+| class184/Code06_TreeDistance1 | 113_centroid_decomposition/14_closest_pair_in_range.cpp |
+| class184/Code06_TreeDistance2 | 113_centroid_decomposition/14_closest_pair_in_range.cpp |
+| class184/Code07_ModeString1 | 113_centroid_decomposition/10_pattern_string.cpp |
+| class184/Code07_ModeString2 | 113_centroid_decomposition/10_pattern_string.cpp |
 
 </details>
