@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 110 个知识点，对应 `class001` ~ `class179`。**
+**目前完成了前 111 个知识点，对应 `class001` ~ `class180`。**
 
 ## 目录
 
@@ -121,6 +121,7 @@
 | 108 | [CDQ 分治](108_cdq_divide_conquer/README.md) | class170、171 | ★★ 比赛会考，笔试少见。好几个条件要同时满足，问有几个、加起来是多少、最大是几：一个条件先排好，一个归并，一个交给树状数组，不用写树套树。一边改一边问，先后也当成一个条件；还能用来算 dp，四个条件就再套一层。有 12 道题，分五次学。要先会第 11、69 章 |
 | 109 | [分块和根号分治](109_sqrt_decomposition/README.md) | class172 ~ 175 | ★★ 比赛会考，笔试少见。左右两半的答案合不起来，线段树做不了的时候用：切成一块一块的，整块的用准备好的答案，零散的一个一个看，问一次只要几百步。一段里第 k 小、哪种最多、有几对逆序对、一样的数一起改，都能做；还能给时间、重量、操作分块，在树上分块。每隔几个取一个的题，用根号分治：小的先算好，大的直接走。有 26 道题，分九次学。要先会第 04 章，第 5 次还要会第 73、102 章，第 7 次第 43、59 章，第 8 次第 39、105 章 |
 | 110 | [莫队](110_mo_algorithm/README.md) | class176～179 | ★★ 比赛会考，笔试少见。问很多很多段，左右两半又合不起来：把所有的问先读进来，换一个先后，让窗口少走路，放一个、拿一个都只要一步。有几种数、最多的出现几次、有几对异或起来是 k，都能做；中间还能改数，拿不出去就退回去，放不进来就反过来，树上的一条路也行，放一个很慢的就先记账。有 28 道题，分十一次学。要先会第 34 章，第 6 次还要会第 73 章，第 10、11 次要会第 70 章和第 19 章 |
+| 111 | [虚树](111_virtual_tree/README.md) | class180 | ★★ 比赛会考，笔试少见。一棵树不变，问很多次，每次只给几个点，所有的 k 加起来不多：把这几个点，和路碰头的地方，变成一棵很小的树，只在小树上算。最少占领几个城市、两两修通道、炸桥、每个点归最近的管、病毒谁先到、走一圈拿宝物。要先会第 53 章和第 73 章 |
 
 ## 怎么学
 
@@ -1295,5 +1296,19 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class179/Code07_RabbitHole2 | 110_mo_algorithm/27_three_ranges.cpp |
 | class179/Code08_YnoiCornfield1 | 110_mo_algorithm/28_two_numbers.cpp |
 | class179/Code08_YnoiCornfield2 | 110_mo_algorithm/28_two_numbers.cpp |
+| class180/Code01_KingdomAndCities1 | 111_virtual_tree/01_isolate_cities.cpp |
+| class180/Code01_KingdomAndCities2 | 111_virtual_tree/01_isolate_cities.cpp |
+| class180/Code02_BigProject1 | 111_virtual_tree/02_big_project.cpp |
+| class180/Code02_BigProject2 | 111_virtual_tree/02_big_project.cpp |
+| class180/Code03_War1 | 111_virtual_tree/03_cut_bridges.cpp |
+| class180/Code03_War1 | 111_virtual_tree/07_cut_bridges_stack.cpp |
+| class180/Code03_War2 | 111_virtual_tree/03_cut_bridges.cpp |
+| class180/Code03_War2 | 111_virtual_tree/07_cut_bridges_stack.cpp |
+| class180/Code04_WorldTree1 | 111_virtual_tree/04_nearest_office.cpp |
+| class180/Code04_WorldTree2 | 111_virtual_tree/04_nearest_office.cpp |
+| class180/Code05_TreelandAndViruses1 | 111_virtual_tree/05_viruses.cpp |
+| class180/Code05_TreelandAndViruses2 | 111_virtual_tree/05_viruses.cpp |
+| class180/Code06_TreasureHunt1 | 111_virtual_tree/06_treasure_hunt.cpp |
+| class180/Code06_TreasureHunt2 | 111_virtual_tree/06_treasure_hunt.cpp |
 
 </details>
