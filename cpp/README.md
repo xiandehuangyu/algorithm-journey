@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 111 个知识点，对应 `class001` ~ `class180`。**
+**目前完成了前 112 个知识点，对应 `class001` ~ `class182`。**
 
 ## 目录
 
@@ -122,6 +122,7 @@
 | 109 | [分块和根号分治](109_sqrt_decomposition/README.md) | class172 ~ 175 | ★★ 比赛会考，笔试少见。左右两半的答案合不起来，线段树做不了的时候用：切成一块一块的，整块的用准备好的答案，零散的一个一个看，问一次只要几百步。一段里第 k 小、哪种最多、有几对逆序对、一样的数一起改，都能做；还能给时间、重量、操作分块，在树上分块。每隔几个取一个的题，用根号分治：小的先算好，大的直接走。有 26 道题，分九次学。要先会第 04 章，第 5 次还要会第 73、102 章，第 7 次第 43、59 章，第 8 次第 39、105 章 |
 | 110 | [莫队](110_mo_algorithm/README.md) | class176～179 | ★★ 比赛会考，笔试少见。问很多很多段，左右两半又合不起来：把所有的问先读进来，换一个先后，让窗口少走路，放一个、拿一个都只要一步。有几种数、最多的出现几次、有几对异或起来是 k，都能做；中间还能改数，拿不出去就退回去，放不进来就反过来，树上的一条路也行，放一个很慢的就先记账。有 28 道题，分十一次学。要先会第 34 章，第 6 次还要会第 73 章，第 10、11 次要会第 70 章和第 19 章 |
 | 111 | [虚树](111_virtual_tree/README.md) | class180 | ★★ 比赛会考，笔试少见。一棵树不变，问很多次，每次只给几个点，所有的 k 加起来不多：把这几个点，和路碰头的地方，变成一棵很小的树，只在小树上算。最少占领几个城市、两两修通道、炸桥、每个点归最近的管、病毒谁先到、走一圈拿宝物。要先会第 53 章和第 73 章 |
+| 112 | [线段树的合并与分裂](112_segment_tree_merge_split/README.md) | class181、182 | ★★ 比赛会考，笔试少见。树上每个点手里都有一份名单，要一路往上交：一份名单一棵线段树，两棵合成一棵，走一步就少一格，几十万次加起来也不慢。子树里比自己大的有几个、一群岛里第 k 小、左右可以换的时候逆序对最少几对、一条路上的点都多一样东西、树形 dp 的两张表合成一张，都能做；还能把一棵拆成两棵，拆了再合。有 10 道题，分四次学。要先会第 70 章的动态开点，第 2 次还要会第 76 章，第 3 次还要会第 53 章 |
 
 ## 怎么学
 
@@ -1310,5 +1311,25 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class180/Code05_TreelandAndViruses2 | 111_virtual_tree/05_viruses.cpp |
 | class180/Code06_TreasureHunt1 | 111_virtual_tree/06_treasure_hunt.cpp |
 | class180/Code06_TreasureHunt2 | 111_virtual_tree/06_treasure_hunt.cpp |
+| class181/Code01_PromotionCounting1 | 112_segment_tree_merge_split/01_promotion_counting.cpp |
+| class181/Code01_PromotionCounting2 | 112_segment_tree_merge_split/01_promotion_counting.cpp |
+| class181/Code02_NeverLand1 | 112_segment_tree_merge_split/02_never_land.cpp |
+| class181/Code02_NeverLand2 | 112_segment_tree_merge_split/02_never_land.cpp |
+| class181/Code03_RainyDayTail1 | 112_segment_tree_merge_split/04_rainy_day_tail.cpp |
+| class181/Code03_RainyDayTail2 | 112_segment_tree_merge_split/04_rainy_day_tail.cpp |
+| class181/Code04_LoveRunning1 | 112_segment_tree_merge_split/05_love_running.cpp |
+| class181/Code04_LoveRunning2 | 112_segment_tree_merge_split/05_love_running.cpp |
+| class181/Code05_MinimizeInversion1 | 112_segment_tree_merge_split/03_tree_rotations.cpp |
+| class181/Code05_MinimizeInversion2 | 112_segment_tree_merge_split/03_tree_rotations.cpp |
+| class182/Code01_LeadersGroup1 | 112_segment_tree_merge_split/06_leaders_group.cpp |
+| class182/Code01_LeadersGroup2 | 112_segment_tree_merge_split/06_leaders_group.cpp |
+| class182/Code02_Minimax1 | 112_segment_tree_merge_split/07_minimax.cpp |
+| class182/Code02_Minimax2 | 112_segment_tree_merge_split/07_minimax.cpp |
+| class182/Code03_Fate1 | 112_segment_tree_merge_split/08_fate.cpp |
+| class182/Code03_Fate2 | 112_segment_tree_merge_split/08_fate.cpp |
+| class182/Code04_SegmentTreeSplit1 | 112_segment_tree_merge_split/09_segment_tree_split.cpp |
+| class182/Code04_SegmentTreeSplit2 | 112_segment_tree_merge_split/09_segment_tree_split.cpp |
+| class182/Code05_MassChangeQueries1 | 112_segment_tree_merge_split/10_mass_change_queries.cpp |
+| class182/Code05_MassChangeQueries2 | 112_segment_tree_merge_split/10_mass_change_queries.cpp |
 
 </details>
