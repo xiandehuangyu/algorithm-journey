@@ -78,6 +78,7 @@ int main() {
         if (l < x) moveL(x, i);
         if (r > y) moveR(y, i);
     }
+    // 第二次离线：一个一个放。放好第 i 个，就把 note[i] 里的账都算掉。note[0] 里的一定是 0，不用算
     for (int i = 1; i <= n; i++) {
         R[i] = R[i - 1] + ask(a[i]);  // 自己和自己一样大，不算，所以连不连自己都一样，L 就是 R
         add(a[i]);
