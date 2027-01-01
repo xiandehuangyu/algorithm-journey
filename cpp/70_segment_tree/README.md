@@ -2759,6 +2759,7 @@ void lazyMin(int i, ll v) {
 | 3 | [洛谷 P1471 方差](https://www.luogu.com.cn/problem/P1471) | 拆开式子 |
 | 3 | [洛谷 P1558 色板游戏](https://www.luogu.com.cn/problem/P1558) | 有哪几种 |
 | 4 | [洛谷 P3740 [HAOI2014] 贴海报](https://www.luogu.com.cn/problem/P3740) | 离散化，补中间的点 |
+| 4 | [洛谷 SP138 POSTERS - Election Posters](https://www.luogu.com.cn/problem/SP138) | 题目 14，海报更多，有很多组 |
 | 4 | [洛谷 P2781 传教](https://www.luogu.com.cn/problem/P2781) | 动态开点 |
 | 4 | [力扣 2276 统计区间中的整数数目](https://leetcode.cn/problems/count-integers-in-intervals/) | 动态开点，不用欠账 |
 | 4 | [洛谷 P2161 [SHOI2009] 会场预约](https://www.luogu.com.cn/problem/P2161) | 用有序表存一段一段的 |
@@ -2817,6 +2818,13 @@ n 可能是负的，取余以后也可能是负的，要再加上 D。
 <summary>P2574 的提示</summary>
 
 和题目 8 一样，只是一开始不是全 0，要按字符串 <code>build</code>。字符串中间没有空格，要当作字符串读进来。
+
+</details>
+
+<details>
+<summary>SP138 的提示</summary>
+
+做法和<a href="#十五题目-14贴海报">题目 14</a>一样，要改三处。海报有 4 万张，离散化以后，位置最多有 16 万个，数组要开大。没有说墙有多长，就不用管会不会超出去。有很多组，每一组开始的时候，<code>c</code> 和 <code>seen</code> 都要清成 0。
 
 </details>
 
