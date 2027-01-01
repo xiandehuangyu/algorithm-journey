@@ -41,18 +41,18 @@ void build(int root) {
     }
 }
 
-int lca(int a, int b) {
-    if (dep[a] < dep[b]) swap(a, b);
-    int d = dep[a] - dep[b];
+int lca(int u, int v) {
+    if (dep[u] < dep[v]) swap(u, v);
+    int d = dep[u] - dep[v];
     for (int p = 0; p < H; p++)
-        if (d >> p & 1) a = to[a][p];
-    if (a == b) return a;
+        if (d >> p & 1) u = to[u][p];
+    if (u == v) return u;
     for (int p = H - 1; p >= 0; p--)
-        if (to[a][p] != to[b][p]) {
-            a = to[a][p];
-            b = to[b][p];
+        if (to[u][p] != to[v][p]) {
+            u = to[u][p];
+            v = to[v][p];
         }
-    return to[a][0];
+    return to[u][0];
 }
 
 int main() {
