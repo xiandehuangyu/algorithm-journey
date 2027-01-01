@@ -16,10 +16,10 @@ import java.io.InputStream;
 import java.io.OutputStreamWriter;
 import java.io.PrintWriter;
 
-public class Code11_LandPlan1 {
+public class Code12_LandPlan1 {
 
-	public static int MAXN = 201;
-	public static int MAXM = 1001;
+	public static int MAXN = 501;
+	public static int MAXM = 2001;
 	public static int INF = 1 << 30;
 	public static int a, b, n;
 
@@ -93,6 +93,26 @@ public class Code11_LandPlan1 {
 		return flow;
 	}
 
+	// u和v相邻
+	// 如果u和v不都在源点阵营，损失w的收益
+	// 如果u和v不都在汇点阵营，损失w的收益
+	public static void link(int u, int v, int w, int s, int t) {
+		int x = ++n;
+		addEdge(s, x, w);
+		addEdge(x, s, 0);
+		addEdge(x, u, INF);
+		addEdge(u, x, 0);
+		addEdge(x, v, INF);
+		addEdge(v, x, 0);
+		int y = ++n;
+		addEdge(y, t, w);
+		addEdge(t, y, 0);
+		addEdge(u, y, INF);
+		addEdge(y, u, 0);
+		addEdge(v, y, INF);
+		addEdge(y, v, 0);
+	}
+
 	public static void main(String[] args) throws IOException {
 		FastReader in = new FastReader(System.in);
 		PrintWriter out = new PrintWriter(new OutputStreamWriter(System.out));
@@ -104,10 +124,11 @@ public class Code11_LandPlan1 {
 		cntg = 1;
 		int sum = 0;
 		// i + j为偶数的格子为偶数组，i + j为奇数的格子为奇数组
-		// 按照以上的分组策略，相邻的格子一定属于不同的组
+		// 按照这种分组策略，相邻的格子一定属于不同的组
 		// 偶数组的格子在源点阵营表示商业区，在汇点阵营表示工业区
 		// 奇数组的格子在源点阵营表示工业区，在汇点阵营表示商业区
-		// 如果相邻的格子在同一阵营，那么建造的类型一定不同
+		// 如果相邻的格子在相同阵营，那么建造类型不同
+		// 如果相邻的格子在不同阵营，那么建造类型相同
 		// 第一个矩阵，每个格子建成商业区的收益
 		for (int i = 1, u, w; i <= a; i++) {
 			for (int j = 1; j <= b; j++) {
@@ -140,11 +161,12 @@ public class Code11_LandPlan1 {
 		}
 		// 第三个矩阵，读入每个格子的C值，计算每对相邻格子的额外收益
 		// 如果相邻格子u和v的建造类型不同，u获得C[u]，v获得C[v]
-		// 所以这对相邻格子获得的额外收益为w = C[u] + C[v]
-		// 两个方向都建容量为w的有向边
-		// 如果相邻格子属于不同阵营，说明实际建造类型相同
-		// 此时只有源点阵营到汇点阵营的边计入割，恰好损失w
-		// 只枚举上方和左侧的格子，每对相邻格子只处理一次
+		// 所以这对相邻格子获得的额外收益为 w = C[u] + C[v]
+		// u和v同在源点阵营 或者 同在汇点阵营，都表示建造类型不同，都有收益w
+		// 两份收益先都算上，实际情况不可能都获得，跑最小割确定损失多少
+		// 如果属于相同阵营，损失一份w，最终获得一份w
+		// 如果属于不同阵营，损失两份w，最终获得0
+		// 只需枚举上方和左侧的格子，这样每对相邻格子都会处理一次
 		for (int i = 1, u, v, w; i <= a; i++) {
 			for (int j = 1; j <= b; j++) {
 				u = (i - 1) * b + j;
@@ -152,24 +174,18 @@ public class Code11_LandPlan1 {
 				if (i > 1) {
 					v = u - b;
 					w = C[u] + C[v];
-					sum += w;
-					addEdge(u, v, w);
-					addEdge(v, u, 0);
-					addEdge(v, u, w);
-					addEdge(u, v, 0);
+					sum += 2 * w;
+					link(u, v, w, s, t);
 				}
 				if (j > 1) {
 					v = u - 1;
 					w = C[u] + C[v];
-					sum += w;
-					addEdge(u, v, w);
-					addEdge(v, u, 0);
-					addEdge(v, u, w);
-					addEdge(u, v, 0);
+					sum += 2 * w;
+					link(u, v, w, s, t);
 				}
 			}
 		}
-		// 所有收益之和 - 最小割(最小损失) = 能获得的最大收益总和
+		// 收益上限 - 最小损失 = 最大收益
 		out.println(sum - maxflow(s, t));
 		out.flush();
 		out.close();

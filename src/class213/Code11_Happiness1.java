@@ -17,10 +17,10 @@ import java.io.InputStream;
 import java.io.OutputStreamWriter;
 import java.io.PrintWriter;
 
-public class Code10_Happiness1 {
+public class Code11_Happiness1 {
 
-	public static int MAXN = 20001;
-	public static int MAXM = 100001;
+	public static int MAXN = 50001;
+	public static int MAXM = 200001;
 	public static int INF = 1 << 30;
 	public static int a, b, n;
 
@@ -92,26 +92,26 @@ public class Code10_Happiness1 {
 		return flow;
 	}
 
-	// u和v都选文科，才能获得额外的w
-	// 如果u选理科，割掉s到u的边，损失w
-	// 如果u选文科、v选理科，割掉u到v的边，损失w
-	// 两种情况互斥，所以这份喜悦值最多损失一次
+	// 共同选文科的连边
 	public static void bothArt(int u, int v, int w, int s) {
-		addEdge(s, u, w);
-		addEdge(u, s, 0);
-		addEdge(u, v, w);
-		addEdge(v, u, 0);
+		int x = ++n;
+		addEdge(s, x, w);
+		addEdge(x, s, 0);
+		addEdge(x, u, INF);
+		addEdge(u, x, 0);
+		addEdge(x, v, INF);
+		addEdge(v, x, 0);
 	}
 
-	// u和v都选理科，才能获得额外的w
-	// 如果u选文科，割掉u到t的边，损失w
-	// 如果u选理科、v选文科，割掉v到u的边，损失w
-	// 两种情况互斥，所以这份喜悦值最多损失一次
+	// 共同选理科的连边
 	public static void bothScience(int u, int v, int w, int t) {
-		addEdge(u, t, w);
-		addEdge(t, u, 0);
-		addEdge(v, u, w);
-		addEdge(u, v, 0);
+		int y = ++n;
+		addEdge(y, t, w);
+		addEdge(t, y, 0);
+		addEdge(u, y, INF);
+		addEdge(y, u, 0);
+		addEdge(v, y, INF);
+		addEdge(y, v, 0);
 	}
 
 	public static void main(String[] args) throws IOException {
@@ -186,7 +186,7 @@ public class Code10_Happiness1 {
 				bothScience(u, v, w, t);
 			}
 		}
-		// 所有喜悦值之和 - 最小割(最小损失) = 能获得的最大喜悦值总和
+		// 收益上限 - 最小损失 = 最大收益
 		out.println(sum - maxflow(s, t));
 		out.flush();
 		out.close();
