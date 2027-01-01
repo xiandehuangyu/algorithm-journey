@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 117 个知识点，对应 `class001` ~ `class190`。**
+**目前完成了前 118 个知识点，对应 `class001` ~ `class192`。**
 
 ## 目录
 
@@ -128,6 +128,7 @@
 | 115 | [边分治和边分树](115_edge_decomposition/README.md) | class187 | ★★ 比赛里的难题才用，笔试不考。点分治每次拿掉一个点，剩下的块可能很多；剪断一条边，正好只有两块，两边配一配就行。路上的点数乘最小的数、颜色差不多的路全都乘起来，都这样做。把切的样子存下来，就是边分树，能像线段树一样可持久化、两棵合成一棵：一段编号里的点到 x 一共多远、一个式子里有两棵树的最近公共祖先、三棵树上加起来最远的两个点。有 5 道题，分两类。要先会第 113 章的点分治，题目 3 还要会第 99 章，题目 4、5 还要会第 112 章，题目 5 还要会第 114 章 |
 | 116 | [欧拉路径](116_euler_path/README.md) | class188 | ★★ 力扣上有几道，比赛里常见。每条边正好走一次：数一数每个点的边，就知道走不走得完、从哪里开始；走不动了才记下来，最后倒过来。首尾要接上的题，都是它：数对、单词、字母对。一串数字，装下所有的密码，也是它。最后变一变：拆成一圈一圈、几条边粘成一条、每条边至少走一次走得最少。有 11 道题，分四次学 |
 | 117 | [强连通分量和缩点](117_strongly_connected/README.md) | class189 ~ 190 | ★★ 比赛里很常见，力扣上不多。互相都能走到的点分在一块，就是强连通分量；把一块缩成一个点，图里就没有圈了，再数一数、或者按顺序算一遍，就是答案。至少从几个地方开始、至少加几条边、路可以重复走最多拿多少、随便两个点都有一边能走到，都是它；局域网里不花时间、装软件绕成了圈、分糖果，也要先缩点。先学递归的写法，再学自己开一个栈，几十万个点也不会崩溃。有 19 道题，分七次学 |
+| 118 | [割边、边双连通分量和缩点](118_bridges/README.md) | class191 ~ 192 | ★★ 比赛里很常见，力扣上不多。一条边断开了，就有人走不到了，叫割边；断开哪一条都还连着的点，分成一块，缩成一个点，剩下的就是一棵树，以前学过的树上的办法都能用。至少再加几条边就没有割边、每条边只能走一次还能不能拿到东西、怎么改成单行道还能互相走到、不管怎么走都要经过哪些边、敌人会切断一条路有几种安排，都是它。缩完的树不用存，看块的编号，就知道谁在上面。有 14 道题，分六次学 |
 
 ## 怎么学
 
@@ -1454,5 +1455,33 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class190/Code08_Candy2 | 117_strongly_connected/19_candy.cpp |
 | class190/Code09_KillingGame1 | 117_strongly_connected/10_killing_game.cpp |
 | class190/Code09_KillingGame2 | 117_strongly_connected/10_killing_game.cpp |
+| class191/Code01_CutEdge1 | 118_bridges/01_bridges.cpp |
+| class191/Code01_CutEdge2 | 118_bridges/01_bridges.cpp |
+| class191/Code02_CutEdge1 | 118_bridges/02_critical_connections.cpp |
+| class191/Code02_CutEdge2 | 118_bridges/02_critical_connections.cpp |
+| class191/Code03_CriticalNetworkLines1 | 118_bridges/03_critical_network_lines.cpp |
+| class191/Code03_CriticalNetworkLines2 | 118_bridges/03_critical_network_lines.cpp |
+| class191/Code04_BertownRoads1 | 118_bridges/04_bertown_roads.cpp |
+| class191/Code04_BertownRoads2 | 118_bridges/04_bertown_roads.cpp |
+| class191/Code05_EBCC1 | 118_bridges/05_two_edge_connected.cpp |
+| class191/Code05_EBCC2 | 118_bridges/05_two_edge_connected.cpp |
+| class191/Code06_Network1 | 118_bridges/07_network.cpp |
+| class191/Code06_Network2 | 118_bridges/07_network.cpp |
+| class191/Code07_RedundantPaths1 | 118_bridges/06_redundant_paths.cpp |
+| class191/Code07_RedundantPaths2 | 118_bridges/06_redundant_paths.cpp |
+| class192/Code01_PursuitArtifacts1 | 118_bridges/08_pursuit_for_artifacts.cpp |
+| class192/Code01_PursuitArtifacts2 | 118_bridges/08_pursuit_for_artifacts.cpp |
+| class192/Code02_MostBridges1 | 118_bridges/09_most_bridges.cpp |
+| class192/Code02_MostBridges2 | 118_bridges/09_most_bridges.cpp |
+| class192/Code03_PrisonBreak1 | 118_bridges/10_prison_break.cpp |
+| class192/Code03_PrisonBreak2 | 118_bridges/10_prison_break.cpp |
+| class192/Code04_GodCheat1 | 118_bridges/11_organic_chemistry.cpp |
+| class192/Code04_GodCheat2 | 118_bridges/11_organic_chemistry.cpp |
+| class192/Code05_Traveler1 | 118_bridges/12_traveler.cpp |
+| class192/Code05_Traveler2 | 118_bridges/12_traveler.cpp |
+| class192/Code06_OneDirection1 | 118_bridges/13_case_of_computer_network.cpp |
+| class192/Code06_OneDirection2 | 118_bridges/13_case_of_computer_network.cpp |
+| class192/Code07_MilitaryCamp1 | 118_bridges/14_military_camp.cpp |
+| class192/Code07_MilitaryCamp2 | 118_bridges/14_military_camp.cpp |
 
 </details>
