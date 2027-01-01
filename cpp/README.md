@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 115 个知识点，对应 `class001` ~ `class187`。**
+**目前完成了前 116 个知识点，对应 `class001` ~ `class188`。**
 
 ## 目录
 
@@ -126,6 +126,7 @@
 | 113 | [点分治和点分树](113_centroid_decomposition/README.md) | class183～185 | ★★ 比赛会考，笔试少见。树上有几条路满足条件，或者最好的路是哪一条：挑一个最中间的点当头，先只管经过它的路，路就变成了两半；算完把它拿掉，剩下的几块各做一遍，十几层就切完了。正好长 k、不超过 k、又管长度又管边数、中位数最大、路上的字母是重复的单词，都能做；选一个点让最远的最近、选一片连着的点、一段编号里最近的两个点，也能这样切。点上的数会改，或者要问一个、答一个，就把切的样子存下来，变成点分树：离 x 不超过 k 步的加起来是多少、补给站放在哪里最省、最远的两个黑点，都只要往上走十几步。有 22 道题，分六次学。要先会第 74 章的重心，第 2、5、6 次还要会树状数组，第 3 次还要会线段树、二分答案、单调队列和哈希，第 4 次还要会树上的背包 |
 | 114 | [一步求出最近公共祖先](114_constant_time_lca/README.md) | class186 | ★★ 比赛会考，笔试少见。把树排成一排数，最近公共祖先就是一段里最小的那个，看表里的两格就知道，问几千万次也不慢；只要隔多远，连是谁都不用查。还把五种求法放在一起量，说清楚什么时候用哪一种。只有一道题，用两种办法各做一遍。要先会第 73 章，还有第 72 章的 ST 表、第 53 章的 dfn 序 |
 | 115 | [边分治和边分树](115_edge_decomposition/README.md) | class187 | ★★ 比赛里的难题才用，笔试不考。点分治每次拿掉一个点，剩下的块可能很多；剪断一条边，正好只有两块，两边配一配就行。路上的点数乘最小的数、颜色差不多的路全都乘起来，都这样做。把切的样子存下来，就是边分树，能像线段树一样可持久化、两棵合成一棵：一段编号里的点到 x 一共多远、一个式子里有两棵树的最近公共祖先、三棵树上加起来最远的两个点。有 5 道题，分两类。要先会第 113 章的点分治，题目 3 还要会第 99 章，题目 4、5 还要会第 112 章，题目 5 还要会第 114 章 |
+| 116 | [欧拉路径](116_euler_path/README.md) | class188 | ★★ 力扣上有几道，比赛里常见。每条边正好走一次：数一数每个点的边，就知道走不走得完、从哪里开始；走不动了才记下来，最后倒过来。首尾要接上的题，都是它：数对、单词、字母对。一串数字，装下所有的密码，也是它。最后变一变：拆成一圈一圈、几条边粘成一条、每条边至少走一次走得最少。有 11 道题，分四次学 |
 
 ## 怎么学
 
@@ -1392,5 +1393,27 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class187/Code04_ViolentWriting2 | 115_edge_decomposition/04_two_trees.cpp |
 | class187/Code05_Passage1 | 115_edge_decomposition/05_three_trees.cpp |
 | class187/Code05_Passage2 | 115_edge_decomposition/05_three_trees.cpp |
+| class188/Code01_DirectedEuler1 | 116_euler_path/01_directed_path.cpp |
+| class188/Code01_DirectedEuler2 | 116_euler_path/01_directed_path.cpp |
+| class188/Code02_UndirectedEuler1 | 116_euler_path/02_undirected_path.cpp |
+| class188/Code02_UndirectedEuler2 | 116_euler_path/02_undirected_path.cpp |
+| class188/Code03_Arrangement1 | 116_euler_path/03_arrange_pairs.cpp |
+| class188/Code03_Arrangement2 | 116_euler_path/03_arrange_pairs.cpp |
+| class188/Code04_WordChain1 | 116_euler_path/04_word_chain.cpp |
+| class188/Code04_WordChain2 | 116_euler_path/04_word_chain.cpp |
+| class188/Code05_LetterPairs1 | 116_euler_path/05_letter_pairs.cpp |
+| class188/Code05_LetterPairs2 | 116_euler_path/05_letter_pairs.cpp |
+| class188/Code06_CrackingTheSafe1 | 116_euler_path/06_crack_the_safe.cpp |
+| class188/Code06_CrackingTheSafe2 | 116_euler_path/06_crack_the_safe.cpp |
+| class188/Code07_Password1 | 116_euler_path/07_all_codes.cpp |
+| class188/Code07_Password2 | 116_euler_path/07_all_codes.cpp |
+| class188/Code08_Taiko1 | 116_euler_path/08_drum.cpp |
+| class188/Code08_Taiko2 | 116_euler_path/08_drum.cpp |
+| class188/Code09_GarbageTruck1 | 116_euler_path/09_garbage_trucks.cpp |
+| class188/Code09_GarbageTruck2 | 116_euler_path/09_garbage_trucks.cpp |
+| class188/Code10_Postman1 | 116_euler_path/10_postman.cpp |
+| class188/Code10_Postman2 | 116_euler_path/10_postman.cpp |
+| class188/Code11_DingXiangRoad1 | 116_euler_path/11_lilac_road.cpp |
+| class188/Code11_DingXiangRoad2 | 116_euler_path/11_lilac_road.cpp |
 
 </details>
