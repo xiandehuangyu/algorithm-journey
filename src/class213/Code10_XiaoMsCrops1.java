@@ -1,13 +1,12 @@
 package class213;
 
 // 小M的作物，java版
-// 一共p种作物，每种作物都要选择耕地A或者耕地B
+// 一共p种作物，每种作物都要选择耕种的土地，耕地A或者耕地B，二选一
 // 给定每种作物在耕地A的收益，再给定每种作物在耕地B的收益
-// 然后给定m个组合，格式 k c d <k个作物的编号>，含义如下
-// 如果这k种作物都种在A，额外获得c的收益
-// 如果这k种作物都种在B，额外获得d的收益
-// 如果这k种作物分开了，该组合没有额外收益
-// 打印能获得的最大收益总和
+// 一共m个组合，格式为 k c d <k个作物的编号>，含义如下
+// 组合涉及k种作物，给出k个编号，都种在A的额外收益为c，都种在B的额外收益为d
+// 如果这k种作物没有都种在一起，那么该组合没有额外收益
+// 你来确定每种作物耕种在哪，打印能获得的最大收益总和
 // 1 <= k < p <= 1000
 // 1 <= m <= 1000
 // 0 <= 收益值 <= 1000
@@ -19,7 +18,7 @@ import java.io.InputStream;
 import java.io.OutputStreamWriter;
 import java.io.PrintWriter;
 
-public class Code12_XiaoMsCrops1 {
+public class Code10_XiaoMsCrops1 {
 
 	public static int MAXN = 5001;
 	public static int MAXM = 3000001;
@@ -104,14 +103,14 @@ public class Code12_XiaoMsCrops1 {
 		cntg = 1;
 		int sum = 0;
 		// 源点阵营表示种在A，汇点阵营表示种在B
-		// 如果作物i种在B，割掉源点到i的边，损失为w
+		// 先给出每种作物种在A的收益
 		for (int i = 1, w; i <= p; i++) {
 			w = in.nextInt();
 			sum += w;
 			addEdge(s, i, w);
 			addEdge(i, s, 0);
 		}
-		// 如果作物i种在A，割掉i到汇点的边，损失为w
+		// 再给出每种作物种在B的收益
 		for (int i = 1, w; i <= p; i++) {
 			w = in.nextInt();
 			sum += w;
@@ -124,7 +123,7 @@ public class Code12_XiaoMsCrops1 {
 			c = in.nextInt();
 			d = in.nextInt();
 			sum += c + d;
-			// 建立两个辅助点，x负责都种在A的额外收益，y负责都种在B的额外收益
+			// 建立两个虚点
 			x = ++n;
 			y = ++n;
 			addEdge(s, x, c);
@@ -133,20 +132,13 @@ public class Code12_XiaoMsCrops1 {
 			addEdge(t, y, 0);
 			for (int j = 1, u; j <= k; j++) {
 				u = in.nextInt();
-				// 源点到x已经连边，x到该组合的每个点，都连容量为INF的边
-				// 最小割不会切掉容量为INF的边
-				// 所以只要有一种作物属于汇点阵营，x就一定属于汇点阵营
-				// 此时s到x的边被割掉，只损失一次c
 				addEdge(x, u, INF);
 				addEdge(u, x, 0);
-				// y到汇点已经连边，该组合的每个点到y，都连容量为INF的边
-				// 最小割不会切掉容量为INF的边
-				// 所以只要有一种作物属于源点阵营，y就一定属于源点阵营
-				// 此时y到t的边被割掉，只损失一次d
 				addEdge(u, y, INF);
 				addEdge(y, u, 0);
 			}
 		}
+		// 收益上限 - 最小损失 = 最大收益
 		out.println(sum - maxflow(s, t));
 		out.flush();
 		out.close();

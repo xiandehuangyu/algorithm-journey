@@ -1,14 +1,13 @@
 package class213;
 
 // 最优标记，java版
-// 一共p个点，m条无向边，给定每条边的两个端点
-// 每个点的点权都是非负整数，不同点的点权可以相同
+// 一共p个点，点权是非负整数，一共m条无向边，给定每条边的两个端点
 // 给定k个不同的点编号，以及对应的点权，你可以设置剩下点的点权
-// 每条边的边权为两端点权的异或值，先保证所有边的边权之和最小
-// 在此基础上，再保证所有点的点权之和最小
+// 每条边的边权为两端点权的异或值，先保证所有边的边权之和最小，再保证所有点的点权之和最小
 // 按照编号从小到大，依次打印点权，每行一个，找到任意一种最优方案即可
-// 测试组数10以内      0 <= 点权 <= 2^31 - 1
-// 1 <= p <= 500     0 <= m <= 3000
+// 0 <= 点权 <= 2^31 - 1
+// 1 <= p <= 500
+// 0 <= m <= 3000
 // 测试链接 : https://www.luogu.com.cn/problem/SP839
 // 测试链接 : https://www.spoj.com/problems/OPTM/
 // 提交以下的code，提交时请把类名改成"Main"，可以通过所有测试用例
@@ -29,8 +28,8 @@ public class Code09_OptimalMarks1 {
 	public static int[] a = new int[MAXM];
 	public static int[] b = new int[MAXM];
 
-	// val[i]表示一开始给定的点权，-1表示没有给定
-	public static int[] val = new int[MAXN];
+	// init[i]表示初始给定的点权，-1表示没有给定
+	public static int[] init = new int[MAXN];
 
 	// ans[i]表示最终确定的点权
 	public static int[] ans = new int[MAXN];
@@ -107,19 +106,17 @@ public class Code09_OptimalMarks1 {
 		n = p;
 		int s = ++n;
 		int t = ++n;
-		// 异或的每一位互不影响，每次只考虑其中一位
+		// 每一位可以独立设置，每次处理一位
 		for (int bit = 0; bit <= 30; bit++) {
+			// 每次重新建图
 			cntg = 1;
 			for (int i = 1; i <= n; i++) {
 				head[i] = 0;
 			}
-			int curb = 1 << bit;
-			// 源点侧表示当前位为1
-			// 汇点侧表示当前位为0
-			// 给定点权的点不能更改阵营
+			// 源点侧表示当前位为1，汇点侧表示当前位为0，初始给定点权就不能改变阵营
 			for (int i = 1; i <= p; i++) {
-				if (val[i] != -1) {
-					if ((val[i] & curb) != 0) {
+				if (init[i] != -1) {
+					if ((init[i] & (1 << bit)) != 0) {
 						addEdge(s, i, INF);
 						addEdge(i, s, 0);
 					} else {
@@ -128,8 +125,8 @@ public class Code09_OptimalMarks1 {
 					}
 				}
 			}
-			// 一条边的两个端点在当前位上不同，当前位才会对边权和贡献(1 << bit)
-			// 只需要让这样的边尽量少，两个方向都设置边，容量为1
+			// 一条边的两个端点在当前位上不同，才会对边权和贡献 (1 << bit)
+			// 所以需要让这样的边尽量少，也就是求解最小割，注意两个方向连边
 			for (int i = 1; i <= m; i++) {
 				addEdge(a[i], b[i], 1);
 				addEdge(b[i], a[i], 0);
@@ -137,12 +134,14 @@ public class Code09_OptimalMarks1 {
 				addEdge(a[i], b[i], 0);
 			}
 			maxflow(s, t);
-			// 跑完最大流之后，最后一次bfs找到的点，就是残量网络中从源点出发能到达的点
-			// 这些点在任何最小割中都必须属于源点侧
-			// 只让这些点的当前位为1，就能在最小割的前提下，让这一位为1的点最少
+			// 跑完最大流之后，在最后的残量网络中，找到从源点出发能到达的所有点
+			// 在所有最小割方案中，这些点构成最小的源点侧点集，即源点侧最小性
+			// 只让这些点的当前位为1，其他点的当前位为0
+			// 在最小割的前提下，保证当前位为1的点最少
+			// 每一位都这样处理，就能在边权和最小的前提下，保证点权和最小
 			for (int i = 1; i <= p; i++) {
 				if (dis[i] != n) {
-					ans[i] |= curb;
+					ans[i] |= 1 << bit;
 				}
 			}
 		}
@@ -160,13 +159,13 @@ public class Code09_OptimalMarks1 {
 				b[i] = in.nextInt();
 			}
 			for (int i = 1; i <= p; i++) {
-				val[i] = -1;
+				init[i] = -1;
 				ans[i] = 0;
 			}
 			int k = in.nextInt();
 			for (int i = 1, u; i <= k; i++) {
 				u = in.nextInt();
-				val[u] = in.nextInt();
+				init[u] = in.nextInt();
 			}
 			compute();
 			for (int i = 1; i <= p; i++) {

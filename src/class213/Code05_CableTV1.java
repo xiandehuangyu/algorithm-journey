@@ -3,7 +3,7 @@ package class213;
 // 有线电视网络，java版
 // 一共p个点，m条无向边，点编号从0到p-1，边格式为"(u,v)"，u < v
 // 如果破坏一个点，那么和该点相连的所有边都会失效
-// 希望破坏若干个点，使得剩下的点中，至少有两个点是不连通的
+// 希望破坏若干个点，使得剩下的点中，至少有一对点不连通
 // 打印最少需要破坏的点数，如果原图不连通打印0
 // 如果无论怎么破坏，剩余的图都连通，打印p
 // 特别规定，没有点的图和只有一个点的图是连通的
@@ -25,6 +25,7 @@ public class Code05_CableTV1 {
 	public static int INF = 1 << 30;
 	public static int p, m, n;
 
+	// 两点之间是否有直接边
 	public static boolean[][] graph = new boolean[MAXN][MAXN];
 
 	public static int[] head = new int[MAXN];
@@ -100,15 +101,12 @@ public class Code05_CableTV1 {
 		for (int i = 1; i <= p; i++) {
 			for (int j = i + 1; j <= p; j++) {
 				if (!graph[i][j]) {
-					// 恢复初始容量
+					// 恢复正向边的初始容量
 					for (int e = 2; e <= cntg; e += 2) {
 						limit[e] += limit[e ^ 1];
 						limit[e ^ 1] = 0;
 					}
 					ans = Math.min(ans, maxflow(i + p, j));
-					if (ans == 0) {
-						return 0;
-					}
 				}
 			}
 		}
