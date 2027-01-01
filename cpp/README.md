@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 118 个知识点，对应 `class001` ~ `class192`。**
+**目前完成了前 119 个知识点，对应 `class001` ~ `class193`。**
 
 ## 目录
 
@@ -129,6 +129,7 @@
 | 116 | [欧拉路径](116_euler_path/README.md) | class188 | ★★ 力扣上有几道，比赛里常见。每条边正好走一次：数一数每个点的边，就知道走不走得完、从哪里开始；走不动了才记下来，最后倒过来。首尾要接上的题，都是它：数对、单词、字母对。一串数字，装下所有的密码，也是它。最后变一变：拆成一圈一圈、几条边粘成一条、每条边至少走一次走得最少。有 11 道题，分四次学 |
 | 117 | [强连通分量和缩点](117_strongly_connected/README.md) | class189 ~ 190 | ★★ 比赛里很常见，力扣上不多。互相都能走到的点分在一块，就是强连通分量；把一块缩成一个点，图里就没有圈了，再数一数、或者按顺序算一遍，就是答案。至少从几个地方开始、至少加几条边、路可以重复走最多拿多少、随便两个点都有一边能走到，都是它；局域网里不花时间、装软件绕成了圈、分糖果，也要先缩点。先学递归的写法，再学自己开一个栈，几十万个点也不会崩溃。有 19 道题，分七次学 |
 | 118 | [割边、边双连通分量和缩点](118_bridges/README.md) | class191 ~ 192 | ★★ 比赛里很常见，力扣上不多。一条边断开了，就有人走不到了，叫割边；断开哪一条都还连着的点，分成一块，缩成一个点，剩下的就是一棵树，以前学过的树上的办法都能用。至少再加几条边就没有割边、每条边只能走一次还能不能拿到东西、怎么改成单行道还能互相走到、不管怎么走都要经过哪些边、敌人会切断一条路有几种安排，都是它。缩完的树不用存，看块的编号，就知道谁在上面。有 14 道题，分六次学 |
+| 119 | [割点和点双连通分量](119_cut_vertices/README.md) | class193 | ★★ 比赛里很常见，力扣上不多。拿走一个点，就有人走不到了，叫割点；随便拿走哪一个点，剩下的都还连着，这样的点分成一块，割点会在好几块里。拿走一个点最多剩几片、不管怎么走都要经过哪些点、一个一个地夺回来还不能断开、设几个出口塌了哪里都逃得出去、坐成一圈人数要是奇数，都是它。和割边的写法很像，哪里不一样，有一张表放在一起比。有 8 道题，分三次学 |
 
 ## 怎么学
 
@@ -1483,5 +1484,21 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class192/Code06_OneDirection2 | 118_bridges/13_case_of_computer_network.cpp |
 | class192/Code07_MilitaryCamp1 | 118_bridges/14_military_camp.cpp |
 | class192/Code07_MilitaryCamp2 | 118_bridges/14_military_camp.cpp |
+| class193/Code01_CutVertex1 | 119_cut_vertices/01_cut_vertices.cpp |
+| class193/Code01_CutVertex2 | 119_cut_vertices/01_cut_vertices.cpp |
+| class193/Code02_Electricity1 | 119_cut_vertices/02_electricity.cpp |
+| class193/Code02_Electricity2 | 119_cut_vertices/02_electricity.cpp |
+| class193/Code03_Sniffer1 | 119_cut_vertices/03_sniffer.cpp |
+| class193/Code03_Sniffer2 | 119_cut_vertices/03_sniffer.cpp |
+| class193/Code04_VBCC1 | 119_cut_vertices/04_biconnected.cpp |
+| class193/Code04_VBCC2 | 119_cut_vertices/04_biconnected.cpp |
+| class193/Code05_VBCC1 | 119_cut_vertices/05_blocks_in_order.cpp |
+| class193/Code05_VBCC2 | 119_cut_vertices/05_blocks_in_order.cpp |
+| class193/Code06_Recapture1 | 119_cut_vertices/06_recapture.cpp |
+| class193/Code06_Recapture2 | 119_cut_vertices/06_recapture.cpp |
+| class193/Code07_MiningFarm1 | 119_cut_vertices/07_mining_farm.cpp |
+| class193/Code07_MiningFarm2 | 119_cut_vertices/07_mining_farm.cpp |
+| class193/Code08_RoundTable1 | 119_cut_vertices/08_round_table.cpp |
+| class193/Code08_RoundTable2 | 119_cut_vertices/08_round_table.cpp |
 
 </details>

@@ -795,7 +795,7 @@ if (blocks.size() == 1) {  // 没有割点。设一个不够，它自己可能�
 
 **复杂度**：每组 O(n + m)。最大的数据，实测 60 组一共不到 0.01 秒。
 
-**现在去写**：[洛谷 P3225 [HNOI2012] 矿场搭建](https://www.luogu.com.cn/problem/P3225)，对照 [07_mining_farm.cpp](07_mining_farm.cpp)。
+**现在去写**：[洛谷 P3225 [ICPC 2011 WF / HNOI2012] 矿场搭建](https://www.luogu.com.cn/problem/P3225)，对照 [07_mining_farm.cpp](07_mining_farm.cpp)。
 
 ---
 
@@ -1127,7 +1127,7 @@ R 过了 z，就再也没有碰到 A 和 B，z 也不是 p1，所以这两条不
 | 2 | [洛谷 P8435 【模板】点双连通分量](https://www.luogu.com.cn/problem/P8435) | 题目 4，要能默写 |
 | 2 | [洛谷 B3610 无向图的块](https://www.luogu.com.cn/problem/B3610) | 题目 5 |
 | 3 | [力扣 LCP 54 夺回据点](https://leetcode.cn/problems/s5kipK/) | 题目 6 |
-| 3 | [洛谷 P3225 [HNOI2012] 矿场搭建](https://www.luogu.com.cn/problem/P3225) | 题目 7 |
+| 3 | [洛谷 P3225 [ICPC 2011 WF / HNOI2012] 矿场搭建](https://www.luogu.com.cn/problem/P3225) | 题目 7 |
 | 3 | [洛谷 SP2878](https://www.luogu.com.cn/problem/SP2878) 或者 [SPOJ KNIGHTS](https://www.spoj.com/problems/KNIGHTS/) | 题目 8 |
 
 **巩固**
