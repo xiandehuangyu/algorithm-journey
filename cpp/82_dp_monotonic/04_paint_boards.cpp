@@ -1,9 +1,11 @@
 // n 块木板排成一排，m 个工人。每个工人只能刷连着的一段，最多 l 块，而且必须有第 s 块，每刷一块得 p 块钱。也可以不刷
 // 每块木板最多刷一次。所有工人一共最多得多少钱
 // 对应原库：class130/Code04_PaintingMaximumScore.java
-// 测试链接：http://poj.org/problem?id=1821
+// 测试链接：https://www.luogu.com.cn/problem/P10978
+// 测试链接：https://ac.nowcoder.com/acm/contest/1049/A
 //
-// 输入：有很多组。每组第一行 n m；接着 m 行，每行 l p s。n 最大 16000，m 最大 100，p 最大 10000，s 都不一样
+// 输入：第一行 n m；接着 m 行，每行 l p s。n 最大 16000，m 最大 100，p 最大 10000，s 都不一样
+//       可能有好几组，所以读到文件结束
 // 输出：每组一行，最多得多少钱
 // 样例输入：
 // 8 4
@@ -14,8 +16,7 @@
 // 样例输出：
 // 17
 
-#include <cstdio>
-#include <algorithm>
+#include <bits/stdc++.h>
 using namespace std;
 
 const int N = 16005;
@@ -31,8 +32,10 @@ int q[N];        // 单调队列，存前面的工人刷到第几块。从头到
 int val(int k, int p) { return f[k] - p * k; }
 
 int main() {
-    while (scanf("%d%d", &n, &m) == 2) {
-        for (int i = 0; i < m; i++) scanf("%d%d%d", &w[i].l, &w[i].p, &w[i].s);
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+    while (cin >> n >> m) {
+        for (int i = 0; i < m; i++) cin >> w[i].l >> w[i].p >> w[i].s;
         sort(w, w + m);  // 必须刷的那一块在左边的，先安排
         fill(f, f + n + 1, 0);
         for (int i = 0; i < m; i++) {
@@ -50,7 +53,7 @@ int main() {
             }
             copy(g, g + n + 1, f);
         }
-        printf("%d\n", f[n]);
+        cout << f[n] << "\n";
     }
     return 0;
 }

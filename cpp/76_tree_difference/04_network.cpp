@@ -1,8 +1,9 @@
 // n 个点，n - 1 条老边连成一棵树，又加了 m 条新边。剪断一条老边和一条新边，让图断开，有几种剪法？
 // 对应原库：class122/Code04_Network.java
-// 测试链接：http://poj.org/problem?id=3417
+// 测试链接：https://www.luogu.com.cn/problem/P10931
+// 测试链接：https://ac.nowcoder.com/acm/problem/51254
 //
-// 输入：第一行 n m（最大都是 100000）；下面 n - 1 行，每行一条老边；下面 m 行，每行一条新边
+// 输入：第一行 n m（n 最大 100000，m 最大 200000）；下面 n - 1 行，每行一条老边；下面 m 行，每行一条新边
 // 输出：有几种剪法
 // 样例输入：
 // 9 2
@@ -19,20 +20,27 @@
 // 样例输出：
 // 10
 
-// POJ 的编译器很老，不能用 bits/stdc++.h，也不能写 auto、for (int v : g[u])。所以这道题用老的写法
-#include <algorithm>
-#include <iostream>
+#include <bits/stdc++.h>
 using namespace std;
 
 const int N = 100005, H = 17;
-int head[N], nxt[N * 2], ver[N * 2], tot;  // 链式前向星，讲解在第 41 章
-int dep[N], to[N][H], q[N];
+vector<int> g[N], q;  // g 里只放老边，q 是从上往下的顺序
+int dep[N], to[N][H];
 int cnt[N];  // cnt[u]：u 和父亲之间的老边，被几条新边绕过去
 
-void add(int u, int v) {
-    ver[++tot] = v;
-    nxt[tot] = head[u];
-    head[u] = tot;
+void build(int root) {
+    q = {root};
+    dep[root] = 1;
+    for (int i = 0; i < (int)q.size(); i++) {
+        int u = q[i];
+        for (int p = 1; p < H; p++) to[u][p] = to[to[u][p - 1]][p - 1];
+        for (int v : g[u])
+            if (v != to[u][0]) {
+                to[v][0] = u;
+                dep[v] = dep[u] + 1;
+                q.push_back(v);
+            }
+    }
 }
 
 int lca(int a, int b) {
@@ -51,29 +59,16 @@ int lca(int a, int b) {
 
 int main() {
     ios::sync_with_stdio(false);
-    cin.tie(0);
+    cin.tie(nullptr);
     int n, m;
     cin >> n >> m;
     for (int i = 1; i < n; i++) {
         int x, y;
         cin >> x >> y;
-        add(x, y);
-        add(y, x);
+        g[x].push_back(y);
+        g[y].push_back(x);
     }
-    int len = 0;
-    q[len++] = 1;
-    dep[1] = 1;
-    for (int i = 0; i < len; i++) {
-        int u = q[i];
-        for (int p = 1; p < H; p++) to[u][p] = to[to[u][p - 1]][p - 1];
-        for (int e = head[u]; e; e = nxt[e]) {
-            int v = ver[e];
-            if (v == to[u][0]) continue;
-            to[v][0] = u;
-            dep[v] = dep[u] + 1;
-            q[len++] = v;
-        }
-    }
+    build(1);
     for (int i = 0; i < m; i++) {
         int a, b;
         cin >> a >> b;
@@ -81,7 +76,7 @@ int main() {
         cnt[b]++;
         cnt[lca(a, b)] -= 2;  // 数的是边。x 和父亲之间的边，两边上来的都不走，所以减 2
     }
-    long long ans = 0;  // 最多 10 万 × 10 万 = 100 亿，原库用的 int 放不下
+    long long ans = 0;  // 10 万条老边，每条最多 20 万种，乘起来 int 放不下
     for (int i = n - 1; i > 0; i--) {
         int u = q[i];
         if (cnt[u] == 0) ans += m;       // 剪断这条老边，就已经断开了，新边随便剪哪一条

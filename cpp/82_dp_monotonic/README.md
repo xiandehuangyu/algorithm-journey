@@ -369,7 +369,7 @@ int val(int k, int p) { return f[k] - p * k; }
 
 **复杂度**：每个工人，每个 k 进队一次，每个 j 算一次。时间 O(mn)，空间 O(n)。
 
-**现在去写**：[POJ 1821](http://poj.org/problem?id=1821)，对照 [04_paint_boards.cpp](04_paint_boards.cpp)。POJ 的编译器很老，不能用 `bits/stdc++.h`，也不能用 `auto`。
+**现在去写**：[洛谷 P10978](https://www.luogu.com.cn/problem/P10978)，对照 [04_paint_boards.cpp](04_paint_boards.cpp)。
 
 ---
 
@@ -798,6 +798,7 @@ long long down(long long x, long long c) {
 | 1 | [洛谷 P3572 PTA-Little Bird](https://www.luogu.com.cn/problem/P3572) | 一样好的，再比高度 |
 | 1 | [洛谷 CF372C Watching Fireworks is Fun](https://www.luogu.com.cn/problem/CF372C) | 每个烟花用一次 |
 | 1 | [洛谷 P3957 跳房子](https://www.luogu.com.cn/problem/P3957) | 先二分，再用单调队列 |
+| 2 | [洛谷 P10978 Fence](https://www.luogu.com.cn/problem/P10978) | 题目 4，每个工人用一次 |
 | 2 | [洛谷 P2034 选择数字](https://www.luogu.com.cn/problem/P2034) | 换一种看法，不用拆开 |
 | 2 | [洛谷 CF1077F2 Pictures with Kittens (hard version)](https://www.luogu.com.cn/problem/CF1077F2) | 正好选 x 张 |
 | 3 | [洛谷 CF1313C2 Skyscrapers (hard version)](https://www.luogu.com.cn/problem/CF1313C2) | 和题目 8 差不多，左右都做 |

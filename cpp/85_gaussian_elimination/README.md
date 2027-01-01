@@ -740,7 +740,7 @@ for (int c = 1; c <= n; c++) {
 
 **复杂度**：O(n² × m)，300 × 300 × 300 = 2700 万。
 
-**现在去写**：[POJ 2947](http://poj.org/problem?id=2947)，对照 [07_widget_factory.cpp](07_widget_factory.cpp)。有很多组数据，每一组都要先清空。
+**现在去写**：[洛谷 SP2883](https://www.luogu.com.cn/problem/SP2883) 或者 [SPOJ WIDGET](https://www.spoj.com/problems/WIDGET/)，对照 [07_widget_factory.cpp](07_widget_factory.cpp)。有很多组数据，每一组都要先清空。
 
 ---
 
@@ -997,6 +997,7 @@ n 一般是几百。只有 0 和 1 的，用 `bitset`，n 可以到 2000。
 | 2 | [洛谷 P10499 开关问题](https://www.luogu.com.cn/problem/P10499) | 有几种 |
 | 2 | [洛谷 CF895C Square Subsets](https://www.luogu.com.cn/problem/CF895C) | 和题目 5 一样，数有 10 万个 |
 | 2 | [洛谷 AT_abc366_g XOR Neighbors](https://www.luogu.com.cn/problem/AT_abc366_g) | 每一位各用一组解 |
+| 3 | [洛谷 SP2883 WIDGET - Widget Factory](https://www.luogu.com.cn/problem/SP2883) | 题目 7，取余 7 |
 | 3 | [洛谷 P4783 【模板】矩阵求逆](https://www.luogu.com.cn/problem/P4783) | 等号右边不止一列 |
 | 3 | [洛谷 CF832E Vasya and Shifts](https://www.luogu.com.cn/problem/CF832E) | 取余 5，一次解 300 个方程组 |
 

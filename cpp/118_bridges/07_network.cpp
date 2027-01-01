@@ -1,7 +1,7 @@
 // n 个点，m 条边，连在一起。有 q 次操作，每次加一条边，加完以后，问现在还有几条割边
 // 对应原库：class191/Code06_Network1.java、class191/Code06_Network2.java
 // 测试链接：https://acm.hdu.edu.cn/showproblem.php?pid=2460
-// 测试链接：http://poj.org/problem?id=3694
+// 测试链接：https://ac.nowcoder.com/acm/problem/51266
 //
 // 输入：好几组数据。每组第一行 n（最大 10 万）、m（最大 20 万）；后面 m 行，每行一条边；
 //       再一行 q；后面 q 行，每行 x y，在 x 和 y 之间加一条边。最后一行 0 0，就没有了

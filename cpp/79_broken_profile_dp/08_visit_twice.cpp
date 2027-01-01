@@ -14,9 +14,8 @@
 // 样例输出：
 // 20
 // -1
-//
-// 老的编译器也能用，所以不用 bits/stdc++.h，也不用新的写法
 
+// 老的编译器也能用，所以不用 bits/stdc++.h，也不用新的写法
 #include <algorithm>
 #include <cstring>
 #include <iostream>

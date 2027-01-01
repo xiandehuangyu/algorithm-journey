@@ -709,8 +709,7 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class115/Code02_SkylineLeetcode2 | 70_segment_tree/23_skyline.cpp |
 | class115/Code02_SkylineLuogu | 70_segment_tree/23_skyline.cpp |
 | class115/Code03_AreaSum | 70_segment_tree/24_rectangle_area.cpp |
-| class115/Code04_PerimeterSum1 | 70_segment_tree/25_rectangle_perimeter.cpp |
-| class115/Code04_PerimeterSum2 | 70_segment_tree/25_rectangle_perimeter.cpp |
+| class115/Code04_PerimeterSum | 70_segment_tree/25_rectangle_perimeter.cpp |
 | class116/Code01_WaterKing | 71_moore_voting/01_majority_element.cpp |
 | class116/Code04_SplitSameWaterKing | 71_moore_voting/03_split_same_majority.cpp |
 | class116/Code05_MoreThanNK | 71_moore_voting/04_more_than_n_over_k.cpp |
@@ -735,8 +734,10 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class119/Code03_QueryPathMinimumChangesToSame | 73_lowest_common_ancestor/06_same_weight.cpp |
 | class119/Code04_PassingBallMaximizeValue | 73_lowest_common_ancestor/02_pass_ball.cpp |
 | class119/Code05_PathPalindrome | 73_lowest_common_ancestor/08_path_palindrome.cpp |
-| class120/Code01_BalancingAct | 74_tree_centroid/01_balancing_act.cpp |
-| class120/Code02_Godfather | 74_tree_centroid/02_godfather.cpp |
+| class120/Code01_BalancingAct1 | 74_tree_centroid/01_balancing_act.cpp |
+| class120/Code01_BalancingAct2 | 74_tree_centroid/01_balancing_act.cpp |
+| class120/Code02_Godfather1 | 74_tree_centroid/02_godfather.cpp |
+| class120/Code02_Godfather2 | 74_tree_centroid/02_godfather.cpp |
 | class120/Code03_GreatCowGathering1 | 74_tree_centroid/03_cow_gathering.cpp |
 | class120/Code03_GreatCowGathering1 | 74_tree_centroid/04_cow_gathering_short.cpp |
 | class120/Code03_GreatCowGathering2 | 74_tree_centroid/03_cow_gathering.cpp |
@@ -860,6 +861,7 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class138/Code01_DroppingTests | 87_fractional_programming/01_dropping_tests.cpp |
 | class138/Code02_TalentShow | 87_fractional_programming/02_talent_show.cpp |
 | class138/Code03_DesertKing | 87_fractional_programming/03_desert_king.cpp |
+| class138/Code03_Earthquake | 87_fractional_programming/06_earthquake.cpp |
 | class138/Code04_MinimumAverageCircle | 87_fractional_programming/04_min_mean_cycle.cpp |
 | class138/Code05_BestTeam | 87_fractional_programming/05_best_team.cpp |
 | class138/Other1 | 87_fractional_programming/01_dropping_tests.cpp |

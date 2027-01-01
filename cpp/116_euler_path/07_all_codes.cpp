@@ -1,7 +1,8 @@
 // 密码有 n 位，每一位是 0 到 9。写一个最短的字符串，让所有的密码都在里面出现。一样短的，写最小的。
 // 就是 06 那道题，k 是 10，只是 n 最大到 6，有 100 万个密码
 // 对应原库：class188/Code07_Password1.java、class188/Code07_Password2.java
-// 测试链接：http://poj.org/problem?id=1780
+// 测试链接：https://www.luogu.com.cn/problem/SP1785
+// 测试链接：https://www.spoj.com/problems/CODE/
 //
 // 输入：每行一个 n（1 到 6），最后一行是 0，不用管
 // 输出：每个 n 打印一行，就是这个字符串

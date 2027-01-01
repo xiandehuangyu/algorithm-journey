@@ -1,7 +1,7 @@
 // n 个点，编号 0 到 n-1，m 条边。互相走得到的，算一片。一定要拿走一个点，最多能剩下几片？
 // 对应原库：class193/Code02_Electricity1.java、class193/Code02_Electricity2.java
 // 测试链接：https://loj.ac/p/10103
-//           http://poj.org/problem?id=2117
+//           https://qoj.ac/problem/14684
 //
 // 输入：好几组。每组第一行 n（最大 1 万）、m（最大 2 万）；后面 m 行，每行一条边的两头。读到 0 0 就结束
 //       这些点不一定都连在一起，m 可能是 0

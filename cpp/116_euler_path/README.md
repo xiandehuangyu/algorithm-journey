@@ -764,7 +764,7 @@ string solve(int n) {
 
 **复杂度**：O(10ⁿ)，空间也是。从 1 到 6 都答一遍，实测 0.05 秒。
 
-**现在去写**：[POJ 1780 Code](http://poj.org/problem?id=1780)，对照 [07_all_codes.cpp](07_all_codes.cpp)。
+**现在去写**：[洛谷 SP1785 CODE](https://www.luogu.com.cn/problem/SP1785) 或者 [SPOJ CODE](https://www.spoj.com/problems/CODE/)，对照 [07_all_codes.cpp](07_all_codes.cpp)。
 
 ---
 
@@ -1334,7 +1334,7 @@ ll solve(int i) {
 | 2 | [洛谷 P1127 词链](https://www.luogu.com.cn/problem/P1127) | 题目 4 |
 | 2 | [洛谷 P1341 无序字母对](https://www.luogu.com.cn/problem/P1341) | 题目 5 |
 | 3 | [力扣 753 破解保险箱](https://leetcode.cn/problems/cracking-the-safe/) | 题目 6 |
-| 3 | [POJ 1780 Code](http://poj.org/problem?id=1780) | 题目 7 |
+| 3 | [洛谷 SP1785 CODE - Code](https://www.luogu.com.cn/problem/SP1785) 或者 [SPOJ CODE](https://www.spoj.com/problems/CODE/) | 题目 7 |
 | 3 | [洛谷 P10950 太鼓达人](https://www.luogu.com.cn/problem/P10950) | 题目 8 |
 | 4 | [洛谷 P3520 [POI 2011] SMI-Garbage](https://www.luogu.com.cn/problem/P3520) | 题目 9 |
 | 4 | [洛谷 P3443 [POI 2006] LIS-The Postman](https://www.luogu.com.cn/problem/P3443) | 题目 10 |

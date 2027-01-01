@@ -1,7 +1,9 @@
 // n 种工具，每种做一件要几天，不知道，只知道是 3 到 9 天。有 m 条记录：
 // 一个人从星期几开始，到星期几结束，一件接一件，做了哪些工具。每种工具，各要几天？
 // 对应原库：class135/Code02_WidgetFactory.java、class135/ShowDetails.java
-// 测试链接：http://poj.org/problem?id=2947
+// 测试链接：https://www.luogu.com.cn/problem/SP2883
+// 测试链接：https://www.spoj.com/problems/WIDGET/
+// 测试链接：https://ac.nowcoder.com/acm/problem/51080
 //
 // 输入：有很多组，0 0 结束。每组第一行 n m；接着 m 条记录，每条两行：k 星期几 星期几，和 k 件工具的编号
 // 输出：对不上，打印 Inconsistent data. 有很多种可能，打印 Multiple solutions. 不然打印 n 个天数
@@ -23,10 +25,7 @@
 // 8 3
 // Inconsistent data.
 
-#include <iostream>
-#include <string>
-#include <cstring>
-#include <algorithm>
+#include <bits/stdc++.h>
 using namespace std;
 
 const int P = 7;

@@ -1,7 +1,7 @@
 // n 个村子，知道每个村子的位置 x、y，和高度 z。修 n - 1 条路，把它们都连起来
 // 一条路的长度，是两个位置的直线距离。花费，是高度差。让：花费的和 ÷ 长度的和，最小
 // 对应原库：class138/Code03_DesertKing.java、class138/Other3.java
-// 测试链接：http://poj.org/problem?id=2728
+// 测试链接：https://ac.nowcoder.com/acm/problem/51251
 //
 // 输入：有很多组，每组第一行 n（最大 1000），接着 n 行，每行 x y（小于 10000）z（小于 1000 万）。最后一行是 0
 // 输出：每组一个数，保留三位小数
@@ -15,11 +15,7 @@
 // 样例输出：
 // 1.000
 
-// POJ 的编译器很老，头文件要一个一个写
-#include <algorithm>
-#include <cmath>
-#include <iomanip>
-#include <iostream>
+#include <bits/stdc++.h>
 using namespace std;
 
 const int N = 1005;
@@ -52,7 +48,7 @@ bool check(double v) {
 
 int main() {
     ios::sync_with_stdio(false);
-    cin.tie(NULL);
+    cin.tie(nullptr);
     while (cin >> n && n) {
         for (int i = 1; i <= n; i++) cin >> x[i] >> y[i] >> z[i];
         for (int i = 1; i <= n; i++)

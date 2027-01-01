@@ -1323,7 +1323,7 @@ link(a, x, i, false);
 | 1 | [力扣 2612 最少翻转操作数](https://leetcode.cn/problems/minimum-reverse-operations/) | 图都不用建 |
 | 1 | [洛谷 P5471 [NOI2019] 弹跳](https://www.luogu.com.cn/problem/P5471) | 一段变成一块长方形 |
 | 1 | [洛谷 P6822 [PA 2012 Finals] Tax](https://www.luogu.com.cn/problem/P6822) | 把边当成点，再想办法少连边 |
-| 3 | [洛谷 CF1801E Gasoline prices](https://www.luogu.com.cn/problem/CF1801E)，也可以交到 [P13528](https://www.luogu.com.cn/problem/P13528) | 萌萌哒，搬到树上，每加一条都要回答 |
+| 3 | [洛谷 CF1801E Gasoline prices](https://www.luogu.com.cn/problem/CF1801E)，也可以交到[洛谷 P13528](https://www.luogu.com.cn/problem/P13528) | 萌萌哒，搬到树上，每加一条都要回答 |
 
 必做的 8 道，上面都讲过了。下面是另外几道的提示，想过之后再点开：
 

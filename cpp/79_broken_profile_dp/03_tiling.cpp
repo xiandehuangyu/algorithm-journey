@@ -1,7 +1,7 @@
 // 用 1×2 的瓷砖，把 n 行 m 列铺满，有几种铺法
 // 对应原库：class125/Code02_PavingTile1.java、class125/Code02_PavingTile2.java
-// 测试链接：http://poj.org/problem?id=2411
 // 测试链接：https://www.luogu.com.cn/problem/P10975
+// 测试链接：https://ac.nowcoder.com/acm/problem/51189
 //
 // 输入：很多行，每行 n m，最后一行是 0 0
 // 输出：每组一行，有几种铺法
@@ -14,12 +14,8 @@
 // 3
 // 144
 // 51205
-//
-// POJ 的编译器很老，所以不用 bits/stdc++.h，也不用新的写法
 
-#include <algorithm>
-#include <cstring>
-#include <iostream>
+#include <bits/stdc++.h>
 using namespace std;
 
 // 轮廓线 s：第 c 位是 1，就是第 c 列下一个要填的格子，已经被占了

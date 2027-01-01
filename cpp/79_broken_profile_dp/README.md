@@ -207,7 +207,7 @@ X Y Z ? . .     # 和字母都填好了，点还没有填
 
 **复杂度**：一组 O(n × m × 2ᵐ)。11 行 11 列，也就 25 万步。
 
-**现在去写**：[POJ 2411](http://poj.org/problem?id=2411)，或者[洛谷 P10975](https://www.luogu.com.cn/problem/P10975)，是同一道题，对照 [03_tiling.cpp](03_tiling.cpp)。
+**现在去写**：[洛谷 P10975](https://www.luogu.com.cn/problem/P10975)，对照 [03_tiling.cpp](03_tiling.cpp)。
 
 ---
 

@@ -759,7 +759,7 @@ cout << ans << "\n";
 
 **复杂度**：每次操作，先做两次 `find`，一共 2q 次。每条割边，最多走一次，每次再做一次 `find`，一共不到 n 次。所以求割边是 O(n + m)，后面差不多是 n + 2q 次 `find`，很快。最大的数据，实测 0.12 秒。
 
-**现在去写**：[HDU 2460 Network](https://acm.hdu.edu.cn/showproblem.php?pid=2460)，或者 [POJ 3694 Network](http://poj.org/problem?id=3694)，两边是同一道题。对照 [07_network.cpp](07_network.cpp)。
+**现在去写**：[HDU 2460 Network](https://acm.hdu.edu.cn/showproblem.php?pid=2460)，或者[牛客 51266](https://ac.nowcoder.com/acm/problem/51266)，两边是同一道题。对照 [07_network.cpp](07_network.cpp)。
 
 ---
 
@@ -1589,7 +1589,7 @@ cout << ans * pow2[m - (cnt - 1)] % MOD << "\n";  // 不是割边的路，看不
 | 2 | [洛谷 CF118E Bertown roads](https://www.luogu.com.cn/problem/CF118E) | 题目 4 |
 | 3 | [洛谷 P8436 【模板】边双连通分量](https://www.luogu.com.cn/problem/P8436) | 题目 5，要能默写 |
 | 3 | [洛谷 P2860 [USACO06JAN] Redundant Paths G](https://www.luogu.com.cn/problem/P2860) | 题目 6 |
-| 3 | [HDU 2460 Network](https://acm.hdu.edu.cn/showproblem.php?pid=2460) 或者 [POJ 3694](http://poj.org/problem?id=3694) | 题目 7 |
+| 3 | [HDU 2460 Network](https://acm.hdu.edu.cn/showproblem.php?pid=2460) 或者[牛客 51266](https://ac.nowcoder.com/acm/problem/51266) | 题目 7 |
 | 4 | [洛谷 CF652E Pursuit For Artifacts](https://www.luogu.com.cn/problem/CF652E) | 题目 8 |
 | 4 | [洛谷 CF1000E We Need More Bosses](https://www.luogu.com.cn/problem/CF1000E) | 题目 9 |
 | 4 | [洛谷 P5234 [JSOI2012] 越狱老虎桥](https://www.luogu.com.cn/problem/P5234) | 题目 10 |

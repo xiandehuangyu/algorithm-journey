@@ -1,5 +1,5 @@
 // n 个长方形，边都是横的和竖的，可能叠在一起。把它们合成一个图形，边线一共有多长？中间有洞的，洞的边也要算
-// 对应原库：class115/Code04_PerimeterSum1.java、class115/Code04_PerimeterSum2.java
+// 对应原库：class115/Code04_PerimeterSum.java
 // 测试链接：https://www.luogu.com.cn/problem/P1856
 //
 // 输入：第一行 n（小于 5000）；下面 n 行：x1 y1 x2 y2，左下角和右上角，都在 -10000 到 10000 之间

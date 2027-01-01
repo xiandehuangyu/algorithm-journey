@@ -1,12 +1,16 @@
 // 从 0 开始，每次加 step，再对 mod 取余。0 到 mod - 1，能不能每个数都得到
 // 对应原库：class139/Code03_UniformGenerator.java
-// 测试链接：http://poj.org/problem?id=1597
+// 测试链接：https://www.luogu.com.cn/problem/UVA408
+// 测试链接：https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=349
 //
 // 输入：每行 step mod（最大 100000），读到文件结束
 // 输出：step 占 10 格，mod 占 10 格，4 个空格，再是 Good Choice（能）或者 Bad Choice（不能），后面空一行
 // 样例输入：
+// 3 5
 // 15 20
 // 样例输出：
+//          3         5    Good Choice
+//
 //         15        20    Bad Choice
 
 #include <iomanip>

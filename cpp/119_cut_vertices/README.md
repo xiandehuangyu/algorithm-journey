@@ -327,7 +327,7 @@ while (cin >> n >> m && (n || m)) {  // m 可能是 0，所以要两个都是 0 
 
 **复杂度**：每组 O(n + m)。最大的数据，实测 5 组一共 0.01 秒。
 
-**现在去写**：[LOJ 10103 电力](https://loj.ac/p/10103) 或者 [POJ 2117 Electricity](http://poj.org/problem?id=2117)，对照 [02_electricity.cpp](02_electricity.cpp)。
+**现在去写**：[LOJ 10103 电力](https://loj.ac/p/10103) 或者 [QOJ 14684](https://qoj.ac/problem/14684)，对照 [02_electricity.cpp](02_electricity.cpp)。
 
 ---
 
@@ -2527,7 +2527,7 @@ cout << n - must << "\n";  // 别的都可以没有
 | 第几次 | 题目 | 练什么 |
 |---|---|---|
 | 1 | [洛谷 P3388 【模板】割点](https://www.luogu.com.cn/problem/P3388) | 题目 1，要能默写 |
-| 1 | [LOJ 10103 电力](https://loj.ac/p/10103) 或者 [POJ 2117](http://poj.org/problem?id=2117) | 题目 2 |
+| 1 | [LOJ 10103 电力](https://loj.ac/p/10103) 或者 [QOJ 14684](https://qoj.ac/problem/14684) | 题目 2 |
 | 1 | [洛谷 P5058 [ZJOI2004] 嗅探器](https://www.luogu.com.cn/problem/P5058) | 题目 3 |
 | 2 | [洛谷 P8435 【模板】点双连通分量](https://www.luogu.com.cn/problem/P8435) | 题目 4，要能默写 |
 | 2 | [洛谷 B3610 无向图的块](https://www.luogu.com.cn/problem/B3610) | 题目 5 |

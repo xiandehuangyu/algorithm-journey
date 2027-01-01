@@ -304,7 +304,7 @@ u 当根的时候，算过整棵树，那里面有 v 这一边，也有 a、b，
 
 ## 六、题目 4：选水源
 
-**题目**：n 个点连成一棵树，每条边是一根水管，有最大流量。选一个点当水源，水从别的**叶子**流走，叶子就是只连着一根水管的点。最多能流多少？n 最大 20 万。
+**题目**：n 个点连成一棵树，每条边是一根水管，有最大流量。选一个点当水源，水从别的**叶子**流走，叶子就是只连着一根水管的点。最多能流多少？有好几组，所有的 n 加起来，最大 20 万。
 
 例：水管 `1-2` 是 11，`1-4` 是 13，`3-4` 是 5，`4-5` 是 10。
 
@@ -360,11 +360,11 @@ v 要是叶子，水到了就能流走，只看水管。
 
 ### 核心代码
 
-`up[v]` 是 v 和父亲之间的水管，`deg[v]` 是 v 连着几根水管。第一遍：
+`up[v]` 是 v 和父亲之间的水管，`g[v].size()` 是 v 连着几根水管。第一遍：
 
 ```cpp
-            in[v] = up[v];                               // v 是叶子：水到了就能流走，只看水管有多粗
-            if (deg[v] > 1) in[v] = min(in[v], sum[v]);  // 不是叶子：还要看从 v 往下，能流走多少
+            in[v] = up[v];                                    // v 是叶子：水到了就能流走，只看水管有多粗
+            if (g[v].size() > 1) in[v] = min(in[v], sum[v]);  // 不是叶子：还要看从 v 往下，能流走多少
             sum[par[v]] += in[v];
 ```
 
@@ -373,7 +373,7 @@ v 要是叶子，水到了就能流走，只看水管。
 ```cpp
             long long back = up[v];  // 反过来，从 v 流进 u 那一边，最多流多少
             // u 当水源能流走的，去掉 v 这一边，就是从 u 流到别的地方的。u 是叶子的话，水到了就能流走
-            if (deg[u] > 1) back = min(back, all[u] - in[v]);
+            if (g[u].size() > 1) back = min(back, all[u] - in[v]);
             all[v] = sum[v] + back;
 ```
 
@@ -387,7 +387,7 @@ v 要是叶子，水到了就能流走，只看水管。
 
 **复杂度**：O(n)。
 
-**现在去写**：[POJ 3585](http://poj.org/problem?id=3585)，对照 [04_best_source.cpp](04_best_source.cpp)。
+**现在去写**：[洛谷 P10974](https://www.luogu.com.cn/problem/P10974)，对照 [04_best_source.cpp](04_best_source.cpp)。
 
 ---
 
@@ -757,7 +757,7 @@ u 现在不是重心，就是因为拿掉它以后，**有一块超过了一半*
 | [洛谷 CF1187E Tree Painting](https://www.luogu.com.cn/problem/CF1187E) | 换一个角度数 |
 | [洛谷 CF1092F Tree with Maximum Cost](https://www.luogu.com.cn/problem/CF1092F) | 点上有数 |
 | [力扣 2581 统计可能的树根数目](https://leetcode.cn/problems/count-number-of-possible-root-nodes/) | 只看中间那条边 |
-| [POJ 3585 Accumulation Degree](http://poj.org/problem?id=3585) | 叶子要单独看 |
+| [洛谷 P10974 Accumulation Degree](https://www.luogu.com.cn/problem/P10974) | 叶子要单独看 |
 | [洛谷 CF1822F Gardening Friends](https://www.luogu.com.cn/problem/CF1822F) | 最远的点有多远 |
 | [洛谷 CF708C Centroids](https://www.luogu.com.cn/problem/CF708C) | 要记第二大 |
 | [洛谷 P6419 [COCI 2014/2015 #1] Kamp](https://www.luogu.com.cn/problem/P6419) | 两个数都要换根 |
