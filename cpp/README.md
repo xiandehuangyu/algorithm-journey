@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 119 个知识点，对应 `class001` ~ `class194`。**
+**目前完成了前 120 个知识点，对应 `class001` ~ `class195`。**
 
 ## 目录
 
@@ -130,6 +130,7 @@
 | 117 | [强连通分量和缩点](117_strongly_connected/README.md) | class189 ~ 190 | ★★ 比赛里很常见，力扣上不多。互相都能走到的点分在一块，就是强连通分量；把一块缩成一个点，图里就没有圈了，再数一数、或者按顺序算一遍，就是答案。至少从几个地方开始、至少加几条边、路可以重复走最多拿多少、随便两个点都有一边能走到，都是它；局域网里不花时间、装软件绕成了圈、分糖果，也要先缩点。先学递归的写法，再学自己开一个栈，几十万个点也不会崩溃。有 19 道题，分七次学 |
 | 118 | [割边、边双连通分量和缩点](118_bridges/README.md) | class191 ~ 192 | ★★ 比赛里很常见，力扣上不多。一条边断开了，就有人走不到了，叫割边；断开哪一条都还连着的点，分成一块，缩成一个点，剩下的就是一棵树，以前学过的树上的办法都能用。至少再加几条边就没有割边、每条边只能走一次还能不能拿到东西、怎么改成单行道还能互相走到、不管怎么走都要经过哪些边、敌人会切断一条路有几种安排，都是它。缩完的树不用存，看块的编号，就知道谁在上面。有 14 道题，分六次学 |
 | 119 | [割点、点双连通分量和圆方树](119_cut_vertices/README.md) | class193 ~ 194 | ★★ 比赛里很常见，力扣上不多。拿走一个点，就有人走不到了，叫割点；随便拿走哪一个点，剩下的都还连着，这样的点分成一块，割点会在好几块里。拿走一个点最多剩几片、不管怎么走都要经过哪些点、一个一个地夺回来还不能断开、设几个出口塌了哪里都逃得出去、坐成一圈人数要是奇数，都是它。和割边的写法很像，哪里不一样，有一张表放在一起比。后半章讲圆方树：每一块多放一个点，把图变成一棵树。问很多次，从 a 到 b 一定要经过谁、一路上最便宜能碰到多少、拿走一个点有几对走不到、一群人里有没有谁会断开，都能在树上算。有 18 道题，分七次学 |
+| 120 | [优化建图](120_graph_build_optimize/README.md) | class195 | ★★ 比赛会考，力扣上不多。一条边要连一整段的点，边多得建不出来：把一段拆成几个格子，只往格子连边，几十条就够，走起来和原来一样。图建好了，照样求最短路、排先后、缩成一块。一段连一段，中间放一个站；有 k 次不花钱、这几个数比剩下的都大、一个炸弹炸了带着一段都炸，都是它。后半章把一段换成树上的一条路：切成链，或者往上数 2 个、4 个、8 个各放一格。有 8 道题，分三次学 |
 
 ## 怎么学
 
@@ -1520,5 +1521,23 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class194/Code09_StrategyGame2 | 119_cut_vertices/17_strategy_game.cpp |
 | class194/Code10_LandPlanning1 | 119_cut_vertices/18_land_planning.cpp |
 | class194/Code10_LandPlanning2 | 119_cut_vertices/18_land_planning.cpp |
+| class195/Code01_Legacy1 | 120_graph_build_optimize/01_legacy.cpp |
+| class195/Code01_Legacy2 | 120_graph_build_optimize/01_legacy.cpp |
+| class195/Code02_Journeys1 | 120_graph_build_optimize/02_journeys.cpp |
+| class195/Code02_Journeys2 | 120_graph_build_optimize/02_journeys.cpp |
+| class195/Code03_Road1 | 120_graph_build_optimize/03_road.cpp |
+| class195/Code03_Road2 | 120_graph_build_optimize/03_road.cpp |
+| class195/Code04_Desert1 | 120_graph_build_optimize/04_desert.cpp |
+| class195/Code04_Desert2 | 120_graph_build_optimize/04_desert.cpp |
+| class195/Code05_Bomb1 | 120_graph_build_optimize/05_bomb.cpp |
+| class195/Code05_Bomb2 | 120_graph_build_optimize/05_bomb.cpp |
+| class195/Code06_BeautifulTreeHLD1 | 120_graph_build_optimize/06_beautiful_tree_chains.cpp |
+| class195/Code06_BeautifulTreeHLD2 | 120_graph_build_optimize/06_beautiful_tree_chains.cpp |
+| class195/Code07_BeautifulTreeST1 | 120_graph_build_optimize/07_beautiful_tree_doubling.cpp |
+| class195/Code07_BeautifulTreeST2 | 120_graph_build_optimize/07_beautiful_tree_doubling.cpp |
+| class195/Code08_Forest1 | 120_graph_build_optimize/08_forest.cpp |
+| class195/Code08_Forest2 | 120_graph_build_optimize/08_forest.cpp |
+| class195/Code09_Jail1 | 120_graph_build_optimize/09_jail.cpp |
+| class195/Code09_Jail2 | 120_graph_build_optimize/09_jail.cpp |
 
 </details>
