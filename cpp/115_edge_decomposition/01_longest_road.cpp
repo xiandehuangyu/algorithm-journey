@@ -3,7 +3,7 @@
 // 对应原库：class187/Code01_LongestPathTree1.java、class187/Code01_LongestPathTree2.java
 // 测试链接：https://hydro.ac/p/bzoj-P2870
 //
-// 输入：第一行 n（最大 5 万）；第二行 n 个数（不超过 65536）；后面 n - 1 行，每行一条边
+// 输入：第一行 n（最大 5 万）；第二行 n 个数（都不超过 int）；后面 n - 1 行，每行一条边
 // 输出：最大的得分
 // 样例输入：
 // 5
