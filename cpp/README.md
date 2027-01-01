@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 113 个知识点，对应 `class001` ~ `class185`。**
+**目前完成了前 115 个知识点，对应 `class001` ~ `class187`。**
 
 ## 目录
 
@@ -124,6 +124,8 @@
 | 111 | [虚树](111_virtual_tree/README.md) | class180 | ★★ 比赛会考，笔试少见。一棵树不变，问很多次，每次只给几个点，所有的 k 加起来不多：把这几个点，和路碰头的地方，变成一棵很小的树，只在小树上算。最少占领几个城市、两两修通道、炸桥、每个点归最近的管、病毒谁先到、走一圈拿宝物。要先会第 53 章和第 73 章 |
 | 112 | [线段树的合并与分裂](112_segment_tree_merge_split/README.md) | class181、182 | ★★ 比赛会考，笔试少见。树上每个点手里都有一份名单，要一路往上交：一份名单一棵线段树，两棵合成一棵，走一步就少一格，几十万次加起来也不慢。子树里比自己大的有几个、一群岛里第 k 小、左右可以换的时候逆序对最少几对、一条路上的点都多一样东西、树形 dp 的两张表合成一张，都能做；还能把一棵拆成两棵，拆了再合。有 10 道题，分四次学。要先会第 70 章的动态开点，第 2 次还要会第 76 章，第 3 次还要会第 53 章 |
 | 113 | [点分治和点分树](113_centroid_decomposition/README.md) | class183～185 | ★★ 比赛会考，笔试少见。树上有几条路满足条件，或者最好的路是哪一条：挑一个最中间的点当头，先只管经过它的路，路就变成了两半；算完把它拿掉，剩下的几块各做一遍，十几层就切完了。正好长 k、不超过 k、又管长度又管边数、中位数最大、路上的字母是重复的单词，都能做；选一个点让最远的最近、选一片连着的点、一段编号里最近的两个点，也能这样切。点上的数会改，或者要问一个、答一个，就把切的样子存下来，变成点分树：离 x 不超过 k 步的加起来是多少、补给站放在哪里最省、最远的两个黑点，都只要往上走十几步。有 22 道题，分六次学。要先会第 74 章的重心，第 2、5、6 次还要会树状数组，第 3 次还要会线段树、二分答案、单调队列和哈希，第 4 次还要会树上的背包 |
+| 114 | [一步求出最近公共祖先](114_constant_time_lca/README.md) | class186 | ★★ 比赛会考，笔试少见。把树排成一排数，最近公共祖先就是一段里最小的那个，看表里的两格就知道，问几千万次也不慢；只要隔多远，连是谁都不用查。还把五种求法放在一起量，说清楚什么时候用哪一种。只有一道题，用两种办法各做一遍。要先会第 73 章，还有第 72 章的 ST 表、第 53 章的 dfn 序 |
+| 115 | [边分治和边分树](115_edge_decomposition/README.md) | class187 | ★★ 比赛里的难题才用，笔试不考。点分治每次拿掉一个点，剩下的块可能很多；剪断一条边，正好只有两块，两边配一配就行。路上的点数乘最小的数、颜色差不多的路全都乘起来，都这样做。把切的样子存下来，就是边分树，能像线段树一样可持久化、两棵合成一棵：一段编号里的点到 x 一共多远、一个式子里有两棵树的最近公共祖先、三棵树上加起来最远的两个点。有 5 道题，分两类。要先会第 113 章的点分治，题目 3 还要会第 99 章，题目 4、5 还要会第 112 章，题目 5 还要会第 114 章 |
 
 ## 怎么学
 
@@ -1376,5 +1378,19 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class185/Code07_HideSeek2 | 113_centroid_decomposition/21_farthest_black.cpp |
 | class185/Code07_HideSeek3 | 113_centroid_decomposition/22_farthest_black_tour.cpp |
 | class185/Code07_HideSeek4 | 113_centroid_decomposition/22_farthest_black_tour.cpp |
+| class186/Code01_EulerLCA1 | 114_constant_time_lca/01_lca_euler_tour.cpp |
+| class186/Code01_EulerLCA2 | 114_constant_time_lca/01_lca_euler_tour.cpp |
+| class186/Code02_DfnLCA1 | 114_constant_time_lca/02_lca_dfn.cpp |
+| class186/Code02_DfnLCA2 | 114_constant_time_lca/02_lca_dfn.cpp |
+| class187/Code01_LongestPathTree1 | 115_edge_decomposition/01_longest_road.cpp |
+| class187/Code01_LongestPathTree2 | 115_edge_decomposition/01_longest_road.cpp |
+| class187/Code02_Cobweb1 | 115_edge_decomposition/02_red_black_web.cpp |
+| class187/Code02_Cobweb2 | 115_edge_decomposition/02_red_black_web.cpp |
+| class187/Code03_PersistentEdgeDecompositionTree1 | 115_edge_decomposition/03_sum_of_distances.cpp |
+| class187/Code03_PersistentEdgeDecompositionTree2 | 115_edge_decomposition/03_sum_of_distances.cpp |
+| class187/Code04_ViolentWriting1 | 115_edge_decomposition/04_two_trees.cpp |
+| class187/Code04_ViolentWriting2 | 115_edge_decomposition/04_two_trees.cpp |
+| class187/Code05_Passage1 | 115_edge_decomposition/05_three_trees.cpp |
+| class187/Code05_Passage2 | 115_edge_decomposition/05_three_trees.cpp |
 
 </details>
