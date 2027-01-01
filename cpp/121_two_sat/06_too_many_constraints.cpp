@@ -3,7 +3,8 @@
 // 对应原库：class196/Code04_Constraints1.java、class196/Code04_Constraints2.java
 // 测试链接：https://www.luogu.com.cn/problem/CF1697F、https://codeforces.com/problemset/problem/1697/F
 //
-// 输入：第一行有几组（最多 1 万）；每组第一行 n、m、k（2～10），后面 m 行，每行一条要求。所有的 n、m 各自加起来，都不超过 2 万
+// 输入：第一行有几组（最多 1 万）；每组第一行 n、m、k（2～10），后面 m 行，每行一条要求。
+//       所有的 n 加起来，不超过 2 万；所有的 m 加起来，也不超过 2 万
 // 输出：每组一行，打印这 n 个数，随便哪一种都行；做不到，打印 -1
 // 样例输入：
 // 4
@@ -91,11 +92,12 @@ int main() {
         }
         tim = cnt = 0;
         for (int i = 1; i <= n; i++) {
-            add(at(i, 1) ^ 1, at(i, 1));                                     // 一定到了 1
-            add(at(i, k + 1), at(i, k + 1) ^ 1);                             // 一定没到 k + 1
-            for (int v = 1; v <= k; v++) add(at(i, v + 1), at(i, v));        // 到了 v + 1，就到了 v
-            if (i < n)
-                for (int v = 1; v <= k; v++) add(at(i, v), at(i + 1, v));    // 我到了 v，后面的也要到
+            add(at(i, 1) ^ 1, at(i, 1));          // 一定到了 1
+            add(at(i, k + 1), at(i, k + 1) ^ 1);  // 一定没到 k + 1
+            for (int v = 1; v <= k; v++) {
+                add(at(i, v + 1), at(i, v));             // 到了 v + 1，就一定到了 v
+                if (i < n) add(at(i, v), at(i + 1, v));  // 第 i 个数到了 v，后面的也要到
+            }
         }
         while (m--) {
             int op, i, j, x;

@@ -89,8 +89,8 @@ int main() {
         while (m--) {
             int x, y;
             cin >> x >> y;
-            add(2 * x + 1, 2 * y);                          // 不能都做 C
-            if (old(x) == old(y)) add(2 * x, 2 * y + 1);    // 自己的任务是同一个，就不能都做自己的
+            add(2 * x + 1, 2 * y);                        // 不能都做 C
+            if (old(x) == old(y)) add(2 * x, 2 * y + 1);  // 自己的任务是同一个，就不能都做自己的
         }
         for (int u = 2; u <= 2 * n + 1; u++)
             if (!dfn[u]) tarjan(u);

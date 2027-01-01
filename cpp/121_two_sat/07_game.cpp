@@ -75,7 +75,7 @@ bool solve() {
     tim = cnt = 0;
     for (int i = 0; i < m; i++) {
         int a = node(p1[i], h1[i]), b = node(p2[i], h2[i]);
-        if (a == -1) continue;     // 第一句不可能成立，这条要求就不用管
+        if (a == -1) continue;       // 第一句不可能成立，这条要求就不用管
         if (b == -1) add(a, a ^ 1);  // 第二句做不到，所以第一句不能成立：让 a 变成矛盾
         else add(a, b);
     }

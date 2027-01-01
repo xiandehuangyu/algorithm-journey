@@ -927,6 +927,7 @@ int ask(const vector<int>& a) {
 | 最多差几、至少差几 | 差分约束，[第 90 章](../90_difference_constraints/README.md) |
 | 只问在不在一起 | 普通的并查集，[第 39 章](../39_union_find/README.md) |
 | 只分两边，说的都是"不能在一起" | 每个人记一个敌人，像题目 7；也可以用题目 6 的办法，除以 2 取余 |
+| 每样东西只有两种，说的是"选了这个，就一定要选那个"，反过来却不一定 | 2-SAT，[第 121 章](../121_two_sat/README.md#一选了这个就一定要选那个) |
 | 一句话里有三个数，或者更多 | 高斯消元，[第 85 章](../85_gaussian_elimination/README.md) |
 
 ---
