@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 116 个知识点，对应 `class001` ~ `class188`。**
+**目前完成了前 117 个知识点，对应 `class001` ~ `class190`。**
 
 ## 目录
 
@@ -127,6 +127,7 @@
 | 114 | [一步求出最近公共祖先](114_constant_time_lca/README.md) | class186 | ★★ 比赛会考，笔试少见。把树排成一排数，最近公共祖先就是一段里最小的那个，看表里的两格就知道，问几千万次也不慢；只要隔多远，连是谁都不用查。还把五种求法放在一起量，说清楚什么时候用哪一种。只有一道题，用两种办法各做一遍。要先会第 73 章，还有第 72 章的 ST 表、第 53 章的 dfn 序 |
 | 115 | [边分治和边分树](115_edge_decomposition/README.md) | class187 | ★★ 比赛里的难题才用，笔试不考。点分治每次拿掉一个点，剩下的块可能很多；剪断一条边，正好只有两块，两边配一配就行。路上的点数乘最小的数、颜色差不多的路全都乘起来，都这样做。把切的样子存下来，就是边分树，能像线段树一样可持久化、两棵合成一棵：一段编号里的点到 x 一共多远、一个式子里有两棵树的最近公共祖先、三棵树上加起来最远的两个点。有 5 道题，分两类。要先会第 113 章的点分治，题目 3 还要会第 99 章，题目 4、5 还要会第 112 章，题目 5 还要会第 114 章 |
 | 116 | [欧拉路径](116_euler_path/README.md) | class188 | ★★ 力扣上有几道，比赛里常见。每条边正好走一次：数一数每个点的边，就知道走不走得完、从哪里开始；走不动了才记下来，最后倒过来。首尾要接上的题，都是它：数对、单词、字母对。一串数字，装下所有的密码，也是它。最后变一变：拆成一圈一圈、几条边粘成一条、每条边至少走一次走得最少。有 11 道题，分四次学 |
+| 117 | [强连通分量和缩点](117_strongly_connected/README.md) | class189 ~ 190 | ★★ 比赛里很常见，力扣上不多。互相都能走到的点分在一块，就是强连通分量；把一块缩成一个点，图里就没有圈了，再数一数、或者按顺序算一遍，就是答案。至少从几个地方开始、至少加几条边、路可以重复走最多拿多少、随便两个点都有一边能走到，都是它；局域网里不花时间、装软件绕成了圈、分糖果，也要先缩点。先学递归的写法，再学自己开一个栈，几十万个点也不会崩溃。有 19 道题，分七次学 |
 
 ## 怎么学
 
@@ -1415,5 +1416,43 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class188/Code10_Postman2 | 116_euler_path/10_postman.cpp |
 | class188/Code11_DingXiangRoad1 | 116_euler_path/11_lilac_road.cpp |
 | class188/Code11_DingXiangRoad2 | 116_euler_path/11_lilac_road.cpp |
+| class189/Code01_SCC1 | 117_strongly_connected/01_scc_template.cpp |
+| class189/Code01_SCC2 | 117_strongly_connected/01_scc_template.cpp |
+| class189/Code02_SCC1 | 117_strongly_connected/02_scc_no_recursion.cpp |
+| class189/Code02_SCC2 | 117_strongly_connected/02_scc_no_recursion.cpp |
+| class189/Code03_SCC1 | 117_strongly_connected/03_largest_scc.cpp |
+| class189/Code03_SCC2 | 117_strongly_connected/03_largest_scc.cpp |
+| class189/Code04_PopularCow1 | 117_strongly_connected/07_popular_cow.cpp |
+| class189/Code04_PopularCow2 | 117_strongly_connected/07_popular_cow.cpp |
+| class189/Code05_NewsSpread1 | 117_strongly_connected/06_spread_message.cpp |
+| class189/Code05_NewsSpread2 | 117_strongly_connected/06_spread_message.cpp |
+| class189/Code06_NetworkOfSchools1 | 117_strongly_connected/08_school_network.cpp |
+| class189/Code06_NetworkOfSchools2 | 117_strongly_connected/08_school_network.cpp |
+| class189/Code07_Spy1 | 117_strongly_connected/09_spy_network.cpp |
+| class189/Code07_Spy2 | 117_strongly_connected/09_spy_network.cpp |
+| class189/Code08_Checkposts1 | 117_strongly_connected/04_checkposts.cpp |
+| class189/Code08_Checkposts2 | 117_strongly_connected/04_checkposts.cpp |
+| class189/Code09_HasPath1 | 117_strongly_connected/15_any_two_rooms.cpp |
+| class189/Code09_HasPath2 | 117_strongly_connected/15_any_two_rooms.cpp |
+| class189/Code10_SafeMarriage1 | 117_strongly_connected/05_stable_marriage.cpp |
+| class189/Code10_SafeMarriage2 | 117_strongly_connected/05_stable_marriage.cpp |
+| class190/Code01_CondenseTopo1 | 117_strongly_connected/11_condense_template.cpp |
+| class190/Code01_CondenseTopo2 | 117_strongly_connected/11_condense_template.cpp |
+| class190/Code02_PickMushroom1 | 117_strongly_connected/13_pick_mushrooms.cpp |
+| class190/Code02_PickMushroom2 | 117_strongly_connected/13_pick_mushrooms.cpp |
+| class190/Code03_RobberyPlan1 | 117_strongly_connected/12_robbery_plan.cpp |
+| class190/Code03_RobberyPlan2 | 117_strongly_connected/12_robbery_plan.cpp |
+| class190/Code04_OptimalTrade1 | 117_strongly_connected/14_optimal_trade.cpp |
+| class190/Code04_OptimalTrade2 | 117_strongly_connected/14_optimal_trade.cpp |
+| class190/Code05_MaximumSemi1 | 117_strongly_connected/16_max_semi_connected.cpp |
+| class190/Code05_MaximumSemi2 | 117_strongly_connected/16_max_semi_connected.cpp |
+| class190/Code06_MinimumTime1 | 117_strongly_connected/17_shortest_time.cpp |
+| class190/Code06_MinimumTime2 | 117_strongly_connected/17_shortest_time.cpp |
+| class190/Code07_SoftwareInstallation1 | 117_strongly_connected/18_software_install.cpp |
+| class190/Code07_SoftwareInstallation2 | 117_strongly_connected/18_software_install.cpp |
+| class190/Code08_Candy1 | 117_strongly_connected/19_candy.cpp |
+| class190/Code08_Candy2 | 117_strongly_connected/19_candy.cpp |
+| class190/Code09_KillingGame1 | 117_strongly_connected/10_killing_game.cpp |
+| class190/Code09_KillingGame2 | 117_strongly_connected/10_killing_game.cpp |
 
 </details>

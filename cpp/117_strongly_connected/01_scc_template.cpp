@@ -26,11 +26,11 @@ using namespace std;
 const int N = 10005;
 
 int n, m;
-vector<int> g[N];     // g[u]：从 u 出去，能走到哪些点
-int dfn[N], tim;      // dfn[u]：u 是第几个走到的，0 是还没走到
-int low[N];           // low[u]：从 u 和它下面的点，能回到的最早的点，是第几个走到的
-int sta[N], top;      // 走到了，还没分好块的点
-int belong[N], cnt;   // belong[u]：u 分在第几块，0 是还没分好
+vector<int> g[N];      // g[u]：从 u 出去，能走到哪些点
+int dfn[N], tim;       // dfn[u]：u 是第几个走到的，0 是还没走到
+int low[N];            // low[u]：从 u 和它下面的点，能回到的最早的点，是第几个走到的
+int sta[N], top;       // 走到了，还没分好块的点
+int belong[N], cnt;    // belong[u]：u 分在第几块，0 是还没分好
 vector<int> block[N];  // 每一块里有哪些点
 
 void tarjan(int u) {
@@ -40,7 +40,7 @@ void tarjan(int u) {
         if (!dfn[v]) {  // 没走过，往下走
             tarjan(v);
             low[u] = min(low[u], low[v]);  // 下面的点能回到哪里，u 也能
-        } else if (!belong[v]) {  // 走过，还没分好：往回走了
+        } else if (!belong[v]) {           // 走过，还没分好：往回走了
             low[u] = min(low[u], dfn[v]);
         }
         // v 已经分好了，就不用管：要是它能走到 u，不会这么早就分好
