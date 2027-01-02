@@ -20,7 +20,8 @@ const int N = 50005, T = N * 75;
 
 int n, tot;
 vector<int> pos[N];  // pos[i]：数 i 出现的 4 个位置，从左到右
-vector<int> g[T];    // 数 i，第 1 个和第 3 个配、第 2 个和第 4 个配，是点 2i；第 1 个和第 2 个配、第 3 个和第 4 个配，是点 2i + 1
+// 数 i 有两种配法。点 2i：第 1 个和第 3 个配，第 2 个和第 4 个配；点 2i + 1：第 1 个和第 2 个配，第 3 个和第 4 个配
+vector<int> g[T];
 int cur[T], dfn[T], low[T], tim, sta[T], top, belong[T], cnt;
 struct Seg {
     int l, r, u;  // 一段，从 l 到 r。选了点 u，才有这一段

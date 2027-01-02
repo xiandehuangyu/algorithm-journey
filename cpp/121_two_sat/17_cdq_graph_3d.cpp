@@ -3,7 +3,8 @@
 // 对应原库：class198/Code04_Cdq_Optimization_3D_cpp.java、class198/Code04_Cdq_Optimization_3D_java.java
 // 测试链接：没有，写完和笨办法对一对
 //
-// 输入：第一行 n、m（最大都是 1 万）；后面 n 行，每行 a、b、c，都在 1 到 1 万之间；再后面 m 行，每行 x、w（1 <= w <= 10^9）
+// 输入：第一行 n、m（最大都是 1 万）；后面 n 行，每行 a、b、c，都在 1 到 1 万之间；
+//       再后面 m 行，每行 x、w（1 <= w <= 10^9）
 // 输出：n 个数，到 1 号、2 号……n 号最短多远。到不了的，打印 -1
 // 样例输入：
 // 5 4
@@ -31,7 +32,7 @@ struct Node {
     int w;  // -1：这是点 x；不是 -1：这是一次操作，往 x 连边，长 w
 } q[N * 2];
 vector<pair<int, int>> g[T];  // g[u] 里的 {v, w}：从 u 到 v，长 w。1～n 是原来的点
-int now[N];                   // 树状数组的第 i 格，现在用的是哪一版。0 是没有人
+int now[N];                   // 树状数组的第 i 格，现在用的是哪一版。0 是还没有点
 ll dist[T];
 
 void add(int u, int v, int w) { g[u].push_back({v, w}); }

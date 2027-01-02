@@ -1,8 +1,11 @@
 // 有 n 个点，一个空的袋子，图里还没有边。一个一个做 m 次操作：
-// 1 x a：点 x 带着数 a，进到袋子里，已经在里面的就不管；2 p x w：袋子里，数不超过 p 的每个点，都往 x 连一条边，长 w；
-// 3 x p w：x 往袋子里，数不超过 p 的每个点，都连一条边，长 w；4 p q w：袋子里，数不超过 p 的每个点，往数不超过 q 的每个点，都连一条。
+// 1 x a：点 x 带着数 a，进到袋子里，已经在里面的就不管
+// 2 p x w：袋子里，数不超过 p 的每个点，都往 x 连一条边，长 w
+// 3 x p w：x 往袋子里，数不超过 p 的每个点，都连一条边，长 w
+// 4 p q w：袋子里，数不超过 p 的每个点，往数不超过 q 的每个点，都连一条边，长 w
 // 全都做完以后，从 1 号点出发，到每个点最短多远
-// 对应原库：class198/Code01_Fenwick_Tree_Optimization_cpp.java、class198/Code01_Fenwick_Tree_Optimization_java.java
+// 对应原库：class198/Code01_Fenwick_Tree_Optimization_cpp.java
+// 对应原库：class198/Code01_Fenwick_Tree_Optimization_java.java
 // 测试链接：没有，写完和笨办法对一对
 //
 // 输入：第一行 n、V、m（最大都是 10 万），数都在 1～V 里；后面 m 行，每行一次操作（1 <= w <= 10^9）
@@ -26,7 +29,7 @@ const int N = 100005, T = N * 36;
 
 int n, V, m, tot;
 vector<pair<int, int>> g[T];  // g[u] 里的 {v, w}：从 u 到 v，长 w。1～n 是原来的点
-int now[N];                   // 树状数组的第 i 格，现在用的是哪一版。0 是还没有人来过
+int now[N];                   // 树状数组的第 i 格，现在用的是哪一版。0 是这一格里还没有点
 bool in[N];
 ll dist[T];
 
