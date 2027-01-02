@@ -48,17 +48,17 @@ int main() {
         if (!in[i]) continue;
         // 从 i 出发绕一圈，s 是走了多远。前面的点 x 和现在的点 u，能走两边：
         // 顺着走，s[u] - s[x]；反着走，一整圈减去它。x 的那部分，挑最大的记下来
-        ll s = 0, near = 0, around = -INF;
-        ll small = -INF, big = -INF;  // 前面的点里，h[x] - s[x] 最大是几，h[x] + s[x] 最大是几
+        ll s = 0, go = 0, back = -INF;
+        ll sub = -INF, add = -INF;  // 前面的点里，h[x] - s[x] 最大是几，h[x] + s[x] 最大是几
         for (int u = i; in[u]; u = a[u]) {
             in[u] = 0;
-            near = max({near, best[u], h[u] + s + small});
-            around = max(around, h[u] - s + big);  // 还差一整圈的长度，绕完才知道，最后加
-            small = max(small, h[u] - s);
-            big = max(big, h[u] + s);
+            go = max({go, best[u], h[u] + s + sub});
+            back = max(back, h[u] - s + add);  // 还差一整圈的长度，绕完才知道，最后加
+            sub = max(sub, h[u] - s);
+            add = max(add, h[u] + s);
             s += w[u];
         }
-        ans += max(near, around + s);
+        ans += max(go, back + s);
     }
     cout << ans << "\n";
     return 0;

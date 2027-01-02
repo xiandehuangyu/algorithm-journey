@@ -96,7 +96,7 @@ int main() {
     int cut = 0;
     for (int i = 1; i <= n; i++) {
         cin >> a[i] >> b[i] >> w[i];
-        if (find(a[i]) == find(b[i])) {  // 和题目 4 一样：两头已经连上了，这条边在环上，先不放进树里
+        if (find(a[i]) == find(b[i])) {  // 和题目 3 一样：两头已经连上了，这条边在环上，先不放进树里
             cut = i;
             continue;
         }

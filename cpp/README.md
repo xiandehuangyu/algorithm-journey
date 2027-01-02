@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 121 个知识点，对应 `class001` ~ `class198`。**
+**目前完成了前 122 个知识点，对应 `class001` ~ `class199`。**
 
 ## 目录
 
@@ -132,6 +132,7 @@
 | 119 | [割点、点双连通分量和圆方树](119_cut_vertices/README.md) | class193 ~ 194 | ★★ 比赛里很常见，力扣上不多。拿走一个点，就有人走不到了，叫割点；随便拿走哪一个点，剩下的都还连着，这样的点分成一块，割点会在好几块里。拿走一个点最多剩几片、不管怎么走都要经过哪些点、一个一个地夺回来还不能断开、设几个出口塌了哪里都逃得出去、坐成一圈人数要是奇数，都是它。和割边的写法很像，哪里不一样，有一张表放在一起比。后半章讲圆方树：每一块多放一个点，把图变成一棵树。问很多次，从 a 到 b 一定要经过谁、一路上最便宜能碰到多少、拿走一个点有几对走不到、一群人里有没有谁会断开，都能在树上算。有 18 道题，分七次学 |
 | 120 | [优化建图](120_graph_build_optimize/README.md) | class195 | ★★ 比赛会考，力扣上不多。一条边要连一整段的点，边多得建不出来：把一段拆成几个格子，只往格子连边，几十条就够，走起来和原来一样。图建好了，照样求最短路、排先后、缩成一块。一段连一段，中间放一个站；有 k 次不花钱、这几个数比剩下的都大、一个炸弹炸了带着一段都炸，都是它。后半章把一段换成树上的一条路：切成链，或者往上数 2 个、4 个、8 个各放一格。有 8 道题，分三次学 |
 | 121 | [2-SAT，和更多的优化建图](121_two_sat/README.md) | class196 ~ 198 | ★★ 比赛里很常见，力扣上不多。每样东西只有两种选法，选了这个，就一定要选那个：每句话画成一条边，反过来的一条也连上，再用第 117 章的强连通分量，就知道做不做得到，还能写出一种做法。每个党选一个代表、两两讨厌的不能做同一种任务、分成两队有几种分法，都是它。选法不止两种，就拆成到没到 1、到没到 2；一群里最多选一个，就排成一行，每个多放一格，不用两两连。边还是太多，就借线段树、前缀树、并查集来少连。后半章接着第 120 章，再学几种少连边的办法：点是一个一个来的，就每次都放新的一版；两个数、三个数都要比，就用 CDQ。学会了，再用回 2-SAT 里：分成两份，k 最小是几；能不能分成一模一样的两份。有 19 道题，分六次学 |
+| 122 | [基环树](122_unicyclic_graph/README.md) | class199 | ★★ 比赛里很常见，力扣上有几道。n 个点、n 条边连在一起，就是一个环，环上挂着树，叫基环树；每个人都有一个最讨厌的人、最喜欢的人，画出来也是它。两个办法：先把树收到环上，再绕着环走一圈；或者在环上断开一条边，变成一棵树，再想清楚怎么把这条边补回来。挨着的不能都选、最长的一条路、拆一条边让最远的两个点尽量近、边会改还要问最短的路、字典序最小的走法，都是它。有 8 道题，分四次学 |
 
 ## 怎么学
 
@@ -1588,5 +1589,25 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class198/Code06_Meow_II_java_1 | 121_two_sat/19_meow_ii.cpp |
 | class198/Code06_Meow_II_java_2 | 121_two_sat/19_meow_ii.cpp |
 | class198/Code06_Meow_II_java_3 | 121_two_sat/19_meow_ii.cpp |
+| class199/Code01_DirectedRoads1 | 122_unicyclic_graph/01_directed_roads.cpp |
+| class199/Code01_DirectedRoads2 | 122_unicyclic_graph/01_directed_roads.cpp |
+| class199/Code02_NumberOfSimplePaths1 | 122_unicyclic_graph/02_simple_paths.cpp |
+| class199/Code02_NumberOfSimplePaths2 | 122_unicyclic_graph/02_simple_paths.cpp |
+| class199/Code03_Knight1 | 122_unicyclic_graph/04_knight.cpp |
+| class199/Code03_Knight2 | 122_unicyclic_graph/04_knight.cpp |
+| class199/Code04_RingRoad1 | 122_unicyclic_graph/03_ring_road.cpp |
+| class199/Code04_RingRoad2 | 122_unicyclic_graph/03_ring_road.cpp |
+| class199/Code05_DiameterMinimize1 | 122_unicyclic_graph/06_min_diameter.cpp |
+| class199/Code05_DiameterMinimize2 | 122_unicyclic_graph/06_min_diameter.cpp |
+| class199/Code06_Island1 | 122_unicyclic_graph/05_island.cpp |
+| class199/Code06_Island2 | 122_unicyclic_graph/05_island.cpp |
+| class199/Code07_ShortestDistance_cpp_1 | 122_unicyclic_graph/07_shortest_distance.cpp |
+| class199/Code07_ShortestDistance_cpp_2 | 122_unicyclic_graph/07_shortest_distance.cpp |
+| class199/Code07_ShortestDistance_java_1 | 122_unicyclic_graph/07_shortest_distance.cpp |
+| class199/Code07_ShortestDistance_java_2 | 122_unicyclic_graph/07_shortest_distance.cpp |
+| class199/Code08_Journey1 | 122_unicyclic_graph/08_travel.cpp |
+| class199/Code08_Journey2 | 122_unicyclic_graph/08_travel.cpp |
+| class199/FollowUp1 | 122_unicyclic_graph/01_directed_roads.cpp |
+| class199/FollowUp2 | 122_unicyclic_graph/01_directed_roads.cpp |
 
 </details>
