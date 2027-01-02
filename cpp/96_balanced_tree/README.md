@@ -3461,7 +3461,7 @@ if (op == "GET-SUM") {
 
 **给的是点，要问它在第几个，用 Splay。** 比如[题目 21](#二十二题目-21书架) 的书架。别的时候，Splay 能做的，FHQ Treap 也都能做，还短很多。而且 Splay 不好留下旧的样子：连问一次，树都会变。
 
-那为什么还要学 Splay？有一种更难的树，叫动态树（Link-Cut Tree），就是用 Splay 搭起来的。
+那为什么还要学 Splay？有一种更难的树，叫[动态树（Link-Cut Tree）](../124_link_cut_tree/README.md)，就是用 Splay 搭起来的。
 
 要保证每一次操作都不慢，用 AVL 树。
 

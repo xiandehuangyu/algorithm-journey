@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 123 个知识点，对应 `class001` ~ `class200`。**
+**目前完成了前 124 个知识点，对应 `class001` ~ `class204`。**
 
 ## 目录
 
@@ -134,6 +134,7 @@
 | 121 | [2-SAT，和更多的优化建图](121_two_sat/README.md) | class196 ~ 198 | ★★ 比赛里很常见，力扣上不多。每样东西只有两种选法，选了这个，就一定要选那个：每句话画成一条边，反过来的一条也连上，再用第 117 章的强连通分量，就知道做不做得到，还能写出一种做法。每个党选一个代表、两两讨厌的不能做同一种任务、分成两队有几种分法，都是它。选法不止两种，就拆成到没到 1、到没到 2；一群里最多选一个，就排成一行，每个多放一格，不用两两连。边还是太多，就借线段树、前缀树、并查集来少连。后半章接着第 120 章，再学几种少连边的办法：点是一个一个来的，就每次都放新的一版；两个数、三个数都要比，就用 CDQ。学会了，再用回 2-SAT 里：分成两份，k 最小是几；能不能分成一模一样的两份。有 19 道题，分六次学 |
 | 122 | [基环树](122_unicyclic_graph/README.md) | class199 | ★★ 比赛里很常见，力扣上有几道。n 个点、n 条边连在一起，就是一个环，环上挂着树，叫基环树；每个人都有一个最讨厌的人、最喜欢的人，画出来也是它。两个办法：先把树收到环上，再绕着环走一圈；或者在环上断开一条边，变成一棵树，再想清楚怎么把这条边补回来。挨着的不能都选、最长的一条路、拆一条边让最远的两个点尽量近、边会改还要问最短的路、字典序最小的走法，都是它。有 8 道题，分四次学 |
 | 123 | [仙人掌](123_cactus/README.md) | class200 | ★★ 比赛会考，力扣上没有。图里有很多个环，可是每条边最多只在一个环上，叫仙人掌，可以一个环一个环地对付。先深搜一遍，往上爬一圈，把环都找出来。只算一个答案的，从下往上算，碰到环，等环上的点都算好了，再绕一圈；要问很多次的，给每个环放一个方点，变成一棵圆方树，最近公共祖先、虚树、树链剖分就都能接着用。去掉几条边还都连着、挨着的不能都选、边不重复最多走几条、最远的两个点、问很多次隔多远、把一条路上的点都换颜色，都是它。有 8 道题，分四次学 |
+| 124 | [Link-Cut Tree（动态树）](124_link_cut_tree/README.md) | class201 ~ 204 | ★★ 比赛会考，力扣上没有。一棵树，边一会儿断开，一会儿连上，来一问就答一问：一条路上的和、最大的数、通不通、最近公共祖先，平均每次都是 O(log n)。也是把树切成很多条链，可是链随时会换，每条链放在一棵 Splay 里。一条路一起加、一起乘、一起染色，一边加边一边维护最小生成树，把环缩成一个点来问割边，问一棵子树有几个点，只用一段编号的边有几块，都能做。有 29 道题，分十次学。要先会第 96、102 章 |
 
 ## 怎么学
 
@@ -1628,5 +1629,65 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class200/Code08_CactusPathFlip2 | 123_cactus/08_flip_paths.cpp |
 | class200/ShowDetail1 | 123_cactus/01_spanning_subgraphs.cpp |
 | class200/ShowDetail2 | 123_cactus/01_spanning_subgraphs.cpp |
+| class201/Code01_LCT1 | 124_link_cut_tree/01_link_cut_tree.cpp |
+| class201/Code01_LCT2 | 124_link_cut_tree/01_link_cut_tree.cpp |
+| class201/Code02_DynamicLCA1 | 124_link_cut_tree/02_dynamic_lca.cpp |
+| class201/Code02_DynamicLCA2 | 124_link_cut_tree/02_dynamic_lca.cpp |
+| class201/Code03_CaveSurvey1 | 124_link_cut_tree/03_cave_survey.cpp |
+| class201/Code03_CaveSurvey2 | 124_link_cut_tree/03_cave_survey.cpp |
+| class201/Code04_Conflict1 | 124_link_cut_tree/04_tribe_conflict.cpp |
+| class201/Code04_Conflict2 | 124_link_cut_tree/04_tribe_conflict.cpp |
+| class201/Code05_OTOCI1 | 124_link_cut_tree/05_otoci.cpp |
+| class201/Code05_OTOCI2 | 124_link_cut_tree/05_otoci.cpp |
+| class201/Code06_Bounce1 | 124_link_cut_tree/06_bounce_sheep.cpp |
+| class201/Code06_Bounce2 | 124_link_cut_tree/06_bounce_sheep.cpp |
+| class201/Code07_Network1 | 124_link_cut_tree/07_network.cpp |
+| class201/Code07_Network2 | 124_link_cut_tree/07_network.cpp |
+| class202/Code01_DynamicAddMul1 | 124_link_cut_tree/08_add_mul_path.cpp |
+| class202/Code01_DynamicAddMul2 | 124_link_cut_tree/08_add_mul_path.cpp |
+| class202/Code02_Coloring1 | 124_link_cut_tree/09_coloring.cpp |
+| class202/Code02_Coloring2 | 124_link_cut_tree/09_coloring.cpp |
+| class202/Code03_TrigeminalTree1 | 124_link_cut_tree/10_ternary_neurons.cpp |
+| class202/Code03_TrigeminalTree2 | 124_link_cut_tree/10_ternary_neurons.cpp |
+| class202/Code04_TreeDyeing1 | 124_link_cut_tree/11_tree_painting.cpp |
+| class202/Code04_TreeDyeing2 | 124_link_cut_tree/11_tree_painting.cpp |
+| class202/Code05_Alliance1 | 124_link_cut_tree/12_planet_alliance.cpp |
+| class202/Code05_Alliance2 | 124_link_cut_tree/12_planet_alliance.cpp |
+| class202/Code06_Running1 | 124_link_cut_tree/13_long_run.cpp |
+| class202/Code06_Running2 | 124_link_cut_tree/13_long_run.cpp |
+| class202/Code07_Flight1 | 124_link_cut_tree/14_flight_routes.cpp |
+| class202/Code07_Flight2 | 124_link_cut_tree/14_flight_routes.cpp |
+| class203/Code01_WaterManager1 | 124_link_cut_tree/15_water_manager.cpp |
+| class203/Code01_WaterManager2 | 124_link_cut_tree/15_water_manager.cpp |
+| class203/Code02_MinimumDifference1 | 124_link_cut_tree/16_min_difference_tree.cpp |
+| class203/Code02_MinimumDifference2 | 124_link_cut_tree/16_min_difference_tree.cpp |
+| class203/Code03_MagicForest1 | 124_link_cut_tree/17_magic_forest.cpp |
+| class203/Code03_MagicForest2 | 124_link_cut_tree/17_magic_forest.cpp |
+| class203/Code04_Warmth1 | 124_link_cut_tree/18_warm_path.cpp |
+| class203/Code04_Warmth2 | 124_link_cut_tree/18_warm_path.cpp |
+| class203/Code05_StrictSecondMinimum1 | 124_link_cut_tree/19_second_mst.cpp |
+| class203/Code05_StrictSecondMinimum2 | 124_link_cut_tree/19_second_mst.cpp |
+| class203/Code05_StrictSecondMinimum3 | 124_link_cut_tree/19_second_mst.cpp |
+| class203/Code05_StrictSecondMinimum4 | 124_link_cut_tree/19_second_mst.cpp |
+| class203/Code06_ChangingRoads1 | 124_link_cut_tree/20_changing_roads.cpp |
+| class203/Code06_ChangingRoads2 | 124_link_cut_tree/20_changing_roads.cpp |
+| class203/Code07_CityConstruction1 | 124_link_cut_tree/21_city_construction.cpp |
+| class203/Code07_CityConstruction2 | 124_link_cut_tree/21_city_construction.cpp |
+| class204/Code01_GreatIntegration1 | 124_link_cut_tree/22_edge_load.cpp |
+| class204/Code01_GreatIntegration2 | 124_link_cut_tree/22_edge_load.cpp |
+| class204/Code02_QTREE6_1 | 124_link_cut_tree/23_qtree6.cpp |
+| class204/Code02_QTREE6_2 | 124_link_cut_tree/23_qtree6.cpp |
+| class204/Code03_QTREE7_1 | 124_link_cut_tree/24_qtree7.cpp |
+| class204/Code03_QTREE7_2 | 124_link_cut_tree/24_qtree7.cpp |
+| class204/Code04_QTREE5_1 | 124_link_cut_tree/25_qtree5.cpp |
+| class204/Code04_QTREE5_2 | 124_link_cut_tree/25_qtree5.cpp |
+| class204/Code05_Capital1 | 124_link_cut_tree/26_capitals.cpp |
+| class204/Code05_Capital2 | 124_link_cut_tree/26_capitals.cpp |
+| class204/Code06_NewBarns1 | 124_link_cut_tree/27_new_barns.cpp |
+| class204/Code06_NewBarns2 | 124_link_cut_tree/27_new_barns.cpp |
+| class204/Code07_Fairyland1 | 124_link_cut_tree/28_interval_components.cpp |
+| class204/Code07_Fairyland2 | 124_link_cut_tree/28_interval_components.cpp |
+| class204/Code08_DynamicGraph1 | 124_link_cut_tree/29_dynamic_graph.cpp |
+| class204/Code08_DynamicGraph2 | 124_link_cut_tree/29_dynamic_graph.cpp |
 
 </details>
