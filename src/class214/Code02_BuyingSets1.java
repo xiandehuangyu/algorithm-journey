@@ -25,7 +25,7 @@ public class Code02_BuyingSets1 {
 	public static long INF = 1L << 60;
 	public static int p, n;
 
-	// B大于所有集合的价格绝对值之和
+	// 数字B > 所有集合的价格绝对值之和
 	public static long B = 1L << 30;
 
 	public static int[] head = new int[MAXN];
