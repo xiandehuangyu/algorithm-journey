@@ -73,14 +73,15 @@ int main() {
         } else if (x == ring[on[x]].back()) {
             vector<int> b = {h[f]};  // 环上的每个点，往下最远多远。f 排第 0 个
             for (int u : ring[on[x]]) b.push_back(h[u]);
-            int k = b.size(), l = 0, r = 0;  // 环上有 k 个点，一圈长 k。que[l..r-1] 是队列
+            int k = b.size(), l = 0, r = 0;    // 环上有 k 个点，一圈长 k。que[l..r-1] 是队列
             for (int p = 0; p < 2 * k; p++) {  // 环抄两遍，第 p 个就是 b[p % k]
                 while (l < r && (p - que[l]) * 2 > k) l++;  // 超过半圈的不要，那不是短的那一边
                 if (l < r) ans = max(ans, b[p % k] + p + b[que[l] % k] - que[l]);
                 while (l < r && b[que[r - 1] % k] - que[r - 1] <= b[p % k] - p) r--;
                 que[r++] = p;
             }
-            for (int p = 1; p < k; p++) h[f] = max(h[f], b[p] + min(p, k - p));  // 从 f 走到 p，走短的那一边
+            // 从 f 走到 p，走短的那一边
+            for (int p = 1; p < k; p++) h[f] = max(h[f], b[p] + min(p, k - p));
         }
     }
     cout << ans << "\n";

@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 122 个知识点，对应 `class001` ~ `class199`。**
+**目前完成了前 123 个知识点，对应 `class001` ~ `class200`。**
 
 ## 目录
 
@@ -133,6 +133,7 @@
 | 120 | [优化建图](120_graph_build_optimize/README.md) | class195 | ★★ 比赛会考，力扣上不多。一条边要连一整段的点，边多得建不出来：把一段拆成几个格子，只往格子连边，几十条就够，走起来和原来一样。图建好了，照样求最短路、排先后、缩成一块。一段连一段，中间放一个站；有 k 次不花钱、这几个数比剩下的都大、一个炸弹炸了带着一段都炸，都是它。后半章把一段换成树上的一条路：切成链，或者往上数 2 个、4 个、8 个各放一格。有 8 道题，分三次学 |
 | 121 | [2-SAT，和更多的优化建图](121_two_sat/README.md) | class196 ~ 198 | ★★ 比赛里很常见，力扣上不多。每样东西只有两种选法，选了这个，就一定要选那个：每句话画成一条边，反过来的一条也连上，再用第 117 章的强连通分量，就知道做不做得到，还能写出一种做法。每个党选一个代表、两两讨厌的不能做同一种任务、分成两队有几种分法，都是它。选法不止两种，就拆成到没到 1、到没到 2；一群里最多选一个，就排成一行，每个多放一格，不用两两连。边还是太多，就借线段树、前缀树、并查集来少连。后半章接着第 120 章，再学几种少连边的办法：点是一个一个来的，就每次都放新的一版；两个数、三个数都要比，就用 CDQ。学会了，再用回 2-SAT 里：分成两份，k 最小是几；能不能分成一模一样的两份。有 19 道题，分六次学 |
 | 122 | [基环树](122_unicyclic_graph/README.md) | class199 | ★★ 比赛里很常见，力扣上有几道。n 个点、n 条边连在一起，就是一个环，环上挂着树，叫基环树；每个人都有一个最讨厌的人、最喜欢的人，画出来也是它。两个办法：先把树收到环上，再绕着环走一圈；或者在环上断开一条边，变成一棵树，再想清楚怎么把这条边补回来。挨着的不能都选、最长的一条路、拆一条边让最远的两个点尽量近、边会改还要问最短的路、字典序最小的走法，都是它。有 8 道题，分四次学 |
+| 123 | [仙人掌](123_cactus/README.md) | class200 | ★★ 比赛会考，力扣上没有。图里有很多个环，可是每条边最多只在一个环上，叫仙人掌，可以一个环一个环地对付。先深搜一遍，往上爬一圈，把环都找出来。只算一个答案的，从下往上算，碰到环，等环上的点都算好了，再绕一圈；要问很多次的，给每个环放一个方点，变成一棵圆方树，最近公共祖先、虚树、树链剖分就都能接着用。去掉几条边还都连着、挨着的不能都选、边不重复最多走几条、最远的两个点、问很多次隔多远、把一条路上的点都换颜色，都是它。有 8 道题，分四次学 |
 
 ## 怎么学
 
@@ -1609,5 +1610,23 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class199/Code08_Journey2 | 122_unicyclic_graph/08_travel.cpp |
 | class199/FollowUp1 | 122_unicyclic_graph/01_directed_roads.cpp |
 | class199/FollowUp2 | 122_unicyclic_graph/01_directed_roads.cpp |
+| class200/Code01_CactusDeleteEdge1 | 123_cactus/01_spanning_subgraphs.cpp |
+| class200/Code01_CactusDeleteEdge2 | 123_cactus/01_spanning_subgraphs.cpp |
+| class200/Code02_CactusAddEdge1 | 123_cactus/02_add_edges.cpp |
+| class200/Code02_CactusAddEdge2 | 123_cactus/02_add_edges.cpp |
+| class200/Code03_CactusLongestRoute1 | 123_cactus/04_longest_trail.cpp |
+| class200/Code03_CactusLongestRoute2 | 123_cactus/04_longest_trail.cpp |
+| class200/Code04_CactusIndependentSet1 | 123_cactus/03_independent_set.cpp |
+| class200/Code04_CactusIndependentSet2 | 123_cactus/03_independent_set.cpp |
+| class200/Code05_CactusDiameter1 | 123_cactus/05_diameter.cpp |
+| class200/Code05_CactusDiameter2 | 123_cactus/05_diameter.cpp |
+| class200/Code06_CactusShortestPaths1 | 123_cactus/06_shortest_path.cpp |
+| class200/Code06_CactusShortestPaths2 | 123_cactus/06_shortest_path.cpp |
+| class200/Code07_MaximumOfShortestPath1 | 123_cactus/07_farthest_pair.cpp |
+| class200/Code07_MaximumOfShortestPath2 | 123_cactus/07_farthest_pair.cpp |
+| class200/Code08_CactusPathFlip1 | 123_cactus/08_flip_paths.cpp |
+| class200/Code08_CactusPathFlip2 | 123_cactus/08_flip_paths.cpp |
+| class200/ShowDetail1 | 123_cactus/01_spanning_subgraphs.cpp |
+| class200/ShowDetail2 | 123_cactus/01_spanning_subgraphs.cpp |
 
 </details>

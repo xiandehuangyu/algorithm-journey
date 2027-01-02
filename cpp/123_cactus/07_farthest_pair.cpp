@@ -1,8 +1,10 @@
-// 一个仙人掌，边有长短，两个点之间可能有两条边。q 次问：给 k 个点，挑两个，走最短的路，最远隔多远？可以挑同一个点，那就是 0
+// 一个仙人掌，边有长短，两个点之间可能有两条边。q 次问：给 k 个点，挑两个，走最短的路，最远隔多远？
+// 可以挑同一个点，那就是 0
 // 对应原库：class200/Code07_MaximumOfShortestPath1.java、class200/Code07_MaximumOfShortestPath2.java
 // 测试链接：https://uoj.ac/problem/87
 //
-// 输入：第一行 n（最大 30 万）、m；后面 m 行，每行 u v w，是一条长 w 的边；再一行 q；后面 q 行，每行先是 k，再是 k 个点。所有的 k 加起来最大 30 万
+// 输入：第一行 n（最大 30 万）、m；后面 m 行，每行 u v w，是一条长 w 的边
+//       再一行 q；后面 q 行，每行先是 k，再是 k 个点。所有的 k 加起来最大 30 万
 // 输出：q 行，每行一个数
 // 样例输入：
 // 9 10
@@ -17,7 +19,7 @@
 // 7 4 4
 // 7 9 2
 // 3
-// 4 8 3 5 9
+// 4 8 5 9 6
 // 2 6 7
 // 1 5
 // 样例输出：
@@ -59,7 +61,7 @@ void find_rings() {
             order.push_back(v);
             dfn[v] = order.size();
             path.push_back(v);
-        } else if (e.id != from[u] && dfn[v] < dfn[u]) {  // 两个点之间可能有两条边，所以看编号，不能只看是不是父亲
+        } else if (e.id != from[u] && dfn[v] < dfn[u]) {  // 两个点之间可能有两条边，所以看边的编号
             ll d = e.w;
             cnt++;
             for (int x = u; x != v; x = fa[x]) on[x] = cnt, pos[x] = d, d += w[x];

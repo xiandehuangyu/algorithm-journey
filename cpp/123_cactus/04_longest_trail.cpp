@@ -78,7 +78,7 @@ int main() {
                 }
                 reverse(c.begin(), c.end());
             }
-            s++;                             // 再走一条边，回到 f，绕完一整圈
+            s++;                               // 再走一条边，回到 f，绕完一整圈
             more[f] = max(more[f], best - s);  // 不绕完，换成停在环里，多走几条
             loop[f] += s;
         }

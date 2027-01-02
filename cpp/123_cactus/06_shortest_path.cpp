@@ -2,7 +2,8 @@
 // 对应原库：class200/Code06_CactusShortestPaths1.java、class200/Code06_CactusShortestPaths2.java
 // 测试链接：https://www.luogu.com.cn/problem/P5236
 //
-// 输入：第一行 n、m、q（n 和 q 最大 1 万，m 最大 2 万）；后面 m 行，每行 u v w，是一条长 w 的边（w 最大 10^5）；再 q 行，每行 x y
+// 输入：第一行 n、m、q（n 和 q 最大 1 万，m 最大 2 万）；后面 m 行，每行 u v w，是一条长 w 的边（w 最大 10^5）
+//       再 q 行，每行 x y
 // 输出：q 行，每行一个数
 // 样例输入：
 // 9 10 2
@@ -61,18 +62,19 @@ void find_rings() {
 }
 
 // 圆方树：1～n 是原来的点，第 i 个环的方点，编号是 n + i
-int up[N * 2];     // 在圆方树上，上面是谁
-int dist[N * 2];   // 从 1 出发，最短多远。方点就写环最上面那个点的
+int up[N * 2];    // 在圆方树上，上面是谁
+int dist[N * 2];  // 从 1 出发，最短多远。方点就写环最上面那个点的
 int dep[N * 2], sz[N * 2], son[N * 2], top[N * 2];
-vector<int> seq;   // 圆方树上的点，上面的排在前面
+vector<int> seq;  // 圆方树上的点，上面的排在前面
 
 void build() {
     for (int x : order) {
         int p = fa[x];
         if (on[x]) {  // 环上的点，接在方点下面
             p = n + on[x];
-            if (!up[p]) up[p] = fa[x], dist[p] = dist[fa[x]], seq.push_back(p);  // 环上最先走到的，就在最上面那个点的下面
-            dist[x] = dist[p] + min(pos[x], all[on[x]] - pos[x]);                // 走短的那一边
+            // x 是环上最先走到的，它的父亲就是环最上面的点，这时候把方点放进来
+            if (!up[p]) up[p] = fa[x], dist[p] = dist[fa[x]], seq.push_back(p);
+            dist[x] = dist[p] + min(pos[x], all[on[x]] - pos[x]);  // 走短的那一边
         } else {
             dist[x] = dist[p] + w[x];
         }

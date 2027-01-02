@@ -1,6 +1,7 @@
 // 一张图，n 个点。仙人掌：随便两个点都能互相走到，每条边最多在一个环上。
 // 要是仙人掌，问去掉几条边以后还都连着的，有几种去法，一条也不去也算一种。要不是仙人掌，打印 0
-// 对应原库：class200/Code01_CactusDeleteEdge1.java、class200/Code01_CactusDeleteEdge2.java、class200/ShowDetail1.java、class200/ShowDetail2.java
+// 对应原库：class200/Code01_CactusDeleteEdge1.java、class200/Code01_CactusDeleteEdge2.java
+// 对应原库：class200/ShowDetail1.java、class200/ShowDetail2.java
 // 测试链接：https://www.luogu.com.cn/problem/P4129
 //
 // 输入：第一行 n（最大 2 万）、m；后面 m 行，每行先是 k，再是 k 个点，挨着的两个点之间有一条边。每条边只会出现一次
@@ -82,7 +83,8 @@ int main() {
         if (carry) ans.push_back(carry);
     }
     cout << ans.back();
-    for (int i = (int)ans.size() - 2; i >= 0; i--) cout << setw(8) << setfill('0') << ans[i];  // 后面的格子，不够 8 位要补 0
+    // 后面的格子，不够 8 位要补 0
+    for (int i = (int)ans.size() - 2; i >= 0; i--) cout << setw(8) << setfill('0') << ans[i];
     cout << "\n";
     return 0;
 }
