@@ -5,7 +5,7 @@
 - 一个 `README.md`：完整的讲解。目标是**没看过视频，只看讲解加练习，也能学会**。每道题都会讲：题目是什么、笨办法慢在哪、怎么一步步想到好办法、用小例子走一遍、为什么是对的
 - 若干个 `.cpp`：可以直接编译提交的代码，注释重点解释**为什么这么写**
 
-**目前完成了前 124 个知识点，对应 `class001` ~ `class204`。**
+**目前完成了前 125 个知识点，对应 `class001` ~ `class206`。**
 
 ## 目录
 
@@ -135,6 +135,7 @@
 | 122 | [基环树](122_unicyclic_graph/README.md) | class199 | ★★ 比赛里很常见，力扣上有几道。n 个点、n 条边连在一起，就是一个环，环上挂着树，叫基环树；每个人都有一个最讨厌的人、最喜欢的人，画出来也是它。两个办法：先把树收到环上，再绕着环走一圈；或者在环上断开一条边，变成一棵树，再想清楚怎么把这条边补回来。挨着的不能都选、最长的一条路、拆一条边让最远的两个点尽量近、边会改还要问最短的路、字典序最小的走法，都是它。有 8 道题，分四次学 |
 | 123 | [仙人掌](123_cactus/README.md) | class200 | ★★ 比赛会考，力扣上没有。图里有很多个环，可是每条边最多只在一个环上，叫仙人掌，可以一个环一个环地对付。先深搜一遍，往上爬一圈，把环都找出来。只算一个答案的，从下往上算，碰到环，等环上的点都算好了，再绕一圈；要问很多次的，给每个环放一个方点，变成一棵圆方树，最近公共祖先、虚树、树链剖分就都能接着用。去掉几条边还都连着、挨着的不能都选、边不重复最多走几条、最远的两个点、问很多次隔多远、把一条路上的点都换颜色，都是它。有 8 道题，分四次学 |
 | 124 | [Link-Cut Tree（动态树）](124_link_cut_tree/README.md) | class201 ~ 204 | ★★ 比赛会考，力扣上没有。一棵树，边一会儿断开，一会儿连上，来一问就答一问：一条路上的和、最大的数、通不通、最近公共祖先，平均每次都是 O(log n)。也是把树切成很多条链，可是链随时会换，每条链放在一棵 Splay 里。一条路一起加、一起乘、一起染色，一边加边一边维护最小生成树，把环缩成一个点来问割边，问一棵子树有几个点，只用一段编号的边有几块，都能做。有 29 道题，分十次学。要先会第 96、102 章 |
+| 125 | [K-D 树](125_kd_tree/README.md) | class205、206 | ★★ 比赛会考，力扣上很少见。平面上有很多点，轮着按横坐标、纵坐标分，分成一棵二叉树，每一片外面套一个框，看一眼框，就能整片丢掉：问一个矩形里的和，最多看 O(√n) 片；问最近的、第 k 远的，平常只看几十片，最坏全都要看。一边加点一边问，太歪了就重新分，或者存成很多棵；一整块一起加、点没了、点搬家了，也都能接着问。还能放进树状数组、线段树里，或者拿来优化建图。有 13 道题，分五次学 |
 
 ## 怎么学
 
@@ -1689,5 +1690,33 @@ Windows 上的 MinGW 编译器和 VS Code 调试器，遇到中文路径经常�
 | class204/Code07_Fairyland2 | 124_link_cut_tree/28_interval_components.cpp |
 | class204/Code08_DynamicGraph1 | 124_link_cut_tree/29_dynamic_graph.cpp |
 | class204/Code08_DynamicGraph2 | 124_link_cut_tree/29_dynamic_graph.cpp |
+| class205/Code01_ClosestPair1 | 125_kd_tree/01_closest_pair.cpp |
+| class205/Code01_ClosestPair2 | 125_kd_tree/01_closest_pair.cpp |
+| class205/Code02_QueryKthFarthest1 | 125_kd_tree/02_kth_farthest.cpp |
+| class205/Code02_QueryKthFarthest2 | 125_kd_tree/02_kth_farthest.cpp |
+| class205/Code03_ChocolateKingdom1 | 125_kd_tree/03_chocolate.cpp |
+| class205/Code03_ChocolateKingdom2 | 125_kd_tree/03_chocolate.cpp |
+| class205/Code04_SimpleProblem1 | 125_kd_tree/04_rect_sum.cpp |
+| class205/Code04_SimpleProblem2 | 125_kd_tree/04_rect_sum.cpp |
+| class205/Code04_SimpleProblem3 | 125_kd_tree/05_rect_sum_groups.cpp |
+| class205/Code04_SimpleProblem4 | 125_kd_tree/05_rect_sum_groups.cpp |
+| class205/Code05_KdtLazyTag1 | 125_kd_tree/06_add_tag.cpp |
+| class205/Code05_KdtLazyTag2 | 125_kd_tree/06_add_tag.cpp |
+| class205/Code05_KdtLazyTag3 | 125_kd_tree/07_add_tag_groups.cpp |
+| class205/Code05_KdtLazyTag4 | 125_kd_tree/07_add_tag_groups.cpp |
+| class205/Code06_AngelDoll1 | 125_kd_tree/08_angel_doll.cpp |
+| class205/Code06_AngelDoll2 | 125_kd_tree/08_angel_doll.cpp |
+| class205/Code07_3DPartialOrder1 | 125_kd_tree/09_3d_partial_order.cpp |
+| class205/Code07_3DPartialOrder2 | 125_kd_tree/09_3d_partial_order.cpp |
+| class206/Code01_ShootingGallery1 | 125_kd_tree/10_shooting_gallery.cpp |
+| class206/Code01_ShootingGallery2 | 125_kd_tree/10_shooting_gallery.cpp |
+| class206/Code02_CameraRelocationAndQueries1 | 125_kd_tree/11_cameras.cpp |
+| class206/Code02_CameraRelocationAndQueries2 | 125_kd_tree/11_cameras.cpp |
+| class206/Code03_4DPartialOrder1 | 125_kd_tree/12_4d_chain.cpp |
+| class206/Code03_4DPartialOrder2 | 125_kd_tree/12_4d_chain.cpp |
+| class206/Code04_LaoshanBaihua1 | 125_kd_tree/13_kth_in_rect.cpp |
+| class206/Code04_LaoshanBaihua2 | 125_kd_tree/13_kth_in_rect.cpp |
+| class206/Code05_Jump1 | 125_kd_tree/14_jump.cpp |
+| class206/Code05_Jump2 | 125_kd_tree/14_jump.cpp |
 
 </details>
